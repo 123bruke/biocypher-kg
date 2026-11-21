@@ -234,6 +234,10 @@
     "enhancer_atlas_lifted": {
       "real_rows": 3096,
       "synthetic": false
+    },
+    "jaspar_motif": {
+      "real_rows": 5,
+      "synthetic": false
     }
   }
 }

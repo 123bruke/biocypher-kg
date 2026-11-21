@@ -1491,6 +1491,7 @@ reactome_positive_role_protein_to_reaction_or_pathway:
   nodes: False
   edges: True
 
+<<<<<<< HEAD
 # EnhancerAtlas 2.0, lifted offline to GRCh38/dm6 by scripts/lift_enhancer_atlas.py into
 # enhancer_atlas/ (the raw download is in enhancer_atlas/non_lifted/).
 enhancer_atlas_enhancer:
@@ -1674,3 +1675,47 @@ dmel_flybase_gene_tfbs_edges:
   outdir: flybase_regulatory
   nodes: False
   edges: True
+=======
+abc_dmel_activity_by_contact:
+  adapter:
+    module: biocypher_metta.adapters.dmel.abc_dmel_adapter
+    cls: ABCDmelAdapter
+    args:
+      filepath: abc/abc_dmel_variants_sample.csv.gz
+      label: activity_by_contact
+      taxon_id: 7227
+  outdir: abc
+  nodes: False
+  edges: True
+
+jaspar_motif:
+  adapter:
+    module: biocypher_metta.adapters.jaspar_motif_adapter
+    cls: JasparMotifAdapter
+    args:
+      filepath: jaspar/dmel_jaspar_v4.meme
+      motif_map_path: jaspar/dmel_motif_map_v4.tsv
+      label: motif
+      taxon_id: 7227
+  outdir: jaspar
+  nodes: True
+  edges: False
+
+motif_diff_tf_snp:                  # snp -> motif (TF gene) edges, MotifDiff output merged into one file
+  adapter:
+    module: biocypher_metta.adapters.motif_diff_adapter
+    cls: MotifDiffAdapter
+    args:
+      filepath: motif_diff/_mono_probNorm_average.diff
+      motif_map_path: jaspar/dmel_motif_map_v4.tsv
+      label: tf_snp
+      taxon_id: 7227
+      threshold: 0.001
+      variant_prefix: ""            # snp ids are 'RS<digits>' in the dmel KG (no DBSNP: prefix)
+      uppercase_variant: true
+      gene_prefix: ""               # gene ids are bare 'FBgn...'
+  outdir: MotifDiff
+  nodes: False
+  edges: True
+
+>>>>>>> 52f6d17 (feat(dmel): add JasparMotifAdapter for D. melanogaster motif nodes (Issue #375))
