@@ -86,7 +86,7 @@ google-cloud-core==2.5.0
     # via
     #   biocypher-metta (pyproject.toml)
     #   google-cloud-storage
-google-cloud-storage==3.13.1
+google-cloud-storage==3.17.2
     # via biocypher-metta (pyproject.toml)
 google-crc32c==1.8.0
     # via
