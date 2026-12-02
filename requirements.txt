@@ -376,7 +376,7 @@ yoyo-migrations==9.0.0
     # via
     #   biocypher-metta (pyproject.toml)
     #   biocommons-seqrepo
-zipp==3.23.0
+zipp==4.1.2
     # via
     #   biocypher-metta (pyproject.toml)
     #   importlib-metadata
