@@ -312,7 +312,7 @@ six==1.17.0
     #   python-dateutil
     #   treelib
 sortedcontainers==2.4.0
-sqlparse==0.6.0
+sqlparse==0.6.1
     # via
     #   biocypher-metta (pyproject.toml)
     #   yoyo-migrations
