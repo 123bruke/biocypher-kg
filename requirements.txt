@@ -150,7 +150,7 @@ more-itertools==10.8.0
     #   biocypher
 ncls==0.0.70
     # via biocypher-metta (pyproject.toml)
-neo4j==4.4.13
+neo4j==6.4.1
     # via
     #   biocypher-metta (pyproject.toml)
     #   neo4j-utils

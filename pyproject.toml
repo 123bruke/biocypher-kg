@@ -50,7 +50,7 @@ dependencies = [
     "mdurl==0.1.2",
     "more-itertools==10.8.0",
     "ncls>=0.0.70",
-    "neo4j==4.4.13",
+    "neo4j==6.4.1",
     "neo4j-utils==0.0.12",
     "networkx==3.4.2",
     "numpy==1.26.4",
