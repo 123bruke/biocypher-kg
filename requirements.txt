@@ -124,7 +124,7 @@ ipython==8.38.0
     #   biocypher-metta (pyproject.toml)
     #   biocommons-seqrepo
     #   hgvs
-isodate>=0.6.0,<0.7.0
+isodate>=0.6.0,<0.8.0
     # via rdflib
 jedi==0.19.2
     # via
