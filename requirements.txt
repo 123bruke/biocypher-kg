@@ -156,7 +156,7 @@ iniconfig==2.3.0
     # via
     #   biocypher-metta
     #   pytest
-ipython==8.38.0
+ipython==8.39.0
     # via
     #   biocommons-seqrepo
     #   biocypher-metta
