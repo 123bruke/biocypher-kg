@@ -107,7 +107,7 @@ google-auth==2.59.0
     #   google-api-core
     #   google-cloud-core
     #   google-cloud-storage
-google-cloud-core==2.5.0
+google-cloud-core==2.8.0
     # via
     #   biocypher-metta
     #   google-cloud-storage
