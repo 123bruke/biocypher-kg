@@ -14,6 +14,16 @@ class JasparMotifAdapter(Adapter):
     BioCypher adapter for Drosophila melanogaster transcription factor binding motifs
     from JASPAR 2026 (CORE insects collection).
 
+    Mapping-file status handling:
+      The v4 Drosophila mapping (`dmel_motif_map_v4.tsv`) records the provenance of
+      every motif->gene resolution in its `status` column. The four authoritative
+      resolution categories are `agree`, `acc_only`, `curated` and `symbol_sibling`;
+      older/sample fixtures use the generic `ok`/`mapped`. All of these are treated
+      as a valid mapping. Explicit negative statuses (`unmapped`, `no_gene`,
+      `rejected`, `failed`, ...) are skipped. An unrecognised non-empty status is
+      still processed when FBgns are present (with a warning) so that an
+      authoritative mapping is never silently dropped.
+
     Reads the JASPAR MEME file (letter-probability matrices / PPM) and the Drosophila
     motif mapping file, computes log-odds Position Weight Matrices (PWM), and yields
     'motif' node records:
@@ -39,6 +49,25 @@ class JasparMotifAdapter(Adapter):
            PWM_ij = ln(max(P_ij, floor) / background_j)
          Matching the conventions expected by BioCypher motif nodes and HoCoMoCoMotifAdapter.
     """
+
+    # Statuses in the mapping TSV that represent a successfully resolved motif->gene mapping.
+    MAPPED_STATUSES = frozenset(
+        {"ok", "mapped", "agree", "acc_only", "curated", "symbol_sibling"}
+    )
+    # Statuses that explicitly mean "do not emit nodes for this motif".
+    SKIP_STATUSES = frozenset(
+        {
+            "unmapped",
+            "no_gene",
+            "none",
+            "rejected",
+            "failed",
+            "skip",
+            "skipped",
+            "excluded",
+            "ambiguous",
+        }
+    )
 
     def __init__(
         self,
@@ -89,7 +118,17 @@ class JasparMotifAdapter(Adapter):
 
         self.motif_map: Dict[str, Dict[str, Any]] = {}
         self.header_to_matrix_id: Dict[str, str] = {}
+        self.status_counts: Dict[str, int] = defaultdict(int)
         self._load_motif_mapping()
+        if self.status_counts:
+            summary = ", ".join(
+                f"{status or '<empty>'}={count}"
+                for status, count in sorted(self.status_counts.items())
+            )
+            logger.info(
+                f"Loaded {len(self.motif_map)} JASPAR motif mapping rows "
+                f"(status categories: {summary})"
+            )
 
         super(JasparMotifAdapter, self).__init__(write_properties, add_provenance)
 
@@ -130,6 +169,7 @@ class JasparMotifAdapter(Adapter):
                     continue
 
                 status = (row.get("status") or "").strip()
+                self.status_counts[status] += 1
                 fbgns_raw = (row.get("fbgns") or "").strip()
                 fbgns = [g.strip() for g in fbgns_raw.split(";") if g.strip()]
 
@@ -188,6 +228,8 @@ class JasparMotifAdapter(Adapter):
                 'matrix_id': str,
                 'symbol': str,
                 'pwm': {'pwm_A': List[float], 'pwm_C': List[float], 'pwm_G': List[float], 'pwm_T': List[float]},
+                'ppm': {'A': List[float], 'C': List[float], 'G': List[float], 'T': List[float]},
+                'background': {'A': float, 'C': float, 'G': float, 'T': float},
                 'length': int
             }]
         """
@@ -201,29 +243,38 @@ class JasparMotifAdapter(Adapter):
             logger.warning(f"MEME file '{self.filepath}' is empty.")
             return motifs
 
-        # 1. Parse background frequencies if present in header
-        in_bg = False
-        for line in lines:
-            stripped = line.strip()
-            if "Background letter frequencies" in line:
-                in_bg = True
+        # 1. Parse background frequencies if present in header. MEME files may
+        #    wrap the A/C/G/T frequencies over several lines, so consume consecutive
+        #    non-blank letter/frequency lines until a MOTIF/URL line or malformed row.
+        i = 0
+        n_lines = len(lines)
+        while i < n_lines:
+            if "Background letter frequencies" not in lines[i]:
+                i += 1
                 continue
-            if in_bg:
-                if stripped.startswith("MOTIF") or not stripped:
-                    if stripped.startswith("MOTIF"):
-                        in_bg = False
+            i += 1
+            while i < n_lines:
+                stripped = lines[i].strip()
+                if not stripped:
+                    i += 1
                     continue
+                if stripped.startswith("MOTIF") or stripped.startswith("URL"):
+                    break
                 parts = stripped.split()
+                parsed_any = False
                 for k in range(0, len(parts) - 1, 2):
                     letter, freq_str = parts[k], parts[k + 1]
                     if letter in bg_freqs:
                         try:
                             val = float(freq_str)
-                            if val > 0:
-                                bg_freqs[letter] = val
                         except ValueError:
-                            pass
-                in_bg = False
+                            continue
+                        if val > 0:
+                            bg_freqs[letter] = val
+                            parsed_any = True
+                if not parsed_any:
+                    break
+                i += 1
 
         # 2. Parse MOTIF blocks and letter-probability matrices
         i = 0
@@ -282,7 +333,7 @@ class JasparMotifAdapter(Adapter):
                         ) from exc
 
                     for v in prob_vals:
-                        if math.isnan(v) or v < 0.0 or v > 1.05:
+                        if not math.isfinite(v) or v < 0.0 or v > 1.0 + 1e-6:
                             raise ValueError(
                                 f"Invalid nucleotide probability {v} in motif {matrix_id}"
                             )
@@ -297,10 +348,12 @@ class JasparMotifAdapter(Adapter):
                 # Convert probabilities to log-odds PWM
                 # Column ordering: A, C, G, T
                 bases = ["A", "C", "G", "T"]
+                ppm = {base: [] for base in bases}
                 pwm = {"pwm_A": [], "pwm_C": [], "pwm_G": [], "pwm_T": []}
                 for row_vals in rows:
                     for base_idx, base in enumerate(bases):
                         p = row_vals[base_idx]
+                        ppm[base].append(float(p))
                         p_eff = max(p, self.floor)
                         bg = bg_freqs.get(base, 0.25)
                         if bg <= 0:
@@ -314,6 +367,8 @@ class JasparMotifAdapter(Adapter):
                     "matrix_id": matrix_id,
                     "symbol": motif_symbol,
                     "pwm": pwm,
+                    "ppm": ppm,
+                    "background": dict(bg_freqs),
                     "length": w,
                 }
             else:
@@ -349,15 +404,24 @@ class JasparMotifAdapter(Adapter):
                 logger.warning(f"JASPAR motif '{matrix_id}' not found in motif map; skipping.")
                 continue
 
-            if map_entry.get("status") != "ok":
+            status = (map_entry.get("status") or "").strip().lower()
+            if status in self.SKIP_STATUSES:
                 logger.debug(
-                    f"Motif '{matrix_id}' has status '{map_entry.get('status')}'; skipping."
+                    f"Motif '{matrix_id}' has status '{status}'; skipping."
                 )
                 continue
+            if status and status not in self.MAPPED_STATUSES:
+                logger.warning(
+                    f"Motif '{matrix_id}' has unrecognised mapping status "
+                    f"'{status}'; using its FBgn mapping because it is non-empty."
+                )
 
             fbgns = map_entry.get("fbgns", [])
             if not fbgns:
-                logger.debug(f"Motif '{matrix_id}' has no mapped FBgn gene IDs; skipping.")
+                logger.warning(
+                    f"Motif '{matrix_id}' (status '{status or '<empty>'}') has no "
+                    "mapped FBgn gene IDs; skipping."
+                )
                 continue
 
             partner_symbols = map_entry.get("partner_symbols", [])
