@@ -756,13 +756,17 @@ These motif nodes provide the necessary target nodes for the `motif_diff_tf_snp`
 3. **PWM Log-Odds Calculation:**
    Input letter-probability matrices (PPM) from the JASPAR MEME file are converted to natural log-odds Position Weight Matrices (PWM):
    `PWM_ij = ln(max(P_ij, floor) / background_j)`
-   where `background_j = 0.25` (uniform background) and `floor = 1e-4` (default). This matches the exact formula and value scale of HOCOMOCO v11 (`HoCoMoCoMotifAdapter`).
+   where `background_j` is the per-nucleotide background parsed from the MEME header (falling back to uniform `0.25` when absent) and `floor = 1e-4` (default). This matches the exact formula and value scale of HOCOMOCO v11 (`HoCoMoCoMotifAdapter`).
 4. **Deterministic Deduplication:**
    When multiple JASPAR matrices in the redundant collection map to the same FBgn gene (e.g. `MA0010.1` and `MA0010.2` for `br`), the adapter deterministically resolves them by ranking:
    - Monomer motifs preferred over heterodimers (`n_partners == 1` > `n_partners > 1`)
    - Higher matrix version (`MA0010.2` > `MA0010.1`)
    - Matrix ID string (lexicographic tie-break)
-   This guarantees that no conflicting duplicate node IDs are emitted.
+   This guarantees that no conflicting duplicate node IDs are emitted. The discarded matrix is only reported in the log; the `motif_id` property on a `tf_snp` edge still records the exact matrix used by MotifDiff, even when that matrix was not the representative PWM chosen for the gene node.
+5. **Mapping Status Categories (production-critical):**
+   The production `dmel_motif_map_v4.tsv` does **not** use `ok`. Its resolution categories are `agree` (344), `acc_only` (10), `curated` (2) and `symbol_sibling` (1), totalling all 357 motifs. The adapter accepts `ok`, `mapped`, `agree`, `acc_only`, `curated`, `symbol_sibling` and skips negative categories (`unmapped`, `no_gene`, `none`, `rejected`, `failed`, `skip`, `skipped`, `excluded`, `ambiguous`). An unknown non-empty status that still carries an FBgn is processed with a warning rather than silently dropped. Filtering on `status == "ok"` alone would yield **zero** production motif nodes.
+6. **Background Frequencies:**
+   MEME headers may wrap the A/C/G/T background frequencies across several lines; the parser consumes every consecutive base/frequency pair until the first `MOTIF`/`URL` line, falling back to uniform `0.25` when absent. The raw PPM and background are retained by `parse_meme_file()` so they can be validated independently.
 
 ### File Locations
 - Sample MEME input: `samples/dmel/jaspar/dmel_jaspar_v4.meme`
@@ -770,15 +774,50 @@ These motif nodes provide the necessary target nodes for the `motif_diff_tf_snp`
 - Sample Status TSV: `samples/dmel/jaspar/dmel_motif_status.tsv`
 - Full Production Dataset (Bizon server): `/mnt/hdd_1/biocypher-kg/input/dmel/jaspar/`
 
+### Dataset Validation
+`scripts/jaspar/validate_jaspar_dataset.py` audits a MEME + mapping pair before or after a build. It checks PPM dimensions, finite/non-negative probabilities, column sums, FlyBase ID syntax, `n_partners` consistency, MEME/mapping ID intersections, deduplication, and the node counts the adapter would produce:
+
+```bash
+python scripts/jaspar/validate_jaspar_dataset.py \
+    --meme samples/dmel/jaspar/dmel_jaspar_v4.meme \
+    --map  samples/dmel/jaspar/dmel_motif_map_v4.tsv
+```
+
+On the sample it reports 4 MEME matrices, 5 mapping rows (`ok=4, unmapped=1`), 2 heterodimers, 5 generated nodes and 0 duplicate node IDs.
+
+For the full dataset, add `--expected-motifs 357` to assert the JASPAR 2026 dmel count. The count is only asserted when the flag is supplied, so future JASPAR releases do not fail for the wrong reason:
+
+```bash
+python scripts/jaspar/validate_jaspar_dataset.py \
+    --meme /mnt/hdd_1/biocypher-kg/input/dmel/jaspar/dmel_jaspar_v4.meme \
+    --map  /mnt/hdd_1/biocypher-kg/input/dmel/jaspar/dmel_motif_map_v4.tsv \
+    --expected-motifs 357
+```
+
 ### Running and Validating
 - Run unit & integration tests:
   ```bash
-  pytest test/test_jaspar_motif_adapter.py -v
+  pytest test/test_jaspar_motif_adapter.py test/test_motif_diff_adapter.py -v
   ```
-- Build Drosophila sample graph:
+- Build the Drosophila sample graph (JASPAR + MotifDiff edges only):
   ```bash
-  python create_knowledge_graph.py --species dmel --dataset sample --writer-type neo4j --no-checkpoint
+  python create_knowledge_graph.py --species dmel --dataset sample \
+      --output-dir /tmp/output_dmel_jaspar \
+      --writer-type neo4j --no-checkpoint \
+      --include-adapters "*motif*" \
+      --no-generate-data-source-schemas --max-workers 1
   ```
+  Observed locally: `Filtered to 2/112 adapters`, `nodes: 5`, `edges: 14`. Node IDs in `nodes_motif.csv` are upper-cased by `Neo4jCSVWriter.preprocess_id` (`FBGN0000210`, ...), and every `edges_snp_alters_binding_motif.csv` target resolves to one of those node IDs, including both heterodimer partners (`FBGN0000546`/`FBGN0003964`, `FBGN0000413`/`FBGN0003900`). This run uses the small hand-built smoke fixture `samples/dmel/motif_diff/_mono_probNorm_average.diff` (3 variants x 4 mapped motif columns + 2 ignored columns) purely to prove the JASPAR node IDs and MotifDiff edge targets line up; it is **not** production data and the `nodes: 5` / `edges: 14` counts are not production metrics.
+- Full dataset pipeline (run on Bizon, where the input path exists):
+  ```bash
+  python create_knowledge_graph.py --species dmel --dataset full \
+      --output-dir /path/to/output_dmel_full \
+      --writer-type neo4j --no-checkpoint \
+      --include-adapters "*motif*" \
+      --no-generate-data-source-schemas --max-workers 1
+  ```
+  **Status:** full-dataset execution has **not** been run from this development machine because `/mnt/hdd_1/biocypher-kg/input/dmel/jaspar/` is not mounted here. Do not treat the sample metrics as production metrics; run the validator command above on the server first and record its output.
+
 
 ## Open / to revisit
 
