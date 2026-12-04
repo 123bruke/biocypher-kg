@@ -13,7 +13,7 @@ nodes:
       taxon_id: int
     coordinates:
       source_convention: 0-based half-open
-      source_assembly: BDGP6.46
+      source_assembly: BDGP6.54
       start_offset: 1
       end_offset: 0
       note: RNAcentral genome_coordinates BED

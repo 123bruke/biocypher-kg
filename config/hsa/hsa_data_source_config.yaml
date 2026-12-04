@@ -117,7 +117,12 @@ dgv:
 enhancer_atlas:
   name: EnhancerAtlas (SingleCellDB)
   extract: false
+  # Raw hg19 download. lift_enhancer_atlas.py lifts it to GRCh38 into enhancer_atlas/
+  # (bed/, enhancer_gene/, ep_only_nodes.bed), which is what the adapter reads.
+  subdir: non_lifted
   bed_url: http://singlecelldb.com/data/download/species_enh_bed.tar.gz
+  # per-tissue BEDs (enhancer/<species>/<tissue>.bed), the node source of the adapter
+  tissue_bed_url: http://singlecelldb.com/data/download/enhancer.tar.tgz
   ep_base_url: http://singlecelldb.com/data/AllEPs/hs
   tissues:
     - A375
@@ -230,6 +235,11 @@ enhancer_atlas:
     - U2OS
     - VCaP
     - ZR75-30
+  # The lifted folder (not the raw download) is what sample generation reads. It is found by
+  # summary.txt, which only lift_enhancer_atlas.py writes: raw hg19/dm3 files (non_lifted/, or
+  # the merged BED of older layouts) never match it.
+  local_files:
+    enhancer_atlas_lifted: {pattern: "enhancer_atlas/summary.txt", stable_name: "enhancer_atlas"}
 
 # fabian:  <----::: deleted
 #   name: Fabian
@@ -242,8 +252,6 @@ enhancer_atlas:
 #   name: FAVOR
 #   url:
 #     chr16: https://dataverse.harvard.edu/api/access/datafile/6388551/   # file in the url: FAVOR.FullDB.Chr16.tar.gz
-  local_files:
-    enhancer_atlas_bed: {pattern: "enhancer_atlas/hs.bed.gz", stable_name: "enhancer_atlas/hs.bed.gz"}
 
 epd:
   name: Eukaryotic Promoter Database
@@ -260,24 +268,26 @@ gaf:
     gaf: {pattern: "gaf/goa_human.gaf.gz", stable_name: "gaf/goa_human.gaf.gz"}
 
 gencode:
-  name: GENCODE v49
+  name: GENCODE v50
   version: {strategy: url_regex, pattern: 'gencode\.(v\d+)\.', vtype: sequential}
   source_url: https://www.gencodegenes.org/
   extract: false
   url:
-    # Pinned to release_49/ (not latest_release/, which now serves v50+ and
-    # 404s on these v49-named files) -- the v49 pin matches gencode_gene_adapter.py's
-    # self.version and adapters/__init__.py's SPECIES_INFO features_data_url, both
-    # hardcoded to v49 too. Bumping the pin means updating all three together.
+    # Pinned to release_50/, not latest_release/: latest_release/ only holds the
+    # newest release, so these versioned file names disappear from it at the next
+    # GENCODE release. To move to a newer release, change it here, in
+    # adapters/__init__.py's SPECIES_INFO features_data_url and in the gencode
+    # filepaths of config/hsa/hsa_adapters_config.yaml (the adapters read the
+    # release from the file name).
     #
     # Primary assembly, reference chromosomes only -- used by the real KG
     # adapters (gencode_gene_adapter.py etc, see hsa_adapters_config.yaml).
-    - https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_49/gencode.v49.annotation.gtf.gz
+    - https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_50/gencode.v50.annotation.gtf.gz
     # Comprehensive: reference chromosomes + scaffolds + assembly patches +
     # alternate loci (haplotypes) -- used by scripts/generate_connected_sample.py's
     # gene<->transcript backbone map (SOURCE_FILES["hsa"]["gtf"]), which wants the
     # widest possible transcript coverage for genes on alternate loci.
-    - https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_49/gencode.v49.chr_patch_hapl_scaff.annotation.gtf.gz
+    - https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_50/gencode.v50.chr_patch_hapl_scaff.annotation.gtf.gz
   local_files:
     gtf: {pattern: "gencode/gencode.v*.chr_patch_hapl_scaff.annotation.gtf.gz", stable_name: "ensembl/gencode.gtf.gz"}
 
@@ -316,8 +326,8 @@ hpo:
   name: Human Phenotype Ontology Phenotype and disease associations
   version: {strategy: url_regex, pattern: 'releases/download/v(\d{4}-\d{2}-\d{2})/', vtype: date}
   url:
-  - https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2025-11-24/genes_to_disease.txt
-  - https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2025-11-24/genes_to_phenotype.txt
+  - https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2026-09-01/genes_to_disease.txt
+  - https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2026-09-01/genes_to_phenotype.txt
   local_files:
     hpo_gene_disease: {pattern: "hpo/genes_to_disease.txt", stable_name: "hpo/genes_to_disease.txt"}
     hpo_gene_phenotype: {pattern: "hpo/genes_to_phenotype.txt", stable_name: "hpo/genes_to_phenotype.txt"}
@@ -397,8 +407,8 @@ string:
   version: {strategy: url_regex, pattern: 'protein\.links\.(?:detailed\.)?(v[\d.]+)', vtype: semver}
   extract: false
   url:
-    - https://stringdb-downloads.org/download/protein.links.v12.0/9606.protein.links.v12.0.txt.gz
-    - https://stringdb-downloads.org/download/protein.links.detailed.v12.0/9606.protein.links.detailed.v12.0.txt.gz
+    - https://stringdb-downloads.org/download/protein.links.v12.5/9606.protein.links.v12.5.txt.gz
+    - https://stringdb-downloads.org/download/protein.links.detailed.v12.5/9606.protein.links.detailed.v12.5.txt.gz
   local_files:
     string_coexpression: {pattern: "string/9606.protein.links.detailed.v*.txt.gz", stable_name: "string/9606.protein.links.detailed.txt.gz"}
     string_ppi: {pattern: "string/9606.protein.links.v*.txt.gz", stable_name: "string/9606.protein.links.txt.gz"}

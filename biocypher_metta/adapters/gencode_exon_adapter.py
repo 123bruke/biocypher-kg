@@ -1,3 +1,4 @@
+import re
 import gzip
 from biocypher_metta.adapters import Adapter
 from biocypher_metta.adapters.helpers import check_genomic_location
@@ -90,7 +91,9 @@ class GencodeExonAdapter(Adapter):
         self.taxon_id = taxon_id
         self.dataset = 'gencode_exon'
         self.source = 'GENCODE'
-        self.version = 'v49'                                # this should be exttracted from the file
+        # Release from the file name, e.g. gencode.v50.annotation.gtf.gz -> 'v50' (mouse: gencode.vM38... -> 'vM38').
+        match = re.search(r'gencode\.(vM?\d+)', str(filepath))
+        self.version = match.group(1) if match else None
         self.source_url = 'https://www.gencodegenes.org/'
 
         super(GencodeExonAdapter, self).__init__(write_properties, add_provenance)

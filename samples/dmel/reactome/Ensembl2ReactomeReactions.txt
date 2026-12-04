@@ -152,12 +152,6 @@ FBgn0000559	R-DME-6800434	https://reactome.org/PathwayBrowser/#/R-DME-6800434	Ex
 FBgn0000559	R-DME-8932243	https://reactome.org/PathwayBrowser/#/R-DME-8932243	EEF2KMT transfers 3xCH3 from 3xAdoMet to EEF2	IEA	Drosophila melanogaster
 FBgn0000579	R-DME-70494	https://reactome.org/PathwayBrowser/#/R-DME-70494	Enolase dimers (ENO1,2,3) convert PEP to 2PG	IEA	Drosophila melanogaster
 FBgn0000579	R-DME-71660	https://reactome.org/PathwayBrowser/#/R-DME-71660	Enolase dimers dehydrates 2PG	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-430308	https://reactome.org/PathwayBrowser/#/R-DME-430308	PARVB interacts with Alpha-actinin	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-432164	https://reactome.org/PathwayBrowser/#/R-DME-432164	Ca2+ influx into the post-synaptic cell	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-438037	https://reactome.org/PathwayBrowser/#/R-DME-438037	Membrane depolarization upon activation of Ca impermeable AMPA receptors	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-481007	https://reactome.org/PathwayBrowser/#/R-DME-481007	Exocytosis of platelet alpha granule contents	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-9018787	https://reactome.org/PathwayBrowser/#/R-DME-9018787	RHOBTB2 binds interacting proteins at the endosome membrane	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-9693125	https://reactome.org/PathwayBrowser/#/R-DME-9693125	RHOF binds effectors at the plasma membrane	IEA	Drosophila melanogaster
 FBgn0000996	R-DME-68712	https://reactome.org/PathwayBrowser/#/R-DME-68712	The geminin component of geminin:Cdt1 complexes is ubiquitinated, releasing Cdt1	IEA	Drosophila melanogaster
 FBgn0000996	R-DME-68919	https://reactome.org/PathwayBrowser/#/R-DME-68919	Mcm10 associates with the pre-replicative complex, stabilizing Mcm2-7	IEA	Drosophila melanogaster
 FBgn0000996	R-DME-68940	https://reactome.org/PathwayBrowser/#/R-DME-68940	Cdt1 is displaced from the pre-replicative complex	IEA	Drosophila melanogaster
@@ -230,18 +224,6 @@ FBgn0001218	R-DME-5251955	https://reactome.org/PathwayBrowser/#/R-DME-5251955	HS
 FBgn0001218	R-DME-5251959	https://reactome.org/PathwayBrowser/#/R-DME-5251959	HSP40s activate intrinsic ATPase activity of HSP70s in the cytosol	IEA	Drosophila melanogaster
 FBgn0001218	R-DME-5252041	https://reactome.org/PathwayBrowser/#/R-DME-5252041	NPC transports Hikeshi:HSP70s:ATP from cytosol to nucleoplasm	IEA	Drosophila melanogaster
 FBgn0001218	R-DME-5252079	https://reactome.org/PathwayBrowser/#/R-DME-5252079	HSP110s exchange ATP for ADP on HSP70s:ADP	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-5251942	https://reactome.org/PathwayBrowser/#/R-DME-5251942	Hikeshi binds HSP70s:ATP	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-5251955	https://reactome.org/PathwayBrowser/#/R-DME-5251955	HSP40s activate intrinsic ATPase activity of HSP70s in the nucleoplasm	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-5251959	https://reactome.org/PathwayBrowser/#/R-DME-5251959	HSP40s activate intrinsic ATPase activity of HSP70s in the cytosol	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-5252041	https://reactome.org/PathwayBrowser/#/R-DME-5252041	NPC transports Hikeshi:HSP70s:ATP from cytosol to nucleoplasm	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-5252079	https://reactome.org/PathwayBrowser/#/R-DME-5252079	HSP110s exchange ATP for ADP on HSP70s:ADP	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-6788523	https://reactome.org/PathwayBrowser/#/R-DME-6788523	NUBPL transfers 4Fe-4S to Complex I subunits	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-6788556	https://reactome.org/PathwayBrowser/#/R-DME-6788556	NUBPL transfers 4Fe-4S to NDUFV1, V2	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-9838035	https://reactome.org/PathwayBrowser/#/R-DME-9838035	CLPXP binds mitochondrial matrix proteins	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-9838081	https://reactome.org/PathwayBrowser/#/R-DME-9838081	LONP1 degrades mitochondrial matrix proteins	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-9838093	https://reactome.org/PathwayBrowser/#/R-DME-9838093	LONP1 binds mitochondrial matrix proteins	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-9838289	https://reactome.org/PathwayBrowser/#/R-DME-9838289	CLPXP degrades mitochondrial matrix proteins	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-9866272	https://reactome.org/PathwayBrowser/#/R-DME-9866272	2Fe-2S is inserted in UQCRFS1	IEA	Drosophila melanogaster
 FBgn0001248	R-DME-389540	https://reactome.org/PathwayBrowser/#/R-DME-389540	isocitrate + NADP+ => 2-oxoglutarate + CO2 + NADPH + H+	IEA	Drosophila melanogaster
 FBgn0001248	R-DME-389550	https://reactome.org/PathwayBrowser/#/R-DME-389550	isocitrate + NADP+ => 2-oxoglutarate + CO2 + NADPH + H+	IEA	Drosophila melanogaster
 FBgn0001248	R-DME-6798745	https://reactome.org/PathwayBrowser/#/R-DME-6798745	Exocytosis of tertiary granule lumen proteins	IEA	Drosophila melanogaster
@@ -256,10 +238,6 @@ FBgn0001942	R-DME-430021	https://reactome.org/PathwayBrowser/#/R-DME-430021	PAN2
 FBgn0001942	R-DME-72621	https://reactome.org/PathwayBrowser/#/R-DME-72621	Ribosomal scanning 	IEA	Drosophila melanogaster
 FBgn0001942	R-DME-72631	https://reactome.org/PathwayBrowser/#/R-DME-72631	Formation of the cap-binding eIF4F complex	IEA	Drosophila melanogaster
 FBgn0001942	R-DME-72697	https://reactome.org/PathwayBrowser/#/R-DME-72697	Start codon recognition	IEA	Drosophila melanogaster
-FBgn0002466	R-DME-5671970	https://reactome.org/PathwayBrowser/#/R-DME-5671970	Activated CIT binds KIF14 and PRC1	IEA	Drosophila melanogaster
-FBgn0002466	R-DME-5671993	https://reactome.org/PathwayBrowser/#/R-DME-5671993	CIT-3 binds DLG4	IEA	Drosophila melanogaster
-FBgn0002466	R-DME-9013009	https://reactome.org/PathwayBrowser/#/R-DME-9013009	RHOA binds effectors at the plasma membrane	IEA	Drosophila melanogaster
-FBgn0002466	R-DME-9013145	https://reactome.org/PathwayBrowser/#/R-DME-9013145	RAC1 binds effectors at the plasma membrane	IEA	Drosophila melanogaster
 FBgn0002579	R-DME-156826	https://reactome.org/PathwayBrowser/#/R-DME-156826	Dissociation of L13a from the 60s ribosomal subunit	IEA	Drosophila melanogaster
 FBgn0002579	R-DME-1799332	https://reactome.org/PathwayBrowser/#/R-DME-1799332	Nascent polypeptide:mRNA:ribosome complex binds signal recognition particle (SRP)	IEA	Drosophila melanogaster
 FBgn0002579	R-DME-72671	https://reactome.org/PathwayBrowser/#/R-DME-72671	eIF5B:GTP is hydrolyzed and released	IEA	Drosophila melanogaster
@@ -317,7 +295,6 @@ FBgn0002626	R-DME-9954723	https://reactome.org/PathwayBrowser/#/R-DME-9954723	NE
 FBgn0002626	R-DME-9954730	https://reactome.org/PathwayBrowser/#/R-DME-9954730	PELO:HBS1L-1:GTP binds 80S ribosome:non-stop mRNA:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
 FBgn0002626	R-DME-9954919	https://reactome.org/PathwayBrowser/#/R-DME-9954919	ABCE1:ATP binds PELO:HBS1L-1:GTP:80S ribosome:non-stop mRNA:peptidyl-tRNA with nascent peptide and HBS1L-1:GDP is released	IEA	Drosophila melanogaster
 FBgn0002626	R-DME-9955731	https://reactome.org/PathwayBrowser/#/R-DME-9955731	ABCE1:PELO:80S Ribosome:non-stop mRNA:peptidyl-tRNA with elongating peptide dissociates yielding ABCE1:40S ribosomal subunit, PELO, and 60S ribosomal subunit:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
-FBgn0002638	R-DME-9624845	https://reactome.org/PathwayBrowser/#/R-DME-9624845	RCC1 stimulates GDP to GTP exchange on RAN	IEA	Drosophila melanogaster
 FBgn0002783	R-DME-3215448	https://reactome.org/PathwayBrowser/#/R-DME-3215448	SWI/SNF chromatin remodelling complex enhances MEP50:PRMT5 methyltransferase activity	IEA	Drosophila melanogaster
 FBgn0002783	R-DME-5205861	https://reactome.org/PathwayBrowser/#/R-DME-5205861	COPRS:CCND1:CDK4:PRMT5:pT5-WDR77 methylates arginine-4 of histone H4 (H4R3)	IEA	Drosophila melanogaster
 FBgn0002783	R-DME-8938217	https://reactome.org/PathwayBrowser/#/R-DME-8938217	RUNX1 binds the SWI/SNF complex	IEA	Drosophila melanogaster
@@ -1655,48 +1632,6 @@ FBgn0004106	R-DME-9929533	https://reactome.org/PathwayBrowser/#/R-DME-9929533	CC
 FBgn0004106	R-DME-9929535	https://reactome.org/PathwayBrowser/#/R-DME-9929535	CCNA:CDK1 phosphorylates WEE1	IEA	Drosophila melanogaster
 FBgn0004106	R-DME-9929717	https://reactome.org/PathwayBrowser/#/R-DME-9929717	CCNA:CDK1 phosphorylates FZR1	IEA	Drosophila melanogaster
 FBgn0004106	R-DME-9929935	https://reactome.org/PathwayBrowser/#/R-DME-9929935	CCNA:CDK1 phosphorylates CDC25B	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-1363303	https://reactome.org/PathwayBrowser/#/R-DME-1363303	p130 (RBL2) in complex with E2F4/5:DP1/2 binds to cyclin E/A:CDK2	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-1363306	https://reactome.org/PathwayBrowser/#/R-DME-1363306	p130 (RBL2) binds Cyclin E/A:CDK2	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-1363311	https://reactome.org/PathwayBrowser/#/R-DME-1363311	p107 (RBL1) in complex with E2F4:DP1/2 binds to cyclin E/A:CDK2	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-1363314	https://reactome.org/PathwayBrowser/#/R-DME-1363314	p107 (RBL1) binds CyclinE/A:CDK2	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-157906	https://reactome.org/PathwayBrowser/#/R-DME-157906	Translocation of Cyclin E:Cdk2 complex to the nucleus	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-174054	https://reactome.org/PathwayBrowser/#/R-DME-174054	Formation of Cyclin A:Cdk2 complexes	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-174079	https://reactome.org/PathwayBrowser/#/R-DME-174079	Phosphorylation of Cdh1 by Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-174110	https://reactome.org/PathwayBrowser/#/R-DME-174110	Cdc25A mediated dephosphorylation of Cyclin A:phospho-Cdk2	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-174164	https://reactome.org/PathwayBrowser/#/R-DME-174164	Phosphorylation of Cyclin A:Cdk2 at Tyr 15	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-174273	https://reactome.org/PathwayBrowser/#/R-DME-174273	Translocation of Cyclin A:Cdk2 complexes to the nucleus	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-176298	https://reactome.org/PathwayBrowser/#/R-DME-176298	Activation of claspin	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-176318	https://reactome.org/PathwayBrowser/#/R-DME-176318	Loading of claspin onto DNA during replication origin firing	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-187520	https://reactome.org/PathwayBrowser/#/R-DME-187520	Cyclin E/A:Cdk2-mediated  phosphorylation of p27/p21	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-187552	https://reactome.org/PathwayBrowser/#/R-DME-187552	Binding of phospho-p27/p21:Cdk2:Cyclin E/A to the SCF(Skp2):Cks1 complex	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-187574	https://reactome.org/PathwayBrowser/#/R-DME-187574	Degradation of ubiquitinated p27/p21 by the 26S proteasome	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-187575	https://reactome.org/PathwayBrowser/#/R-DME-187575	Ubiquitination of phospho-p27/p21	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-187916	https://reactome.org/PathwayBrowser/#/R-DME-187916	Cyclin A:Cdk2 mediated phosphorylation of p27/p21	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-187934	https://reactome.org/PathwayBrowser/#/R-DME-187934	Inactivation of Cyclin A:Cdk2 complexes by p27/p21	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-187937	https://reactome.org/PathwayBrowser/#/R-DME-187937	Association of Cyclin A:phospho-Cdk2(Thr 160) with E2F1/E2F3	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-187948	https://reactome.org/PathwayBrowser/#/R-DME-187948	Phosphorylation of proteins involved in the G1/S transition by Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-187949	https://reactome.org/PathwayBrowser/#/R-DME-187949	CAK-mediated phosphorylation of Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-187959	https://reactome.org/PathwayBrowser/#/R-DME-187959	Phosphorylation of E2F1/E2F3 by Cyclin A:phosph-Cdk2(Thr 160)	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-188350	https://reactome.org/PathwayBrowser/#/R-DME-188350	CAK-mediated phosphorylation of Cyclin E:Cdk2	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-188371	https://reactome.org/PathwayBrowser/#/R-DME-188371	Association of Cyclin A:Cdk2 with Cdh1	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-188386	https://reactome.org/PathwayBrowser/#/R-DME-188386	Association of Rb with Cyclin E:Cdk2 complexes	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-188390	https://reactome.org/PathwayBrowser/#/R-DME-188390	Cyclin E:CDK2-mediated phosphorylation of RB1	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-3788705	https://reactome.org/PathwayBrowser/#/R-DME-3788705	CDKN1A (p21) prevents phosphorylation of Cdh1 by Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-3788708	https://reactome.org/PathwayBrowser/#/R-DME-3788708	CDKN1A (p21) prevents association of Cyclin A:Cdk2 with Cdh1	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-5684096	https://reactome.org/PathwayBrowser/#/R-DME-5684096	CDK2 phosphorylates RBBP8	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-6805109	https://reactome.org/PathwayBrowser/#/R-DME-6805109	CDK2 phosphorylates TP53	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-68914	https://reactome.org/PathwayBrowser/#/R-DME-68914	DNA polymerase alpha:primase binds at the origin	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-68916	https://reactome.org/PathwayBrowser/#/R-DME-68916	DNA Replication Factor A (RPA) associates with the pre-replicative complex at the origin	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-68917	https://reactome.org/PathwayBrowser/#/R-DME-68917	Cdc45 associates with the pre-replicative complex at the origin	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-68944	https://reactome.org/PathwayBrowser/#/R-DME-68944	Orc1 is phosphorylated by cyclin A/CDK2	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-68960	https://reactome.org/PathwayBrowser/#/R-DME-68960	DNA polymerase epsilon binds at the origin	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69005	https://reactome.org/PathwayBrowser/#/R-DME-69005	Cdc6 protein is phosphorylated by CDK	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69191	https://reactome.org/PathwayBrowser/#/R-DME-69191	Formation of Cyclin E:Cdk2 complexes	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69195	https://reactome.org/PathwayBrowser/#/R-DME-69195	Phosphorylation of Cyclin E:CDK2 complexes by WEE1	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69199	https://reactome.org/PathwayBrowser/#/R-DME-69199	Dephosphorylation of Cyclin E:Cdk2 complexes by Cdc25A	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69562	https://reactome.org/PathwayBrowser/#/R-DME-69562	Inactivation of Cyclin E:Cdk2 complexes by p27/p21	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-9018017	https://reactome.org/PathwayBrowser/#/R-DME-9018017	RB1 binds and inhibits E2F1/2/3:DP1/2 complexes	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-9624120	https://reactome.org/PathwayBrowser/#/R-DME-9624120	CEBPA binds CDK2	IEA	Drosophila melanogaster
 FBgn0004403	R-DME-156808	https://reactome.org/PathwayBrowser/#/R-DME-156808	Formation of translation initiation complexes yielding circularized Ceruloplasmin mRNA in a  'closed-loop' conformation	IEA	Drosophila melanogaster
 FBgn0004403	R-DME-156823	https://reactome.org/PathwayBrowser/#/R-DME-156823	Association of phospho-L13a with GAIT element of Ceruloplasmin mRNA	IEA	Drosophila melanogaster
 FBgn0004403	R-DME-157849	https://reactome.org/PathwayBrowser/#/R-DME-157849	Formation of translation initiation complexes containing mRNA that does not circularize	IEA	Drosophila melanogaster
@@ -1771,38 +1706,6 @@ FBgn0004867	R-DME-9954919	https://reactome.org/PathwayBrowser/#/R-DME-9954919	AB
 FBgn0004867	R-DME-9955731	https://reactome.org/PathwayBrowser/#/R-DME-9955731	ABCE1:PELO:80S Ribosome:non-stop mRNA:peptidyl-tRNA with elongating peptide dissociates yielding ABCE1:40S ribosomal subunit, PELO, and 60S ribosomal subunit:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
 FBgn0004888	R-DME-70997	https://reactome.org/PathwayBrowser/#/R-DME-70997	SUCLG1/A2 cleaves succinyl-CoA	IEA	Drosophila melanogaster
 FBgn0004888	R-DME-71775	https://reactome.org/PathwayBrowser/#/R-DME-71775	SUCLG1/G2 cleaves succinyl-CoA	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-110307	https://reactome.org/PathwayBrowser/#/R-DME-110307	REV1 binds AP-dsDNA	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-110308	https://reactome.org/PathwayBrowser/#/R-DME-110308	REV1 inserts dCMP opposite to AP sites in DNA	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-110311	https://reactome.org/PathwayBrowser/#/R-DME-110311	POLZ extends translesion synthesis	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-110316	https://reactome.org/PathwayBrowser/#/R-DME-110316	POLH binds monoUb:K164-PCNA at damaged TT-CPD-DNA template	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-110317	https://reactome.org/PathwayBrowser/#/R-DME-110317	Insertion of correct bases opposite the lesion by POLH	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-110319	https://reactome.org/PathwayBrowser/#/R-DME-110319	Elongation by POLH	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-110368	https://reactome.org/PathwayBrowser/#/R-DME-110368	POLD,POLE-mediated DNA strand displacement synthesis	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-110371	https://reactome.org/PathwayBrowser/#/R-DME-110371	LIG1 binds APEX1 and PCNA at SSB	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5651805	https://reactome.org/PathwayBrowser/#/R-DME-5651805	LIG1 bound to APEX1 and PCNA ligates SSB	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5652005	https://reactome.org/PathwayBrowser/#/R-DME-5652005	RAD18:UBE2B or RBX1:CUL4:DDB1:DTL ubiquitin ligase complex binds PCNA:POLD,POLE:RPA:RFC associated with damaged dsDNA	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5652009	https://reactome.org/PathwayBrowser/#/R-DME-5652009	RAD18:UBE2B or RBX1:CUL4:DDB1:DTL monoubiquitinates PCNA	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5652151	https://reactome.org/PathwayBrowser/#/R-DME-5652151	REV1 recruits POLZ to (AP:Cyt)-DNA Template	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5653780	https://reactome.org/PathwayBrowser/#/R-DME-5653780	USP43 binds ISG:K164,ISG:K168-PCNA	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5653838	https://reactome.org/PathwayBrowser/#/R-DME-5653838	POLD,POLE binds deISGylated PCNA after TLS	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5654985	https://reactome.org/PathwayBrowser/#/R-DME-5654985	SPRTN recruits VCP to monoUb:K164-PCNA associated with POLH	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5654986	https://reactome.org/PathwayBrowser/#/R-DME-5654986	SPRTN binds monoUb:K164-PCNA associated with POLH	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5654989	https://reactome.org/PathwayBrowser/#/R-DME-5654989	SPRTN:VCP-mediated release of POLH from monoUb:K164-PCNA	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5655466	https://reactome.org/PathwayBrowser/#/R-DME-5655466	USP1:WDR48 deubiquitinates monoUb:K164-PCNA	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5655481	https://reactome.org/PathwayBrowser/#/R-DME-5655481	USP1:WDR48 binds monoUb:K164-PCNA	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5655892	https://reactome.org/PathwayBrowser/#/R-DME-5655892	POLK incorporates dNMP opposite to damaged DNA base	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5655965	https://reactome.org/PathwayBrowser/#/R-DME-5655965	POLK and POLZ cooperate in elongation of mispaired primer termini	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5656105	https://reactome.org/PathwayBrowser/#/R-DME-5656105	POLI simultaneously binds REV1 and monoUb:K164-PCNA at damaged DNA	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5656148	https://reactome.org/PathwayBrowser/#/R-DME-5656148	POLI incorporates dNMP opposite to damaged DNA base	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5656158	https://reactome.org/PathwayBrowser/#/R-DME-5656158	POLZ elongates POLI-incorporated dNMP	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5690213	https://reactome.org/PathwayBrowser/#/R-DME-5690213	DNA polymerases delta, epsilon or kappa bind the GG-NER site	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5691001	https://reactome.org/PathwayBrowser/#/R-DME-5691001	Repair DNA synthesis of ~27-30 bases long patch by POLD, POLE or POLK in GG-NER	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-6782208	https://reactome.org/PathwayBrowser/#/R-DME-6782208	Repair DNA synthesis of ~27-30 bases long patch by POLD, POLE or POLK in TC-NER	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-6782211	https://reactome.org/PathwayBrowser/#/R-DME-6782211	DNA polymerases delta, epsilon or kappa bind the TC-NER site	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-6782227	https://reactome.org/PathwayBrowser/#/R-DME-6782227	Ligation of newly synthesized repair patch to incised DNA in TC-NER	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-69053	https://reactome.org/PathwayBrowser/#/R-DME-69053	RFC binding displaces Pol Alpha	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-69063	https://reactome.org/PathwayBrowser/#/R-DME-69063	Loading of PCNA - Sliding Clamp Formation	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-69068	https://reactome.org/PathwayBrowser/#/R-DME-69068	RFC dissociates after sliding clamp formation	IEA	Drosophila melanogaster
 FBgn0004926	R-DME-156808	https://reactome.org/PathwayBrowser/#/R-DME-156808	Formation of translation initiation complexes yielding circularized Ceruloplasmin mRNA in a  'closed-loop' conformation	IEA	Drosophila melanogaster
 FBgn0004926	R-DME-156823	https://reactome.org/PathwayBrowser/#/R-DME-156823	Association of phospho-L13a with GAIT element of Ceruloplasmin mRNA	IEA	Drosophila melanogaster
 FBgn0004926	R-DME-157849	https://reactome.org/PathwayBrowser/#/R-DME-157849	Formation of translation initiation complexes containing mRNA that does not circularize	IEA	Drosophila melanogaster
@@ -2218,9 +2121,18 @@ FBgn0014026	R-DME-9954919	https://reactome.org/PathwayBrowser/#/R-DME-9954919	AB
 FBgn0014026	R-DME-9955731	https://reactome.org/PathwayBrowser/#/R-DME-9955731	ABCE1:PELO:80S Ribosome:non-stop mRNA:peptidyl-tRNA with elongating peptide dissociates yielding ABCE1:40S ribosomal subunit, PELO, and 60S ribosomal subunit:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
 FBgn0014127	R-DME-2529015	https://reactome.org/PathwayBrowser/#/R-DME-2529015	Dephosphorylation of CK2-modified condensin I	IEA	Drosophila melanogaster
 FBgn0014127	R-DME-2529020	https://reactome.org/PathwayBrowser/#/R-DME-2529020	CK2 phosphorylates condensin I subunits	IEA	Drosophila melanogaster
-FBgn0014411	R-DME-3247836	https://reactome.org/PathwayBrowser/#/R-DME-3247836	Retromer recycles WLS to the Golgi	IEA	Drosophila melanogaster
-FBgn0014411	R-DME-3247839	https://reactome.org/PathwayBrowser/#/R-DME-3247839	Retromer associates with WLS	IEA	Drosophila melanogaster
-FBgn0014411	R-DME-3247849	https://reactome.org/PathwayBrowser/#/R-DME-3247849	WLS dissociates from retromer	IEA	Drosophila melanogaster
+FBgn0014366	R-DME-9770131	https://reactome.org/PathwayBrowser/#/R-DME-9770131	Formation of the Spliceosomal B* complex	IEA	Drosophila melanogaster
+FBgn0014366	R-DME-9943567	https://reactome.org/PathwayBrowser/#/R-DME-9943567	CHD1:H3K4me3 interacts with post-initiation transcription complexes	IEA	Drosophila melanogaster
+FBgn0014366	R-DME-9970141	https://reactome.org/PathwayBrowser/#/R-DME-9970141	Core CPA complex binds capped pre-mRNA	IEA	Drosophila melanogaster
+FBgn0014366	R-DME-9970189	https://reactome.org/PathwayBrowser/#/R-DME-9970189	PABPN1-stimulated PAPOL synthesizes polyA tail at distal 3'UTR PAS	IEA	Drosophila melanogaster
+FBgn0014366	R-DME-9970190	https://reactome.org/PathwayBrowser/#/R-DME-9970190	PP1 dephosphorylates RNA Pol II	IEA	Drosophila melanogaster
+FBgn0014366	R-DME-9970191	https://reactome.org/PathwayBrowser/#/R-DME-9970191	RBBP6 activates CPSF complex	IEA	Drosophila melanogaster
+FBgn0014366	R-DME-9970318	https://reactome.org/PathwayBrowser/#/R-DME-9970318	PABPN1-stimulated PAPOL synthesizes polyA tail at proximal 3'UTR PAS	IEA	Drosophila melanogaster
+FBgn0014366	R-DME-9970320	https://reactome.org/PathwayBrowser/#/R-DME-9970320	PABPN1-stimulated PAPOL synthesizes polyA tail at intronic PAS	IEA	Drosophila melanogaster
+FBgn0014391	R-DME-164832	https://reactome.org/PathwayBrowser/#/R-DME-164832	ATPase synthesizes ATP	IEA	Drosophila melanogaster
+FBgn0014391	R-DME-164834	https://reactome.org/PathwayBrowser/#/R-DME-164834	Enzyme-bound ATP is released	IEA	Drosophila melanogaster
+FBgn0014391	R-DME-164840	https://reactome.org/PathwayBrowser/#/R-DME-164840	ADP and Pi bind to ATPase	IEA	Drosophila melanogaster
+FBgn0014391	R-DME-8949580	https://reactome.org/PathwayBrowser/#/R-DME-8949580	F1Fo ATP synthase dimerizes	IEA	Drosophila melanogaster
 FBgn0014861	R-DME-176298	https://reactome.org/PathwayBrowser/#/R-DME-176298	Activation of claspin	IEA	Drosophila melanogaster
 FBgn0014861	R-DME-176318	https://reactome.org/PathwayBrowser/#/R-DME-176318	Loading of claspin onto DNA during replication origin firing	IEA	Drosophila melanogaster
 FBgn0014861	R-DME-68914	https://reactome.org/PathwayBrowser/#/R-DME-68914	DNA polymerase alpha:primase binds at the origin	IEA	Drosophila melanogaster
@@ -2305,20 +2217,6 @@ FBgn0015270	R-DME-68919	https://reactome.org/PathwayBrowser/#/R-DME-68919	Mcm10 
 FBgn0015270	R-DME-68940	https://reactome.org/PathwayBrowser/#/R-DME-68940	Cdt1 is displaced from the pre-replicative complex	IEA	Drosophila melanogaster
 FBgn0015270	R-DME-68944	https://reactome.org/PathwayBrowser/#/R-DME-68944	Orc1 is phosphorylated by cyclin A/CDK2	IEA	Drosophila melanogaster
 FBgn0015270	R-DME-68960	https://reactome.org/PathwayBrowser/#/R-DME-68960	DNA polymerase epsilon binds at the origin	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-176298	https://reactome.org/PathwayBrowser/#/R-DME-176298	Activation of claspin	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-176318	https://reactome.org/PathwayBrowser/#/R-DME-176318	Loading of claspin onto DNA during replication origin firing	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-68603	https://reactome.org/PathwayBrowser/#/R-DME-68603	ORC5 binds ORC2:ORC3	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-68610	https://reactome.org/PathwayBrowser/#/R-DME-68610	Formation of ORC(2-5) complex	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-68611	https://reactome.org/PathwayBrowser/#/R-DME-68611	Formation of ORC(1-5) complex	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-68615	https://reactome.org/PathwayBrowser/#/R-DME-68615	Formation of ORC(1-6) complex	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-68688	https://reactome.org/PathwayBrowser/#/R-DME-68688	CDC6 association with ORC(1-6) at replication origins	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-68914	https://reactome.org/PathwayBrowser/#/R-DME-68914	DNA polymerase alpha:primase binds at the origin	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-68916	https://reactome.org/PathwayBrowser/#/R-DME-68916	DNA Replication Factor A (RPA) associates with the pre-replicative complex at the origin	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-68917	https://reactome.org/PathwayBrowser/#/R-DME-68917	Cdc45 associates with the pre-replicative complex at the origin	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-68919	https://reactome.org/PathwayBrowser/#/R-DME-68919	Mcm10 associates with the pre-replicative complex, stabilizing Mcm2-7	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-68940	https://reactome.org/PathwayBrowser/#/R-DME-68940	Cdt1 is displaced from the pre-replicative complex	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-68944	https://reactome.org/PathwayBrowser/#/R-DME-68944	Orc1 is phosphorylated by cyclin A/CDK2	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-68960	https://reactome.org/PathwayBrowser/#/R-DME-68960	DNA polymerase epsilon binds at the origin	IEA	Drosophila melanogaster
 FBgn0015282	R-DME-1168640	https://reactome.org/PathwayBrowser/#/R-DME-1168640	Ubiquitinated IkB is degraded	IEA	Drosophila melanogaster
 FBgn0015282	R-DME-1234159	https://reactome.org/PathwayBrowser/#/R-DME-1234159	Proteasome proteolyzes ub-HIF-alpha	IEA	Drosophila melanogaster
 FBgn0015282	R-DME-1236970	https://reactome.org/PathwayBrowser/#/R-DME-1236970	Proteasomal clevage of exogenous antigen (26S proteasome catalyst)	IEA	Drosophila melanogaster
@@ -2531,6 +2429,13 @@ FBgn0017558	R-DME-9838035	https://reactome.org/PathwayBrowser/#/R-DME-9838035	CL
 FBgn0017558	R-DME-9838081	https://reactome.org/PathwayBrowser/#/R-DME-9838081	LONP1 degrades mitochondrial matrix proteins	IEA	Drosophila melanogaster
 FBgn0017558	R-DME-9838093	https://reactome.org/PathwayBrowser/#/R-DME-9838093	LONP1 binds mitochondrial matrix proteins	IEA	Drosophila melanogaster
 FBgn0017558	R-DME-9838289	https://reactome.org/PathwayBrowser/#/R-DME-9838289	CLPXP degrades mitochondrial matrix proteins	IEA	Drosophila melanogaster
+FBgn0017566	R-DME-163217	https://reactome.org/PathwayBrowser/#/R-DME-163217	Complex I oxidises NADH to NAD+, reduces CoQ to CoQH2	IEA	Drosophila melanogaster
+FBgn0017566	R-DME-6788523	https://reactome.org/PathwayBrowser/#/R-DME-6788523	NUBPL transfers 4Fe-4S to Complex I subunits	IEA	Drosophila melanogaster
+FBgn0017566	R-DME-6799196	https://reactome.org/PathwayBrowser/#/R-DME-6799196	The MCIA complex, NDUFAF2-7 all dissociate from the 980kDa complex, resulting in Complex I	IEA	Drosophila melanogaster
+FBgn0017566	R-DME-9838035	https://reactome.org/PathwayBrowser/#/R-DME-9838035	CLPXP binds mitochondrial matrix proteins	IEA	Drosophila melanogaster
+FBgn0017566	R-DME-9838081	https://reactome.org/PathwayBrowser/#/R-DME-9838081	LONP1 degrades mitochondrial matrix proteins	IEA	Drosophila melanogaster
+FBgn0017566	R-DME-9838093	https://reactome.org/PathwayBrowser/#/R-DME-9838093	LONP1 binds mitochondrial matrix proteins	IEA	Drosophila melanogaster
+FBgn0017566	R-DME-9838289	https://reactome.org/PathwayBrowser/#/R-DME-9838289	CLPXP degrades mitochondrial matrix proteins	IEA	Drosophila melanogaster
 FBgn0017579	R-DME-156826	https://reactome.org/PathwayBrowser/#/R-DME-156826	Dissociation of L13a from the 60s ribosomal subunit	IEA	Drosophila melanogaster
 FBgn0017579	R-DME-1799332	https://reactome.org/PathwayBrowser/#/R-DME-1799332	Nascent polypeptide:mRNA:ribosome complex binds signal recognition particle (SRP)	IEA	Drosophila melanogaster
 FBgn0017579	R-DME-72671	https://reactome.org/PathwayBrowser/#/R-DME-72671	eIF5B:GTP is hydrolyzed and released	IEA	Drosophila melanogaster
@@ -2584,6 +2489,10 @@ FBgn0019936	R-DME-9955731	https://reactome.org/PathwayBrowser/#/R-DME-9955731	AB
 FBgn0019938	R-DME-73757	https://reactome.org/PathwayBrowser/#/R-DME-73757	Binding of RRN3 to RNA Polymerase I	IEA	Drosophila melanogaster
 FBgn0019938	R-DME-73769	https://reactome.org/PathwayBrowser/#/R-DME-73769	Loss of Rrn3 from RNA Polymerase I promoter escape complex	IEA	Drosophila melanogaster
 FBgn0019938	R-DME-74986	https://reactome.org/PathwayBrowser/#/R-DME-74986	Elongation of pre-rRNA transcript	IEA	Drosophila melanogaster
+FBgn0020236	R-DME-6798751	https://reactome.org/PathwayBrowser/#/R-DME-6798751	Exocytosis of azurophil granule lumen proteins	IEA	Drosophila melanogaster
+FBgn0020236	R-DME-6800434	https://reactome.org/PathwayBrowser/#/R-DME-6800434	Exocytosis of ficolin-rich granule lumen proteins	IEA	Drosophila melanogaster
+FBgn0020236	R-DME-75848	https://reactome.org/PathwayBrowser/#/R-DME-75848	ACLY tetramer transforms CIT to Ac-CoA	IEA	Drosophila melanogaster
+FBgn0020236	R-DME-9734540	https://reactome.org/PathwayBrowser/#/R-DME-9734540	ACLY tetramer binds ETC-1002-CoA	IEA	Drosophila melanogaster
 FBgn0020255	R-DME-2065539	https://reactome.org/PathwayBrowser/#/R-DME-2065539	SREBP1A,1C,2:Importin beta-1 dissociates	IEA	Drosophila melanogaster
 FBgn0020255	R-DME-5578744	https://reactome.org/PathwayBrowser/#/R-DME-5578744	Importin-8 imports AGO2:miRNA into the nucleus	IEA	Drosophila melanogaster
 FBgn0020255	R-DME-9624845	https://reactome.org/PathwayBrowser/#/R-DME-9624845	RCC1 stimulates GDP to GTP exchange on RAN	IEA	Drosophila melanogaster
@@ -2655,6 +2564,10 @@ FBgn0020369	R-DME-9908026	https://reactome.org/PathwayBrowser/#/R-DME-9908026	Fo
 FBgn0020369	R-DME-9929486	https://reactome.org/PathwayBrowser/#/R-DME-9929486	SPOP-mediated degradation of CD274 by 26S Proteosome	IEA	Drosophila melanogaster
 FBgn0020369	R-DME-9934893	https://reactome.org/PathwayBrowser/#/R-DME-9934893	Proteolysis of K48polyUb-K,p-S-PER1,2,3	IEA	Drosophila melanogaster
 FBgn0020369	R-DME-9954728	https://reactome.org/PathwayBrowser/#/R-DME-9954728	The proteasome degrades the K48-polyubiquitinated alanine-tailed nascent peptide	IEA	Drosophila melanogaster
+FBgn0020443	R-DME-6800138	https://reactome.org/PathwayBrowser/#/R-DME-6800138	N6AMT1:TRMT112 transfers CH3 group from AdoMet to ETF1 dimer	IEA	Drosophila melanogaster
+FBgn0020443	R-DME-927789	https://reactome.org/PathwayBrowser/#/R-DME-927789	Formation of UPF1:eRF3 complex on mRNA with a premature termination codon and no Exon Junction Complex	IEA	Drosophila melanogaster
+FBgn0020443	R-DME-927836	https://reactome.org/PathwayBrowser/#/R-DME-927836	SMG6 hydrolyzes mRNA with premature termination codon	IEA	Drosophila melanogaster
+FBgn0020443	R-DME-927889	https://reactome.org/PathwayBrowser/#/R-DME-927889	SMG1 phosphorylates UPF1 (enhanced by Exon Junction Complex)	IEA	Drosophila melanogaster
 FBgn0020618	R-DME-5626962	https://reactome.org/PathwayBrowser/#/R-DME-5626962	RACK1 binds IKKA:IKKB:NEMO	IEA	Drosophila melanogaster
 FBgn0020633	R-DME-176298	https://reactome.org/PathwayBrowser/#/R-DME-176298	Activation of claspin	IEA	Drosophila melanogaster
 FBgn0020633	R-DME-176318	https://reactome.org/PathwayBrowser/#/R-DME-176318	Loading of claspin onto DNA during replication origin firing	IEA	Drosophila melanogaster
@@ -2669,9 +2582,6 @@ FBgn0020633	R-DME-69019	https://reactome.org/PathwayBrowser/#/R-DME-69019	Mcm4,6
 FBgn0020633	R-DME-9749253	https://reactome.org/PathwayBrowser/#/R-DME-9749253	Formation of MCM2-7 complex	IEA	Drosophila melanogaster
 FBgn0020633	R-DME-9757257	https://reactome.org/PathwayBrowser/#/R-DME-9757257	MCM4, MCM6 and MCM7 form a heterotrimer	IEA	Drosophila melanogaster
 FBgn0020633	R-DME-9757258	https://reactome.org/PathwayBrowser/#/R-DME-9757258	MCM2 binds MCM4:MCM6:MCM7 heterotrimer	IEA	Drosophila melanogaster
-FBgn0020653	R-DME-5263614	https://reactome.org/PathwayBrowser/#/R-DME-5263614	MeSeOH is reduced to MeSeH by TXNRD1	IEA	Drosophila melanogaster
-FBgn0020653	R-DME-5263616	https://reactome.org/PathwayBrowser/#/R-DME-5263616	MeSeO2H is reduced to MeSeOH by TXNRD1	IEA	Drosophila melanogaster
-FBgn0020653	R-DME-73646	https://reactome.org/PathwayBrowser/#/R-DME-73646	Regeneration of active (reduced) Thioredoxin	IEA	Drosophila melanogaster
 FBgn0020910	R-DME-156826	https://reactome.org/PathwayBrowser/#/R-DME-156826	Dissociation of L13a from the 60s ribosomal subunit	IEA	Drosophila melanogaster
 FBgn0020910	R-DME-1799332	https://reactome.org/PathwayBrowser/#/R-DME-1799332	Nascent polypeptide:mRNA:ribosome complex binds signal recognition particle (SRP)	IEA	Drosophila melanogaster
 FBgn0020910	R-DME-72671	https://reactome.org/PathwayBrowser/#/R-DME-72671	eIF5B:GTP is hydrolyzed and released	IEA	Drosophila melanogaster
@@ -2701,6 +2611,22 @@ FBgn0022709	R-DME-110141	https://reactome.org/PathwayBrowser/#/R-DME-110141	(d)A
 FBgn0022709	R-DME-73548	https://reactome.org/PathwayBrowser/#/R-DME-73548	(d)CMP or UMP + ATP <=> (d)CDP or UDP + ADP (CMPK1)	IEA	Drosophila melanogaster
 FBgn0022709	R-DME-74220	https://reactome.org/PathwayBrowser/#/R-DME-74220	(d)AMP + ATP <=> (d)ADP + ADP (AK1)	IEA	Drosophila melanogaster
 FBgn0022709	R-DME-75125	https://reactome.org/PathwayBrowser/#/R-DME-75125	(d)CDP or UDP + ADP <=> (d)CMP or UMP + ATP (CMPK1)	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-72103	https://reactome.org/PathwayBrowser/#/R-DME-72103	Formation of pre-mRNPs	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-75079	https://reactome.org/PathwayBrowser/#/R-DME-75079	Formation of AT-AC C complex	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-75081	https://reactome.org/PathwayBrowser/#/R-DME-75081	Formation of AT-AC B Complex	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-75082	https://reactome.org/PathwayBrowser/#/R-DME-75082	ATAC spliceosome mediated Lariat formation,5' splice site cleavage	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-9734547	https://reactome.org/PathwayBrowser/#/R-DME-9734547	JAK2-activated MAPKs phosphorylate YBX1	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-9736836	https://reactome.org/PathwayBrowser/#/R-DME-9736836	Phosphorylated YBX1 translocates to the nucleus	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-9770131	https://reactome.org/PathwayBrowser/#/R-DME-9770131	Formation of the Spliceosomal B* complex	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-9770141	https://reactome.org/PathwayBrowser/#/R-DME-9770141	Formation of the Spliceosomal C* complex	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-9770236	https://reactome.org/PathwayBrowser/#/R-DME-9770236	Formation of the Spliceosomal P complex and exon ligation	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-9794542	https://reactome.org/PathwayBrowser/#/R-DME-9794542	Formation of the Spliceosomal C complex containing intron lariat	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-9970141	https://reactome.org/PathwayBrowser/#/R-DME-9970141	Core CPA complex binds capped pre-mRNA	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-9970189	https://reactome.org/PathwayBrowser/#/R-DME-9970189	PABPN1-stimulated PAPOL synthesizes polyA tail at distal 3'UTR PAS	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-9970190	https://reactome.org/PathwayBrowser/#/R-DME-9970190	PP1 dephosphorylates RNA Pol II	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-9970191	https://reactome.org/PathwayBrowser/#/R-DME-9970191	RBBP6 activates CPSF complex	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-9970318	https://reactome.org/PathwayBrowser/#/R-DME-9970318	PABPN1-stimulated PAPOL synthesizes polyA tail at proximal 3'UTR PAS	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-9970320	https://reactome.org/PathwayBrowser/#/R-DME-9970320	PABPN1-stimulated PAPOL synthesizes polyA tail at intronic PAS	IEA	Drosophila melanogaster
 FBgn0023170	R-DME-156826	https://reactome.org/PathwayBrowser/#/R-DME-156826	Dissociation of L13a from the 60s ribosomal subunit	IEA	Drosophila melanogaster
 FBgn0023170	R-DME-1799332	https://reactome.org/PathwayBrowser/#/R-DME-1799332	Nascent polypeptide:mRNA:ribosome complex binds signal recognition particle (SRP)	IEA	Drosophila melanogaster
 FBgn0023170	R-DME-72671	https://reactome.org/PathwayBrowser/#/R-DME-72671	eIF5B:GTP is hydrolyzed and released	IEA	Drosophila melanogaster
@@ -2807,6 +2733,40 @@ FBgn0023180	R-DME-68960	https://reactome.org/PathwayBrowser/#/R-DME-68960	DNA po
 FBgn0023180	R-DME-9734670	https://reactome.org/PathwayBrowser/#/R-DME-9734670	ORC6 binds KPNA1 or KPNA6	IEA	Drosophila melanogaster
 FBgn0023180	R-DME-9734687	https://reactome.org/PathwayBrowser/#/R-DME-9734687	ORC6 is phosphorylated on T195	IEA	Drosophila melanogaster
 FBgn0023180	R-DME-9734713	https://reactome.org/PathwayBrowser/#/R-DME-9734713	ORC6 translocates to the nucleus	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-112379	https://reactome.org/PathwayBrowser/#/R-DME-112379	Recruitment of elongation factors to form elongation complex	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-112385	https://reactome.org/PathwayBrowser/#/R-DME-112385	Addition of nucleotides leads to transcript elongation	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-112392	https://reactome.org/PathwayBrowser/#/R-DME-112392	Resumption of elongation after recovery from pausing	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-112395	https://reactome.org/PathwayBrowser/#/R-DME-112395	Abortive termination of elongation after arrest	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-112396	https://reactome.org/PathwayBrowser/#/R-DME-112396	Separation of elongating transcript from template	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-112435	https://reactome.org/PathwayBrowser/#/R-DME-112435	Formation of Elongin BC complex	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-112436	https://reactome.org/PathwayBrowser/#/R-DME-112436	Formation of Elongin complex	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-113411	https://reactome.org/PathwayBrowser/#/R-DME-113411	2-4 nt.backtracking of Pol II complex on the template leading to elongation pausing	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-113412	https://reactome.org/PathwayBrowser/#/R-DME-113412	Pol II elongation complex moves on the template as transcript elongates	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-113413	https://reactome.org/PathwayBrowser/#/R-DME-113413	TFIIS-mediated recovery of elongation from arrest	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-113414	https://reactome.org/PathwayBrowser/#/R-DME-113414	7-14 nt. Backtracking of Pol II complex on the template leading to elongation arrest	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-1234159	https://reactome.org/PathwayBrowser/#/R-DME-1234159	Proteasome proteolyzes ub-HIF-alpha	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-1234163	https://reactome.org/PathwayBrowser/#/R-DME-1234163	Cytosolic VBC complex ubiquitinylates hydroxyprolyl-HIF-alpha 	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-1234169	https://reactome.org/PathwayBrowser/#/R-DME-1234169	Nuclear VHL:EloB,C:CUL2:RBX1 binds hydroxyprolyl-HIF-alpha	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-1234172	https://reactome.org/PathwayBrowser/#/R-DME-1234172	Nuclear VBC complex ubiquitinylates HIF-alpha	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-1234173	https://reactome.org/PathwayBrowser/#/R-DME-1234173	Cytosolic PHD2,3 hydroxylates proline residues on HIF3A	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-1234175	https://reactome.org/PathwayBrowser/#/R-DME-1234175	ub-hydroxyPro-HIF-alpha:VHL:EloB,C:CUL2:RBX1 translocates from the nucleus to the cytosol	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-1234177	https://reactome.org/PathwayBrowser/#/R-DME-1234177	Cytosolic PHD2,3 hydroxylates proline residues on HIF1A	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-1234183	https://reactome.org/PathwayBrowser/#/R-DME-1234183	Cytosolic VHL:EloB,C:CUL2:RBX1 binds hydroxyprolyl-HIF-alpha 	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-6797606	https://reactome.org/PathwayBrowser/#/R-DME-6797606	CDK12 phosphorylates RNA Pol II CTD at DNA repair genes	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-6797616	https://reactome.org/PathwayBrowser/#/R-DME-6797616	CCNK:CDK12 binds RNA Pol II at DNA repair genes	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-8952625	https://reactome.org/PathwayBrowser/#/R-DME-8952625	NEDD8:AcM-UBE2M binds CRL2 E3 ubiquitin ligase complex	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-8952626	https://reactome.org/PathwayBrowser/#/R-DME-8952626	AcM-UBE2M transfers NEDD8 to CRL2 E3 ubiquitin ligase complex	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-8955241	https://reactome.org/PathwayBrowser/#/R-DME-8955241	CAND1 binds cytosolic CRL E3 ubiquitin ligases	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-8956040	https://reactome.org/PathwayBrowser/#/R-DME-8956040	COP9 signalosome deneddylates cytosolic CRL E3 ubiquitin ligase complexes	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-8956099	https://reactome.org/PathwayBrowser/#/R-DME-8956099	VHL:EloB,C:NEDD8-CUL2:RBX1 complex binds UBXN7	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-8956103	https://reactome.org/PathwayBrowser/#/R-DME-8956103	VHL:EloB,C:NEDD8-CUL2:RBX1 complex binds hydroxyprolyl-HIF-alpha	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-8956106	https://reactome.org/PathwayBrowser/#/R-DME-8956106	VHL:EloB,C:NEDD8-CUL2:RBX1 complex ubiquitinylates HIF-alpha	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-9755303	https://reactome.org/PathwayBrowser/#/R-DME-9755303	26S proteasome degrades HIFalpha	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-983140	https://reactome.org/PathwayBrowser/#/R-DME-983140	Transfer of Ub from E2 to substrate and release of E2	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-983147	https://reactome.org/PathwayBrowser/#/R-DME-983147	Release of E3 from polyubiquitinated substrate	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-983156	https://reactome.org/PathwayBrowser/#/R-DME-983156	Polyubiquitination of substrate	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-983157	https://reactome.org/PathwayBrowser/#/R-DME-983157	Interaction of E3 with substrate and E2-Ub complex	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-9954723	https://reactome.org/PathwayBrowser/#/R-DME-9954723	NEDD8-K699-CUL2:ELOB:ELOC:RBX1:KLHDC10 binds alanine-tailed nascent peptide	IEA	Drosophila melanogaster
 FBgn0023477	R-DME-163764	https://reactome.org/PathwayBrowser/#/R-DME-163764	D-fructose 6-phosphate + D-erythrose 4-phosphate  <=>  sedoheptulose 7-phosphate + D-glyceraldehyde 3-phosphate	IEA	Drosophila melanogaster
 FBgn0023477	R-DME-71334	https://reactome.org/PathwayBrowser/#/R-DME-71334	sedoheptulose 7-phosphate + D-glyceraldehyde 3-phosphate <=> D-erythrose 4-phosphate + D-fructose 6-phosphate	IEA	Drosophila melanogaster
 FBgn0023519	R-DME-5419261	https://reactome.org/PathwayBrowser/#/R-DME-5419261	55S ribosome with peptidyl-tRNA in A site binds GFM1:GTP	IEA	Drosophila melanogaster
@@ -2894,6 +2854,103 @@ FBgn0026372	R-DME-9954723	https://reactome.org/PathwayBrowser/#/R-DME-9954723	NE
 FBgn0026372	R-DME-9954730	https://reactome.org/PathwayBrowser/#/R-DME-9954730	PELO:HBS1L-1:GTP binds 80S ribosome:non-stop mRNA:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
 FBgn0026372	R-DME-9954919	https://reactome.org/PathwayBrowser/#/R-DME-9954919	ABCE1:ATP binds PELO:HBS1L-1:GTP:80S ribosome:non-stop mRNA:peptidyl-tRNA with nascent peptide and HBS1L-1:GDP is released	IEA	Drosophila melanogaster
 FBgn0026372	R-DME-9955731	https://reactome.org/PathwayBrowser/#/R-DME-9955731	ABCE1:PELO:80S Ribosome:non-stop mRNA:peptidyl-tRNA with elongating peptide dissociates yielding ABCE1:40S ribosomal subunit, PELO, and 60S ribosomal subunit:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-109638	https://reactome.org/PathwayBrowser/#/R-DME-109638	Recruitment of RNA Polymerase II Holoenzyme by TFIIF to the pol II promoter:TFIID:TFIIA:TFIIB complex	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-109639	https://reactome.org/PathwayBrowser/#/R-DME-109639	Formation of the closed pre-initiation complex	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-111264	https://reactome.org/PathwayBrowser/#/R-DME-111264	Addition of nucleotides between position +11 and +30	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-112379	https://reactome.org/PathwayBrowser/#/R-DME-112379	Recruitment of elongation factors to form elongation complex	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-112383	https://reactome.org/PathwayBrowser/#/R-DME-112383	Hypophosphorylation of RNA Pol II CTD by FCP1P protein	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-112385	https://reactome.org/PathwayBrowser/#/R-DME-112385	Addition of nucleotides leads to transcript elongation	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-112392	https://reactome.org/PathwayBrowser/#/R-DME-112392	Resumption of elongation after recovery from pausing	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-112395	https://reactome.org/PathwayBrowser/#/R-DME-112395	Abortive termination of elongation after arrest	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-112396	https://reactome.org/PathwayBrowser/#/R-DME-112396	Separation of elongating transcript from template	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-113402	https://reactome.org/PathwayBrowser/#/R-DME-113402	Formation of DSIF:NELF:early elongation complex	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-113407	https://reactome.org/PathwayBrowser/#/R-DME-113407	DSIF complex binds to RNA Pol II (hypophosphorylated)	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-113409	https://reactome.org/PathwayBrowser/#/R-DME-113409	Abortive termination of early transcription elongation by DSIF:NELF	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-113411	https://reactome.org/PathwayBrowser/#/R-DME-113411	2-4 nt.backtracking of Pol II complex on the template leading to elongation pausing	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-113412	https://reactome.org/PathwayBrowser/#/R-DME-113412	Pol II elongation complex moves on the template as transcript elongates	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-113413	https://reactome.org/PathwayBrowser/#/R-DME-113413	TFIIS-mediated recovery of elongation from arrest	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-113414	https://reactome.org/PathwayBrowser/#/R-DME-113414	7-14 nt. Backtracking of Pol II complex on the template leading to elongation arrest	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-113430	https://reactome.org/PathwayBrowser/#/R-DME-113430	Extrusion of 5'-end of 30 nt long transcript through the pore in Pol II complex	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-5578742	https://reactome.org/PathwayBrowser/#/R-DME-5578742	AGO1,2:small RNA complexes interact with chromatin	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6781818	https://reactome.org/PathwayBrowser/#/R-DME-6781818	RNA Pol II initiates transcription from damaged DNA template	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6781824	https://reactome.org/PathwayBrowser/#/R-DME-6781824	Active RNA Pol II complex transcribes lesion-containing DNA template	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6781833	https://reactome.org/PathwayBrowser/#/R-DME-6781833	ERCC8 (CSA) binds stalled RNA Pol II	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6781867	https://reactome.org/PathwayBrowser/#/R-DME-6781867	ERCC8:DDB1:CUL4:RBX1 ubiquitinates ERCC6 and RNA Pol II	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6782069	https://reactome.org/PathwayBrowser/#/R-DME-6782069	UVSSA:USP7 deubiquitinates ERCC6	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6782131	https://reactome.org/PathwayBrowser/#/R-DME-6782131	ERCC2-facilitated RNA Pol II backtracking in TC-NER	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6782141	https://reactome.org/PathwayBrowser/#/R-DME-6782141	Binding of ERCC1:ERCC4 (ERCC1:XPF) to pre-incision complex in TC-NER	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6782204	https://reactome.org/PathwayBrowser/#/R-DME-6782204	5' incision of damaged DNA strand by ERCC1:ERCC4 in TC-NER	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6782208	https://reactome.org/PathwayBrowser/#/R-DME-6782208	Repair DNA synthesis of ~27-30 bases long patch by POLD, POLE or POLK in TC-NER	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6782211	https://reactome.org/PathwayBrowser/#/R-DME-6782211	DNA polymerases delta, epsilon or kappa bind the TC-NER site	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6782227	https://reactome.org/PathwayBrowser/#/R-DME-6782227	Ligation of newly synthesized repair patch to incised DNA in TC-NER	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6797606	https://reactome.org/PathwayBrowser/#/R-DME-6797606	CDK12 phosphorylates RNA Pol II CTD at DNA repair genes	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6797616	https://reactome.org/PathwayBrowser/#/R-DME-6797616	CCNK:CDK12 binds RNA Pol II at DNA repair genes	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6810233	https://reactome.org/PathwayBrowser/#/R-DME-6810233	CDK7 phosphorylates serine-5 and serine-7 of heptad repeats in C-terminal domain of RNA polymerase II at snRNA promoter	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6810238	https://reactome.org/PathwayBrowser/#/R-DME-6810238	RNA polymerase II binds initiation factors at promoter of snRNA gene (U1, U2, U4, U4atac, U5, U11, U12)	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6814555	https://reactome.org/PathwayBrowser/#/R-DME-6814555	Integrator complex processes the 3' end of snRNA	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6814559	https://reactome.org/PathwayBrowser/#/R-DME-6814559	Pre-snRNA is elongated and capped with 7-methylguanosine	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6814885	https://reactome.org/PathwayBrowser/#/R-DME-6814885	CBCAP complex binds 7-methylguanosine cap of snRNA	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-72095	https://reactome.org/PathwayBrowser/#/R-DME-72095	Internal Methylation of mRNA	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-72103	https://reactome.org/PathwayBrowser/#/R-DME-72103	Formation of pre-mRNPs	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-73946	https://reactome.org/PathwayBrowser/#/R-DME-73946	Abortive initiation after formation of the first phosphodiester bond	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-75079	https://reactome.org/PathwayBrowser/#/R-DME-75079	Formation of AT-AC C complex	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-75081	https://reactome.org/PathwayBrowser/#/R-DME-75081	Formation of AT-AC B Complex	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-75082	https://reactome.org/PathwayBrowser/#/R-DME-75082	ATAC spliceosome mediated Lariat formation,5' splice site cleavage	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-75095	https://reactome.org/PathwayBrowser/#/R-DME-75095	Binding of TFIIE to the growing preinitiation complex	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-75850	https://reactome.org/PathwayBrowser/#/R-DME-75850	Addition of the third nucleotide on the nascent transcript	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-75856	https://reactome.org/PathwayBrowser/#/R-DME-75856	Abortive Initiation Before Second Transition	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-75861	https://reactome.org/PathwayBrowser/#/R-DME-75861	NTP Binds Active Site of RNA Polymerase II	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-75862	https://reactome.org/PathwayBrowser/#/R-DME-75862	Fall Back to Closed Pre-initiation Complex	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-75864	https://reactome.org/PathwayBrowser/#/R-DME-75864	Newly Formed Phosphodiester Bond Stabilized and PPi Released	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-75866	https://reactome.org/PathwayBrowser/#/R-DME-75866	Nucleophillic Attack by 3'-hydroxyl Oxygen of nascent transcript on the Alpha Phosphate of NTP	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-75869	https://reactome.org/PathwayBrowser/#/R-DME-75869	Addition of the fourth nucleotide on the Nascent Transcript: Second Transition	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-75873	https://reactome.org/PathwayBrowser/#/R-DME-75873	Addition of Nucleotides 5 through 9 on the growing Transcript	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-75891	https://reactome.org/PathwayBrowser/#/R-DME-75891	Abortive Initiation After Second Transition	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-75949	https://reactome.org/PathwayBrowser/#/R-DME-75949	RNA Polymerase II Promoter Opening: First Transition	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-76576	https://reactome.org/PathwayBrowser/#/R-DME-76576	Addition of nucleotides 10 and 11 on the growing transcript: Third Transition	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-77068	https://reactome.org/PathwayBrowser/#/R-DME-77068	Activation of GT	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-77069	https://reactome.org/PathwayBrowser/#/R-DME-77069	RNA Polymerase II CTD (phosphorylated) binds to CE	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-77071	https://reactome.org/PathwayBrowser/#/R-DME-77071	Phosphorylation (Ser5) of RNA pol II CTD	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-77073	https://reactome.org/PathwayBrowser/#/R-DME-77073	SPT5 subunit of Pol II binds the RNA triphosphatase (RTP)	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-77077	https://reactome.org/PathwayBrowser/#/R-DME-77077	Capping complex formation	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-77078	https://reactome.org/PathwayBrowser/#/R-DME-77078	Hydrolysis of the 5'-end of the nascent transcript by the capping enzyme	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-77081	https://reactome.org/PathwayBrowser/#/R-DME-77081	Formation of the CE:GMP intermediate complex	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-77083	https://reactome.org/PathwayBrowser/#/R-DME-77083	Transfer of GMP from the capping enzyme GT site to 5'-end of mRNA	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-77085	https://reactome.org/PathwayBrowser/#/R-DME-77085	Dissociation of  transcript with 5'-GMP from GT	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-77090	https://reactome.org/PathwayBrowser/#/R-DME-77090	Methylation of GMP-cap by RNA Methyltransferase	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-77095	https://reactome.org/PathwayBrowser/#/R-DME-77095	Recognition and binding of the mRNA cap by the cap-binding complex 	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-9012315	https://reactome.org/PathwayBrowser/#/R-DME-9012315	ESR1:ESTG:P-TEFb recruited to paused RNA polymerase II on MYB gene	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-9012319	https://reactome.org/PathwayBrowser/#/R-DME-9012319	p-TEFb phosphorylates serine 2 in RNA polymerase II CTD	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-9613494	https://reactome.org/PathwayBrowser/#/R-DME-9613494	Unwinding of DNA for the Nascent Transcript: Second Transition	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-9613497	https://reactome.org/PathwayBrowser/#/R-DME-9613497	Unwinding DNA for the nascent transcript	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-9684118	https://reactome.org/PathwayBrowser/#/R-DME-9684118	ERCC3-facilitated RNA Pol II backtracking in TC-NER	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-9770131	https://reactome.org/PathwayBrowser/#/R-DME-9770131	Formation of the Spliceosomal B* complex	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-9770141	https://reactome.org/PathwayBrowser/#/R-DME-9770141	Formation of the Spliceosomal C* complex	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-9770236	https://reactome.org/PathwayBrowser/#/R-DME-9770236	Formation of the Spliceosomal P complex and exon ligation	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-9794542	https://reactome.org/PathwayBrowser/#/R-DME-9794542	Formation of the Spliceosomal C complex containing intron lariat	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-9970141	https://reactome.org/PathwayBrowser/#/R-DME-9970141	Core CPA complex binds capped pre-mRNA	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-9970189	https://reactome.org/PathwayBrowser/#/R-DME-9970189	PABPN1-stimulated PAPOL synthesizes polyA tail at distal 3'UTR PAS	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-9970190	https://reactome.org/PathwayBrowser/#/R-DME-9970190	PP1 dephosphorylates RNA Pol II	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-9970191	https://reactome.org/PathwayBrowser/#/R-DME-9970191	RBBP6 activates CPSF complex	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-9970318	https://reactome.org/PathwayBrowser/#/R-DME-9970318	PABPN1-stimulated PAPOL synthesizes polyA tail at proximal 3'UTR PAS	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-9970320	https://reactome.org/PathwayBrowser/#/R-DME-9970320	PABPN1-stimulated PAPOL synthesizes polyA tail at intronic PAS	IEA	Drosophila melanogaster
+FBgn0026401	R-DME-2470935	https://reactome.org/PathwayBrowser/#/R-DME-2470935	Cohesin binding to decondensed chromatin is facilitated by NIPBL:MAU2	IEA	Drosophila melanogaster
+FBgn0026418	R-DME-5251942	https://reactome.org/PathwayBrowser/#/R-DME-5251942	Hikeshi binds HSP70s:ATP	IEA	Drosophila melanogaster
+FBgn0026418	R-DME-5251955	https://reactome.org/PathwayBrowser/#/R-DME-5251955	HSP40s activate intrinsic ATPase activity of HSP70s in the nucleoplasm	IEA	Drosophila melanogaster
+FBgn0026418	R-DME-5251959	https://reactome.org/PathwayBrowser/#/R-DME-5251959	HSP40s activate intrinsic ATPase activity of HSP70s in the cytosol	IEA	Drosophila melanogaster
+FBgn0026418	R-DME-5252041	https://reactome.org/PathwayBrowser/#/R-DME-5252041	NPC transports Hikeshi:HSP70s:ATP from cytosol to nucleoplasm	IEA	Drosophila melanogaster
+FBgn0026418	R-DME-5252079	https://reactome.org/PathwayBrowser/#/R-DME-5252079	HSP110s exchange ATP for ADP on HSP70s:ADP	IEA	Drosophila melanogaster
+FBgn0027053	R-DME-5691006	https://reactome.org/PathwayBrowser/#/R-DME-5691006	XPC:RAD23:CETN2 and UV-DDB bind distorted dsDNA site	IEA	Drosophila melanogaster
+FBgn0027053	R-DME-6781833	https://reactome.org/PathwayBrowser/#/R-DME-6781833	ERCC8 (CSA) binds stalled RNA Pol II	IEA	Drosophila melanogaster
+FBgn0027053	R-DME-8863721	https://reactome.org/PathwayBrowser/#/R-DME-8863721	NEDD8-STON binds TOR1 hexamer and COP9 complex	IEA	Drosophila melanogaster
+FBgn0027053	R-DME-8863723	https://reactome.org/PathwayBrowser/#/R-DME-8863723	COP9 and TOR1 deneddylate STON2	IEA	Drosophila melanogaster
+FBgn0027053	R-DME-8956040	https://reactome.org/PathwayBrowser/#/R-DME-8956040	COP9 signalosome deneddylates cytosolic CRL E3 ubiquitin ligase complexes	IEA	Drosophila melanogaster
+FBgn0027053	R-DME-8956045	https://reactome.org/PathwayBrowser/#/R-DME-8956045	COP9 signalosome deneddylates nuclear CRL4 E3 ubiquitin ligase complex	IEA	Drosophila melanogaster
+FBgn0027084	R-DME-9825759	https://reactome.org/PathwayBrowser/#/R-DME-9825759	MAPK-dependent phosphorylation of KARS	IEA	Drosophila melanogaster
+FBgn0027084	R-DME-9825782	https://reactome.org/PathwayBrowser/#/R-DME-9825782	p-S207 KARS1 dimer binds MITF-M:HINT1 dimer	IEA	Drosophila melanogaster
+FBgn0027084	R-DME-9825783	https://reactome.org/PathwayBrowser/#/R-DME-9825783	p-S207 KARS1 dimer translocates to the nucleus	IEA	Drosophila melanogaster
+FBgn0027084	R-DME-9825788	https://reactome.org/PathwayBrowser/#/R-DME-9825788	p-S207 KARS displaces HINT1	IEA	Drosophila melanogaster
+FBgn0027084	R-DME-9825790	https://reactome.org/PathwayBrowser/#/R-DME-9825790	p-S207 KARS1 dimer synthesizes A(5')p4(5')A	IEA	Drosophila melanogaster
 FBgn0029134	R-DME-1168640	https://reactome.org/PathwayBrowser/#/R-DME-1168640	Ubiquitinated IkB is degraded	IEA	Drosophila melanogaster
 FBgn0029134	R-DME-1234159	https://reactome.org/PathwayBrowser/#/R-DME-1234159	Proteasome proteolyzes ub-HIF-alpha	IEA	Drosophila melanogaster
 FBgn0029134	R-DME-1236970	https://reactome.org/PathwayBrowser/#/R-DME-1236970	Proteasomal clevage of exogenous antigen (26S proteasome catalyst)	IEA	Drosophila melanogaster
@@ -4597,15 +4654,6 @@ FBpp0070278	R-DME-9948317	https://reactome.org/PathwayBrowser/#/R-DME-9948317	ZN
 FBpp0070278	R-DME-9954730	https://reactome.org/PathwayBrowser/#/R-DME-9954730	PELO:HBS1L-1:GTP binds 80S ribosome:non-stop mRNA:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
 FBpp0070278	R-DME-9954919	https://reactome.org/PathwayBrowser/#/R-DME-9954919	ABCE1:ATP binds PELO:HBS1L-1:GTP:80S ribosome:non-stop mRNA:peptidyl-tRNA with nascent peptide and HBS1L-1:GDP is released	IEA	Drosophila melanogaster
 FBpp0070278	R-DME-9955731	https://reactome.org/PathwayBrowser/#/R-DME-9955731	ABCE1:PELO:80S Ribosome:non-stop mRNA:peptidyl-tRNA with elongating peptide dissociates yielding ABCE1:40S ribosomal subunit, PELO, and 60S ribosomal subunit:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
-FBpp0070298	R-DME-3247836	https://reactome.org/PathwayBrowser/#/R-DME-3247836	Retromer recycles WLS to the Golgi	IEA	Drosophila melanogaster
-FBpp0070298	R-DME-3247839	https://reactome.org/PathwayBrowser/#/R-DME-3247839	Retromer associates with WLS	IEA	Drosophila melanogaster
-FBpp0070298	R-DME-3247849	https://reactome.org/PathwayBrowser/#/R-DME-3247849	WLS dissociates from retromer	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-430308	https://reactome.org/PathwayBrowser/#/R-DME-430308	PARVB interacts with Alpha-actinin	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-432164	https://reactome.org/PathwayBrowser/#/R-DME-432164	Ca2+ influx into the post-synaptic cell	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-438037	https://reactome.org/PathwayBrowser/#/R-DME-438037	Membrane depolarization upon activation of Ca impermeable AMPA receptors	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-481007	https://reactome.org/PathwayBrowser/#/R-DME-481007	Exocytosis of platelet alpha granule contents	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-9018787	https://reactome.org/PathwayBrowser/#/R-DME-9018787	RHOBTB2 binds interacting proteins at the endosome membrane	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-9693125	https://reactome.org/PathwayBrowser/#/R-DME-9693125	RHOF binds effectors at the plasma membrane	IEA	Drosophila melanogaster
 FBpp0070368	R-DME-71299	https://reactome.org/PathwayBrowser/#/R-DME-71299	PGD decarboxylates 6-phospho-D-gluconate	IEA	Drosophila melanogaster
 FBpp0070443	R-DME-5419261	https://reactome.org/PathwayBrowser/#/R-DME-5419261	55S ribosome with peptidyl-tRNA in A site binds GFM1:GTP	IEA	Drosophila melanogaster
 FBpp0070443	R-DME-5419264	https://reactome.org/PathwayBrowser/#/R-DME-5419264	MTRF1L (MTRF1a) or ICT1 binds stop codon in 55S ribosome:mRNA:peptidyl-tRNA	IEA	Drosophila melanogaster
@@ -4805,9 +4853,20 @@ FBpp0071087	R-DME-9948317	https://reactome.org/PathwayBrowser/#/R-DME-9948317	ZN
 FBpp0071087	R-DME-9954730	https://reactome.org/PathwayBrowser/#/R-DME-9954730	PELO:HBS1L-1:GTP binds 80S ribosome:non-stop mRNA:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
 FBpp0071087	R-DME-9954919	https://reactome.org/PathwayBrowser/#/R-DME-9954919	ABCE1:ATP binds PELO:HBS1L-1:GTP:80S ribosome:non-stop mRNA:peptidyl-tRNA with nascent peptide and HBS1L-1:GDP is released	IEA	Drosophila melanogaster
 FBpp0071087	R-DME-9955731	https://reactome.org/PathwayBrowser/#/R-DME-9955731	ABCE1:PELO:80S Ribosome:non-stop mRNA:peptidyl-tRNA with elongating peptide dissociates yielding ABCE1:40S ribosomal subunit, PELO, and 60S ribosomal subunit:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
-FBpp0071116	R-DME-5263614	https://reactome.org/PathwayBrowser/#/R-DME-5263614	MeSeOH is reduced to MeSeH by TXNRD1	IEA	Drosophila melanogaster
-FBpp0071116	R-DME-5263616	https://reactome.org/PathwayBrowser/#/R-DME-5263616	MeSeO2H is reduced to MeSeOH by TXNRD1	IEA	Drosophila melanogaster
-FBpp0071116	R-DME-73646	https://reactome.org/PathwayBrowser/#/R-DME-73646	Regeneration of active (reduced) Thioredoxin	IEA	Drosophila melanogaster
+FBpp0071128	R-DME-163217	https://reactome.org/PathwayBrowser/#/R-DME-163217	Complex I oxidises NADH to NAD+, reduces CoQ to CoQH2	IEA	Drosophila melanogaster
+FBpp0071128	R-DME-6788523	https://reactome.org/PathwayBrowser/#/R-DME-6788523	NUBPL transfers 4Fe-4S to Complex I subunits	IEA	Drosophila melanogaster
+FBpp0071128	R-DME-6799196	https://reactome.org/PathwayBrowser/#/R-DME-6799196	The MCIA complex, NDUFAF2-7 all dissociate from the 980kDa complex, resulting in Complex I	IEA	Drosophila melanogaster
+FBpp0071128	R-DME-9838035	https://reactome.org/PathwayBrowser/#/R-DME-9838035	CLPXP binds mitochondrial matrix proteins	IEA	Drosophila melanogaster
+FBpp0071128	R-DME-9838081	https://reactome.org/PathwayBrowser/#/R-DME-9838081	LONP1 degrades mitochondrial matrix proteins	IEA	Drosophila melanogaster
+FBpp0071128	R-DME-9838093	https://reactome.org/PathwayBrowser/#/R-DME-9838093	LONP1 binds mitochondrial matrix proteins	IEA	Drosophila melanogaster
+FBpp0071128	R-DME-9838289	https://reactome.org/PathwayBrowser/#/R-DME-9838289	CLPXP degrades mitochondrial matrix proteins	IEA	Drosophila melanogaster
+FBpp0071129	R-DME-163217	https://reactome.org/PathwayBrowser/#/R-DME-163217	Complex I oxidises NADH to NAD+, reduces CoQ to CoQH2	IEA	Drosophila melanogaster
+FBpp0071129	R-DME-6788523	https://reactome.org/PathwayBrowser/#/R-DME-6788523	NUBPL transfers 4Fe-4S to Complex I subunits	IEA	Drosophila melanogaster
+FBpp0071129	R-DME-6799196	https://reactome.org/PathwayBrowser/#/R-DME-6799196	The MCIA complex, NDUFAF2-7 all dissociate from the 980kDa complex, resulting in Complex I	IEA	Drosophila melanogaster
+FBpp0071129	R-DME-9838035	https://reactome.org/PathwayBrowser/#/R-DME-9838035	CLPXP binds mitochondrial matrix proteins	IEA	Drosophila melanogaster
+FBpp0071129	R-DME-9838081	https://reactome.org/PathwayBrowser/#/R-DME-9838081	LONP1 degrades mitochondrial matrix proteins	IEA	Drosophila melanogaster
+FBpp0071129	R-DME-9838093	https://reactome.org/PathwayBrowser/#/R-DME-9838093	LONP1 binds mitochondrial matrix proteins	IEA	Drosophila melanogaster
+FBpp0071129	R-DME-9838289	https://reactome.org/PathwayBrowser/#/R-DME-9838289	CLPXP degrades mitochondrial matrix proteins	IEA	Drosophila melanogaster
 FBpp0071491	R-DME-1675773	https://reactome.org/PathwayBrowser/#/R-DME-1675773	PI(3,4)P2 is phosphorylated to PI(3,4,5)P3 by PIP5K1A-C at the plasma membrane	IEA	Drosophila melanogaster
 FBpp0071491	R-DME-1675810	https://reactome.org/PathwayBrowser/#/R-DME-1675810	PI is phosphorylated to PI5P by PIP5K1A/B at the plasma membrane	IEA	Drosophila melanogaster
 FBpp0071491	R-DME-1676082	https://reactome.org/PathwayBrowser/#/R-DME-1676082	PI4P is phosphorylated to PI(4,5)P2 by PIP5K1A-C at the plasma membrane	IEA	Drosophila melanogaster
@@ -5916,6 +5975,10 @@ FBpp0073626	R-DME-9954919	https://reactome.org/PathwayBrowser/#/R-DME-9954919	AB
 FBpp0073626	R-DME-9955731	https://reactome.org/PathwayBrowser/#/R-DME-9955731	ABCE1:PELO:80S Ribosome:non-stop mRNA:peptidyl-tRNA with elongating peptide dissociates yielding ABCE1:40S ribosomal subunit, PELO, and 60S ribosomal subunit:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
 FBpp0073922	R-DME-70449	https://reactome.org/PathwayBrowser/#/R-DME-70449	GADPH tetramer dehydrogenates GA3P	IEA	Drosophila melanogaster
 FBpp0073922	R-DME-70482	https://reactome.org/PathwayBrowser/#/R-DME-70482	GAPDH tetramers reduce 1,3BPG to GA3P	IEA	Drosophila melanogaster
+FBpp0073963	R-DME-164832	https://reactome.org/PathwayBrowser/#/R-DME-164832	ATPase synthesizes ATP	IEA	Drosophila melanogaster
+FBpp0073963	R-DME-164834	https://reactome.org/PathwayBrowser/#/R-DME-164834	Enzyme-bound ATP is released	IEA	Drosophila melanogaster
+FBpp0073963	R-DME-164840	https://reactome.org/PathwayBrowser/#/R-DME-164840	ADP and Pi bind to ATPase	IEA	Drosophila melanogaster
+FBpp0073963	R-DME-8949580	https://reactome.org/PathwayBrowser/#/R-DME-8949580	F1Fo ATP synthase dimerizes	IEA	Drosophila melanogaster
 FBpp0074086	R-DME-156808	https://reactome.org/PathwayBrowser/#/R-DME-156808	Formation of translation initiation complexes yielding circularized Ceruloplasmin mRNA in a  'closed-loop' conformation	IEA	Drosophila melanogaster
 FBpp0074086	R-DME-156823	https://reactome.org/PathwayBrowser/#/R-DME-156823	Association of phospho-L13a with GAIT element of Ceruloplasmin mRNA	IEA	Drosophila melanogaster
 FBpp0074086	R-DME-157849	https://reactome.org/PathwayBrowser/#/R-DME-157849	Formation of translation initiation complexes containing mRNA that does not circularize	IEA	Drosophila melanogaster
@@ -6170,9 +6233,6 @@ FBpp0076359	R-DME-9954723	https://reactome.org/PathwayBrowser/#/R-DME-9954723	NE
 FBpp0076359	R-DME-9954730	https://reactome.org/PathwayBrowser/#/R-DME-9954730	PELO:HBS1L-1:GTP binds 80S ribosome:non-stop mRNA:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
 FBpp0076359	R-DME-9954919	https://reactome.org/PathwayBrowser/#/R-DME-9954919	ABCE1:ATP binds PELO:HBS1L-1:GTP:80S ribosome:non-stop mRNA:peptidyl-tRNA with nascent peptide and HBS1L-1:GDP is released	IEA	Drosophila melanogaster
 FBpp0076359	R-DME-9955731	https://reactome.org/PathwayBrowser/#/R-DME-9955731	ABCE1:PELO:80S Ribosome:non-stop mRNA:peptidyl-tRNA with elongating peptide dissociates yielding ABCE1:40S ribosomal subunit, PELO, and 60S ribosomal subunit:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
-FBpp0076782	R-DME-9624845	https://reactome.org/PathwayBrowser/#/R-DME-9624845	RCC1 stimulates GDP to GTP exchange on RAN	IEA	Drosophila melanogaster
-FBpp0076783	R-DME-9624845	https://reactome.org/PathwayBrowser/#/R-DME-9624845	RCC1 stimulates GDP to GTP exchange on RAN	IEA	Drosophila melanogaster
-FBpp0076784	R-DME-9624845	https://reactome.org/PathwayBrowser/#/R-DME-9624845	RCC1 stimulates GDP to GTP exchange on RAN	IEA	Drosophila melanogaster
 FBpp0076890	R-DME-1168640	https://reactome.org/PathwayBrowser/#/R-DME-1168640	Ubiquitinated IkB is degraded	IEA	Drosophila melanogaster
 FBpp0076890	R-DME-1234159	https://reactome.org/PathwayBrowser/#/R-DME-1234159	Proteasome proteolyzes ub-HIF-alpha	IEA	Drosophila melanogaster
 FBpp0076890	R-DME-1236970	https://reactome.org/PathwayBrowser/#/R-DME-1236970	Proteasomal clevage of exogenous antigen (26S proteasome catalyst)	IEA	Drosophila melanogaster
@@ -6651,6 +6711,14 @@ FBpp0078134	R-DME-9954723	https://reactome.org/PathwayBrowser/#/R-DME-9954723	NE
 FBpp0078134	R-DME-9954730	https://reactome.org/PathwayBrowser/#/R-DME-9954730	PELO:HBS1L-1:GTP binds 80S ribosome:non-stop mRNA:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
 FBpp0078134	R-DME-9954919	https://reactome.org/PathwayBrowser/#/R-DME-9954919	ABCE1:ATP binds PELO:HBS1L-1:GTP:80S ribosome:non-stop mRNA:peptidyl-tRNA with nascent peptide and HBS1L-1:GDP is released	IEA	Drosophila melanogaster
 FBpp0078134	R-DME-9955731	https://reactome.org/PathwayBrowser/#/R-DME-9955731	ABCE1:PELO:80S Ribosome:non-stop mRNA:peptidyl-tRNA with elongating peptide dissociates yielding ABCE1:40S ribosomal subunit, PELO, and 60S ribosomal subunit:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
+FBpp0078400	R-DME-9770131	https://reactome.org/PathwayBrowser/#/R-DME-9770131	Formation of the Spliceosomal B* complex	IEA	Drosophila melanogaster
+FBpp0078400	R-DME-9943567	https://reactome.org/PathwayBrowser/#/R-DME-9943567	CHD1:H3K4me3 interacts with post-initiation transcription complexes	IEA	Drosophila melanogaster
+FBpp0078400	R-DME-9970141	https://reactome.org/PathwayBrowser/#/R-DME-9970141	Core CPA complex binds capped pre-mRNA	IEA	Drosophila melanogaster
+FBpp0078400	R-DME-9970189	https://reactome.org/PathwayBrowser/#/R-DME-9970189	PABPN1-stimulated PAPOL synthesizes polyA tail at distal 3'UTR PAS	IEA	Drosophila melanogaster
+FBpp0078400	R-DME-9970190	https://reactome.org/PathwayBrowser/#/R-DME-9970190	PP1 dephosphorylates RNA Pol II	IEA	Drosophila melanogaster
+FBpp0078400	R-DME-9970191	https://reactome.org/PathwayBrowser/#/R-DME-9970191	RBBP6 activates CPSF complex	IEA	Drosophila melanogaster
+FBpp0078400	R-DME-9970318	https://reactome.org/PathwayBrowser/#/R-DME-9970318	PABPN1-stimulated PAPOL synthesizes polyA tail at proximal 3'UTR PAS	IEA	Drosophila melanogaster
+FBpp0078400	R-DME-9970320	https://reactome.org/PathwayBrowser/#/R-DME-9970320	PABPN1-stimulated PAPOL synthesizes polyA tail at intronic PAS	IEA	Drosophila melanogaster
 FBpp0078433	R-DME-109638	https://reactome.org/PathwayBrowser/#/R-DME-109638	Recruitment of RNA Polymerase II Holoenzyme by TFIIF to the pol II promoter:TFIID:TFIIA:TFIIB complex	IEA	Drosophila melanogaster
 FBpp0078433	R-DME-109639	https://reactome.org/PathwayBrowser/#/R-DME-109639	Formation of the closed pre-initiation complex	IEA	Drosophila melanogaster
 FBpp0078433	R-DME-111264	https://reactome.org/PathwayBrowser/#/R-DME-111264	Addition of nucleotides between position +11 and +30	IEA	Drosophila melanogaster
@@ -6736,38 +6804,6 @@ FBpp0078433	R-DME-9970190	https://reactome.org/PathwayBrowser/#/R-DME-9970190	PP
 FBpp0078433	R-DME-9970191	https://reactome.org/PathwayBrowser/#/R-DME-9970191	RBBP6 activates CPSF complex	IEA	Drosophila melanogaster
 FBpp0078433	R-DME-9970318	https://reactome.org/PathwayBrowser/#/R-DME-9970318	PABPN1-stimulated PAPOL synthesizes polyA tail at proximal 3'UTR PAS	IEA	Drosophila melanogaster
 FBpp0078433	R-DME-9970320	https://reactome.org/PathwayBrowser/#/R-DME-9970320	PABPN1-stimulated PAPOL synthesizes polyA tail at intronic PAS	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-110307	https://reactome.org/PathwayBrowser/#/R-DME-110307	REV1 binds AP-dsDNA	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-110308	https://reactome.org/PathwayBrowser/#/R-DME-110308	REV1 inserts dCMP opposite to AP sites in DNA	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-110311	https://reactome.org/PathwayBrowser/#/R-DME-110311	POLZ extends translesion synthesis	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-110316	https://reactome.org/PathwayBrowser/#/R-DME-110316	POLH binds monoUb:K164-PCNA at damaged TT-CPD-DNA template	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-110317	https://reactome.org/PathwayBrowser/#/R-DME-110317	Insertion of correct bases opposite the lesion by POLH	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-110319	https://reactome.org/PathwayBrowser/#/R-DME-110319	Elongation by POLH	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-110368	https://reactome.org/PathwayBrowser/#/R-DME-110368	POLD,POLE-mediated DNA strand displacement synthesis	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-110371	https://reactome.org/PathwayBrowser/#/R-DME-110371	LIG1 binds APEX1 and PCNA at SSB	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5651805	https://reactome.org/PathwayBrowser/#/R-DME-5651805	LIG1 bound to APEX1 and PCNA ligates SSB	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5652005	https://reactome.org/PathwayBrowser/#/R-DME-5652005	RAD18:UBE2B or RBX1:CUL4:DDB1:DTL ubiquitin ligase complex binds PCNA:POLD,POLE:RPA:RFC associated with damaged dsDNA	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5652009	https://reactome.org/PathwayBrowser/#/R-DME-5652009	RAD18:UBE2B or RBX1:CUL4:DDB1:DTL monoubiquitinates PCNA	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5652151	https://reactome.org/PathwayBrowser/#/R-DME-5652151	REV1 recruits POLZ to (AP:Cyt)-DNA Template	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5653780	https://reactome.org/PathwayBrowser/#/R-DME-5653780	USP43 binds ISG:K164,ISG:K168-PCNA	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5653838	https://reactome.org/PathwayBrowser/#/R-DME-5653838	POLD,POLE binds deISGylated PCNA after TLS	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5654985	https://reactome.org/PathwayBrowser/#/R-DME-5654985	SPRTN recruits VCP to monoUb:K164-PCNA associated with POLH	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5654986	https://reactome.org/PathwayBrowser/#/R-DME-5654986	SPRTN binds monoUb:K164-PCNA associated with POLH	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5654989	https://reactome.org/PathwayBrowser/#/R-DME-5654989	SPRTN:VCP-mediated release of POLH from monoUb:K164-PCNA	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5655466	https://reactome.org/PathwayBrowser/#/R-DME-5655466	USP1:WDR48 deubiquitinates monoUb:K164-PCNA	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5655481	https://reactome.org/PathwayBrowser/#/R-DME-5655481	USP1:WDR48 binds monoUb:K164-PCNA	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5655892	https://reactome.org/PathwayBrowser/#/R-DME-5655892	POLK incorporates dNMP opposite to damaged DNA base	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5655965	https://reactome.org/PathwayBrowser/#/R-DME-5655965	POLK and POLZ cooperate in elongation of mispaired primer termini	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5656105	https://reactome.org/PathwayBrowser/#/R-DME-5656105	POLI simultaneously binds REV1 and monoUb:K164-PCNA at damaged DNA	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5656148	https://reactome.org/PathwayBrowser/#/R-DME-5656148	POLI incorporates dNMP opposite to damaged DNA base	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5656158	https://reactome.org/PathwayBrowser/#/R-DME-5656158	POLZ elongates POLI-incorporated dNMP	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5690213	https://reactome.org/PathwayBrowser/#/R-DME-5690213	DNA polymerases delta, epsilon or kappa bind the GG-NER site	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5691001	https://reactome.org/PathwayBrowser/#/R-DME-5691001	Repair DNA synthesis of ~27-30 bases long patch by POLD, POLE or POLK in GG-NER	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-6782208	https://reactome.org/PathwayBrowser/#/R-DME-6782208	Repair DNA synthesis of ~27-30 bases long patch by POLD, POLE or POLK in TC-NER	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-6782211	https://reactome.org/PathwayBrowser/#/R-DME-6782211	DNA polymerases delta, epsilon or kappa bind the TC-NER site	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-6782227	https://reactome.org/PathwayBrowser/#/R-DME-6782227	Ligation of newly synthesized repair patch to incised DNA in TC-NER	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-69053	https://reactome.org/PathwayBrowser/#/R-DME-69053	RFC binding displaces Pol Alpha	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-69063	https://reactome.org/PathwayBrowser/#/R-DME-69063	Loading of PCNA - Sliding Clamp Formation	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-69068	https://reactome.org/PathwayBrowser/#/R-DME-69068	RFC dissociates after sliding clamp formation	IEA	Drosophila melanogaster
 FBpp0078689	R-DME-156808	https://reactome.org/PathwayBrowser/#/R-DME-156808	Formation of translation initiation complexes yielding circularized Ceruloplasmin mRNA in a  'closed-loop' conformation	IEA	Drosophila melanogaster
 FBpp0078689	R-DME-156823	https://reactome.org/PathwayBrowser/#/R-DME-156823	Association of phospho-L13a with GAIT element of Ceruloplasmin mRNA	IEA	Drosophila melanogaster
 FBpp0078689	R-DME-157849	https://reactome.org/PathwayBrowser/#/R-DME-157849	Formation of translation initiation complexes containing mRNA that does not circularize	IEA	Drosophila melanogaster
@@ -7220,20 +7256,6 @@ FBpp0079769	R-DME-174195	https://reactome.org/PathwayBrowser/#/R-DME-174195	Ubiq
 FBpp0079769	R-DME-4655355	https://reactome.org/PathwayBrowser/#/R-DME-4655355	RANBP2 SUMOylates CDCA8 (Borealin) and PIAS3 SUMOylates AURKB (Aurora-B)	IEA	Drosophila melanogaster
 FBpp0079769	R-DME-6805122	https://reactome.org/PathwayBrowser/#/R-DME-6805122	AURKB binds TP53	IEA	Drosophila melanogaster
 FBpp0079769	R-DME-6805126	https://reactome.org/PathwayBrowser/#/R-DME-6805126	AURKB phosphorylates TP53	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-176298	https://reactome.org/PathwayBrowser/#/R-DME-176298	Activation of claspin	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-176318	https://reactome.org/PathwayBrowser/#/R-DME-176318	Loading of claspin onto DNA during replication origin firing	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-68603	https://reactome.org/PathwayBrowser/#/R-DME-68603	ORC5 binds ORC2:ORC3	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-68610	https://reactome.org/PathwayBrowser/#/R-DME-68610	Formation of ORC(2-5) complex	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-68611	https://reactome.org/PathwayBrowser/#/R-DME-68611	Formation of ORC(1-5) complex	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-68615	https://reactome.org/PathwayBrowser/#/R-DME-68615	Formation of ORC(1-6) complex	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-68688	https://reactome.org/PathwayBrowser/#/R-DME-68688	CDC6 association with ORC(1-6) at replication origins	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-68914	https://reactome.org/PathwayBrowser/#/R-DME-68914	DNA polymerase alpha:primase binds at the origin	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-68916	https://reactome.org/PathwayBrowser/#/R-DME-68916	DNA Replication Factor A (RPA) associates with the pre-replicative complex at the origin	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-68917	https://reactome.org/PathwayBrowser/#/R-DME-68917	Cdc45 associates with the pre-replicative complex at the origin	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-68919	https://reactome.org/PathwayBrowser/#/R-DME-68919	Mcm10 associates with the pre-replicative complex, stabilizing Mcm2-7	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-68940	https://reactome.org/PathwayBrowser/#/R-DME-68940	Cdt1 is displaced from the pre-replicative complex	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-68944	https://reactome.org/PathwayBrowser/#/R-DME-68944	Orc1 is phosphorylated by cyclin A/CDK2	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-68960	https://reactome.org/PathwayBrowser/#/R-DME-68960	DNA polymerase epsilon binds at the origin	IEA	Drosophila melanogaster
 FBpp0080203	R-DME-5358510	https://reactome.org/PathwayBrowser/#/R-DME-5358510	MSH2:MSH6 recruits MLH1:PMS2 to mismatch and interacts with PCNA	IEA	Drosophila melanogaster
 FBpp0080203	R-DME-5358518	https://reactome.org/PathwayBrowser/#/R-DME-5358518	MLH1:PMS2 makes single strand incision near 1-2 base mismatch	IEA	Drosophila melanogaster
 FBpp0080203	R-DME-5358525	https://reactome.org/PathwayBrowser/#/R-DME-5358525	MSH2:MSH6 binds 1 base mismatch or 1-2 base insertion/deletion loop	IEA	Drosophila melanogaster
@@ -7534,6 +7556,12 @@ FBpp0082731	R-DME-9770131	https://reactome.org/PathwayBrowser/#/R-DME-9770131	Fo
 FBpp0082731	R-DME-9770141	https://reactome.org/PathwayBrowser/#/R-DME-9770141	Formation of the Spliceosomal C* complex	IEA	Drosophila melanogaster
 FBpp0082731	R-DME-9770236	https://reactome.org/PathwayBrowser/#/R-DME-9770236	Formation of the Spliceosomal P complex and exon ligation	IEA	Drosophila melanogaster
 FBpp0082731	R-DME-9794542	https://reactome.org/PathwayBrowser/#/R-DME-9794542	Formation of the Spliceosomal C complex containing intron lariat	IEA	Drosophila melanogaster
+FBpp0082743	R-DME-5691006	https://reactome.org/PathwayBrowser/#/R-DME-5691006	XPC:RAD23:CETN2 and UV-DDB bind distorted dsDNA site	IEA	Drosophila melanogaster
+FBpp0082743	R-DME-6781833	https://reactome.org/PathwayBrowser/#/R-DME-6781833	ERCC8 (CSA) binds stalled RNA Pol II	IEA	Drosophila melanogaster
+FBpp0082743	R-DME-8863721	https://reactome.org/PathwayBrowser/#/R-DME-8863721	NEDD8-STON binds TOR1 hexamer and COP9 complex	IEA	Drosophila melanogaster
+FBpp0082743	R-DME-8863723	https://reactome.org/PathwayBrowser/#/R-DME-8863723	COP9 and TOR1 deneddylate STON2	IEA	Drosophila melanogaster
+FBpp0082743	R-DME-8956040	https://reactome.org/PathwayBrowser/#/R-DME-8956040	COP9 signalosome deneddylates cytosolic CRL E3 ubiquitin ligase complexes	IEA	Drosophila melanogaster
+FBpp0082743	R-DME-8956045	https://reactome.org/PathwayBrowser/#/R-DME-8956045	COP9 signalosome deneddylates nuclear CRL4 E3 ubiquitin ligase complex	IEA	Drosophila melanogaster
 FBpp0082787	R-DME-391266	https://reactome.org/PathwayBrowser/#/R-DME-391266	Association of CCT/TriC with sphingosine kinase 1	IEA	Drosophila melanogaster
 FBpp0082787	R-DME-6814119	https://reactome.org/PathwayBrowser/#/R-DME-6814119	TRiC/CCT binds unfolded G-protein beta subunit	IEA	Drosophila melanogaster
 FBpp0082787	R-DME-6814120	https://reactome.org/PathwayBrowser/#/R-DME-6814120	ATP hydrolysis promotes folding of G-protein beta by TRiC/CCT	IEA	Drosophila melanogaster
@@ -7566,90 +7594,6 @@ FBpp0083142	R-DME-164840	https://reactome.org/PathwayBrowser/#/R-DME-164840	ADP 
 FBpp0083142	R-DME-8949580	https://reactome.org/PathwayBrowser/#/R-DME-8949580	F1Fo ATP synthase dimerizes	IEA	Drosophila melanogaster
 FBpp0083142	R-DME-9837978	https://reactome.org/PathwayBrowser/#/R-DME-9837978	LONP1 binds mitochondrial inner membrane proteins	IEA	Drosophila melanogaster
 FBpp0083142	R-DME-9838004	https://reactome.org/PathwayBrowser/#/R-DME-9838004	LONP1 degrades mitochondrial inner membrane proteins	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-1363303	https://reactome.org/PathwayBrowser/#/R-DME-1363303	p130 (RBL2) in complex with E2F4/5:DP1/2 binds to cyclin E/A:CDK2	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-1363306	https://reactome.org/PathwayBrowser/#/R-DME-1363306	p130 (RBL2) binds Cyclin E/A:CDK2	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-1363311	https://reactome.org/PathwayBrowser/#/R-DME-1363311	p107 (RBL1) in complex with E2F4:DP1/2 binds to cyclin E/A:CDK2	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-1363314	https://reactome.org/PathwayBrowser/#/R-DME-1363314	p107 (RBL1) binds CyclinE/A:CDK2	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-157906	https://reactome.org/PathwayBrowser/#/R-DME-157906	Translocation of Cyclin E:Cdk2 complex to the nucleus	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-174054	https://reactome.org/PathwayBrowser/#/R-DME-174054	Formation of Cyclin A:Cdk2 complexes	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-174079	https://reactome.org/PathwayBrowser/#/R-DME-174079	Phosphorylation of Cdh1 by Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-174110	https://reactome.org/PathwayBrowser/#/R-DME-174110	Cdc25A mediated dephosphorylation of Cyclin A:phospho-Cdk2	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-174164	https://reactome.org/PathwayBrowser/#/R-DME-174164	Phosphorylation of Cyclin A:Cdk2 at Tyr 15	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-174273	https://reactome.org/PathwayBrowser/#/R-DME-174273	Translocation of Cyclin A:Cdk2 complexes to the nucleus	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-176298	https://reactome.org/PathwayBrowser/#/R-DME-176298	Activation of claspin	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-176318	https://reactome.org/PathwayBrowser/#/R-DME-176318	Loading of claspin onto DNA during replication origin firing	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-187520	https://reactome.org/PathwayBrowser/#/R-DME-187520	Cyclin E/A:Cdk2-mediated  phosphorylation of p27/p21	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-187552	https://reactome.org/PathwayBrowser/#/R-DME-187552	Binding of phospho-p27/p21:Cdk2:Cyclin E/A to the SCF(Skp2):Cks1 complex	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-187574	https://reactome.org/PathwayBrowser/#/R-DME-187574	Degradation of ubiquitinated p27/p21 by the 26S proteasome	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-187575	https://reactome.org/PathwayBrowser/#/R-DME-187575	Ubiquitination of phospho-p27/p21	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-187916	https://reactome.org/PathwayBrowser/#/R-DME-187916	Cyclin A:Cdk2 mediated phosphorylation of p27/p21	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-187934	https://reactome.org/PathwayBrowser/#/R-DME-187934	Inactivation of Cyclin A:Cdk2 complexes by p27/p21	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-187937	https://reactome.org/PathwayBrowser/#/R-DME-187937	Association of Cyclin A:phospho-Cdk2(Thr 160) with E2F1/E2F3	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-187948	https://reactome.org/PathwayBrowser/#/R-DME-187948	Phosphorylation of proteins involved in the G1/S transition by Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-187949	https://reactome.org/PathwayBrowser/#/R-DME-187949	CAK-mediated phosphorylation of Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-187959	https://reactome.org/PathwayBrowser/#/R-DME-187959	Phosphorylation of E2F1/E2F3 by Cyclin A:phosph-Cdk2(Thr 160)	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-188350	https://reactome.org/PathwayBrowser/#/R-DME-188350	CAK-mediated phosphorylation of Cyclin E:Cdk2	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-188371	https://reactome.org/PathwayBrowser/#/R-DME-188371	Association of Cyclin A:Cdk2 with Cdh1	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-188386	https://reactome.org/PathwayBrowser/#/R-DME-188386	Association of Rb with Cyclin E:Cdk2 complexes	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-188390	https://reactome.org/PathwayBrowser/#/R-DME-188390	Cyclin E:CDK2-mediated phosphorylation of RB1	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-3788705	https://reactome.org/PathwayBrowser/#/R-DME-3788705	CDKN1A (p21) prevents phosphorylation of Cdh1 by Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-3788708	https://reactome.org/PathwayBrowser/#/R-DME-3788708	CDKN1A (p21) prevents association of Cyclin A:Cdk2 with Cdh1	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-5684096	https://reactome.org/PathwayBrowser/#/R-DME-5684096	CDK2 phosphorylates RBBP8	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-6805109	https://reactome.org/PathwayBrowser/#/R-DME-6805109	CDK2 phosphorylates TP53	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-68914	https://reactome.org/PathwayBrowser/#/R-DME-68914	DNA polymerase alpha:primase binds at the origin	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-68916	https://reactome.org/PathwayBrowser/#/R-DME-68916	DNA Replication Factor A (RPA) associates with the pre-replicative complex at the origin	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-68917	https://reactome.org/PathwayBrowser/#/R-DME-68917	Cdc45 associates with the pre-replicative complex at the origin	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-68944	https://reactome.org/PathwayBrowser/#/R-DME-68944	Orc1 is phosphorylated by cyclin A/CDK2	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-68960	https://reactome.org/PathwayBrowser/#/R-DME-68960	DNA polymerase epsilon binds at the origin	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69005	https://reactome.org/PathwayBrowser/#/R-DME-69005	Cdc6 protein is phosphorylated by CDK	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69191	https://reactome.org/PathwayBrowser/#/R-DME-69191	Formation of Cyclin E:Cdk2 complexes	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69195	https://reactome.org/PathwayBrowser/#/R-DME-69195	Phosphorylation of Cyclin E:CDK2 complexes by WEE1	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69199	https://reactome.org/PathwayBrowser/#/R-DME-69199	Dephosphorylation of Cyclin E:Cdk2 complexes by Cdc25A	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69562	https://reactome.org/PathwayBrowser/#/R-DME-69562	Inactivation of Cyclin E:Cdk2 complexes by p27/p21	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-9018017	https://reactome.org/PathwayBrowser/#/R-DME-9018017	RB1 binds and inhibits E2F1/2/3:DP1/2 complexes	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-9624120	https://reactome.org/PathwayBrowser/#/R-DME-9624120	CEBPA binds CDK2	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-1363303	https://reactome.org/PathwayBrowser/#/R-DME-1363303	p130 (RBL2) in complex with E2F4/5:DP1/2 binds to cyclin E/A:CDK2	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-1363306	https://reactome.org/PathwayBrowser/#/R-DME-1363306	p130 (RBL2) binds Cyclin E/A:CDK2	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-1363311	https://reactome.org/PathwayBrowser/#/R-DME-1363311	p107 (RBL1) in complex with E2F4:DP1/2 binds to cyclin E/A:CDK2	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-1363314	https://reactome.org/PathwayBrowser/#/R-DME-1363314	p107 (RBL1) binds CyclinE/A:CDK2	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-157906	https://reactome.org/PathwayBrowser/#/R-DME-157906	Translocation of Cyclin E:Cdk2 complex to the nucleus	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-174054	https://reactome.org/PathwayBrowser/#/R-DME-174054	Formation of Cyclin A:Cdk2 complexes	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-174079	https://reactome.org/PathwayBrowser/#/R-DME-174079	Phosphorylation of Cdh1 by Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-174110	https://reactome.org/PathwayBrowser/#/R-DME-174110	Cdc25A mediated dephosphorylation of Cyclin A:phospho-Cdk2	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-174164	https://reactome.org/PathwayBrowser/#/R-DME-174164	Phosphorylation of Cyclin A:Cdk2 at Tyr 15	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-174273	https://reactome.org/PathwayBrowser/#/R-DME-174273	Translocation of Cyclin A:Cdk2 complexes to the nucleus	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-176298	https://reactome.org/PathwayBrowser/#/R-DME-176298	Activation of claspin	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-176318	https://reactome.org/PathwayBrowser/#/R-DME-176318	Loading of claspin onto DNA during replication origin firing	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-187520	https://reactome.org/PathwayBrowser/#/R-DME-187520	Cyclin E/A:Cdk2-mediated  phosphorylation of p27/p21	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-187552	https://reactome.org/PathwayBrowser/#/R-DME-187552	Binding of phospho-p27/p21:Cdk2:Cyclin E/A to the SCF(Skp2):Cks1 complex	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-187574	https://reactome.org/PathwayBrowser/#/R-DME-187574	Degradation of ubiquitinated p27/p21 by the 26S proteasome	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-187575	https://reactome.org/PathwayBrowser/#/R-DME-187575	Ubiquitination of phospho-p27/p21	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-187916	https://reactome.org/PathwayBrowser/#/R-DME-187916	Cyclin A:Cdk2 mediated phosphorylation of p27/p21	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-187934	https://reactome.org/PathwayBrowser/#/R-DME-187934	Inactivation of Cyclin A:Cdk2 complexes by p27/p21	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-187937	https://reactome.org/PathwayBrowser/#/R-DME-187937	Association of Cyclin A:phospho-Cdk2(Thr 160) with E2F1/E2F3	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-187948	https://reactome.org/PathwayBrowser/#/R-DME-187948	Phosphorylation of proteins involved in the G1/S transition by Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-187949	https://reactome.org/PathwayBrowser/#/R-DME-187949	CAK-mediated phosphorylation of Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-187959	https://reactome.org/PathwayBrowser/#/R-DME-187959	Phosphorylation of E2F1/E2F3 by Cyclin A:phosph-Cdk2(Thr 160)	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-188350	https://reactome.org/PathwayBrowser/#/R-DME-188350	CAK-mediated phosphorylation of Cyclin E:Cdk2	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-188371	https://reactome.org/PathwayBrowser/#/R-DME-188371	Association of Cyclin A:Cdk2 with Cdh1	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-188386	https://reactome.org/PathwayBrowser/#/R-DME-188386	Association of Rb with Cyclin E:Cdk2 complexes	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-188390	https://reactome.org/PathwayBrowser/#/R-DME-188390	Cyclin E:CDK2-mediated phosphorylation of RB1	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-3788705	https://reactome.org/PathwayBrowser/#/R-DME-3788705	CDKN1A (p21) prevents phosphorylation of Cdh1 by Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-3788708	https://reactome.org/PathwayBrowser/#/R-DME-3788708	CDKN1A (p21) prevents association of Cyclin A:Cdk2 with Cdh1	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-5684096	https://reactome.org/PathwayBrowser/#/R-DME-5684096	CDK2 phosphorylates RBBP8	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-6805109	https://reactome.org/PathwayBrowser/#/R-DME-6805109	CDK2 phosphorylates TP53	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-68914	https://reactome.org/PathwayBrowser/#/R-DME-68914	DNA polymerase alpha:primase binds at the origin	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-68916	https://reactome.org/PathwayBrowser/#/R-DME-68916	DNA Replication Factor A (RPA) associates with the pre-replicative complex at the origin	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-68917	https://reactome.org/PathwayBrowser/#/R-DME-68917	Cdc45 associates with the pre-replicative complex at the origin	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-68944	https://reactome.org/PathwayBrowser/#/R-DME-68944	Orc1 is phosphorylated by cyclin A/CDK2	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-68960	https://reactome.org/PathwayBrowser/#/R-DME-68960	DNA polymerase epsilon binds at the origin	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69005	https://reactome.org/PathwayBrowser/#/R-DME-69005	Cdc6 protein is phosphorylated by CDK	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69191	https://reactome.org/PathwayBrowser/#/R-DME-69191	Formation of Cyclin E:Cdk2 complexes	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69195	https://reactome.org/PathwayBrowser/#/R-DME-69195	Phosphorylation of Cyclin E:CDK2 complexes by WEE1	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69199	https://reactome.org/PathwayBrowser/#/R-DME-69199	Dephosphorylation of Cyclin E:Cdk2 complexes by Cdc25A	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69562	https://reactome.org/PathwayBrowser/#/R-DME-69562	Inactivation of Cyclin E:Cdk2 complexes by p27/p21	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-9018017	https://reactome.org/PathwayBrowser/#/R-DME-9018017	RB1 binds and inhibits E2F1/2/3:DP1/2 complexes	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-9624120	https://reactome.org/PathwayBrowser/#/R-DME-9624120	CEBPA binds CDK2	IEA	Drosophila melanogaster
 FBpp0083371	R-DME-156808	https://reactome.org/PathwayBrowser/#/R-DME-156808	Formation of translation initiation complexes yielding circularized Ceruloplasmin mRNA in a  'closed-loop' conformation	IEA	Drosophila melanogaster
 FBpp0083371	R-DME-156823	https://reactome.org/PathwayBrowser/#/R-DME-156823	Association of phospho-L13a with GAIT element of Ceruloplasmin mRNA	IEA	Drosophila melanogaster
 FBpp0083371	R-DME-157849	https://reactome.org/PathwayBrowser/#/R-DME-157849	Formation of translation initiation complexes containing mRNA that does not circularize	IEA	Drosophila melanogaster
@@ -8075,18 +8019,6 @@ FBpp0086223	R-DME-69152	https://reactome.org/PathwayBrowser/#/R-DME-69152	Remova
 FBpp0086640	R-DME-73757	https://reactome.org/PathwayBrowser/#/R-DME-73757	Binding of RRN3 to RNA Polymerase I	IEA	Drosophila melanogaster
 FBpp0086640	R-DME-73769	https://reactome.org/PathwayBrowser/#/R-DME-73769	Loss of Rrn3 from RNA Polymerase I promoter escape complex	IEA	Drosophila melanogaster
 FBpp0086640	R-DME-74986	https://reactome.org/PathwayBrowser/#/R-DME-74986	Elongation of pre-rRNA transcript	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-5251942	https://reactome.org/PathwayBrowser/#/R-DME-5251942	Hikeshi binds HSP70s:ATP	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-5251955	https://reactome.org/PathwayBrowser/#/R-DME-5251955	HSP40s activate intrinsic ATPase activity of HSP70s in the nucleoplasm	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-5251959	https://reactome.org/PathwayBrowser/#/R-DME-5251959	HSP40s activate intrinsic ATPase activity of HSP70s in the cytosol	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-5252041	https://reactome.org/PathwayBrowser/#/R-DME-5252041	NPC transports Hikeshi:HSP70s:ATP from cytosol to nucleoplasm	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-5252079	https://reactome.org/PathwayBrowser/#/R-DME-5252079	HSP110s exchange ATP for ADP on HSP70s:ADP	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-6788523	https://reactome.org/PathwayBrowser/#/R-DME-6788523	NUBPL transfers 4Fe-4S to Complex I subunits	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-6788556	https://reactome.org/PathwayBrowser/#/R-DME-6788556	NUBPL transfers 4Fe-4S to NDUFV1, V2	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-9838035	https://reactome.org/PathwayBrowser/#/R-DME-9838035	CLPXP binds mitochondrial matrix proteins	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-9838081	https://reactome.org/PathwayBrowser/#/R-DME-9838081	LONP1 degrades mitochondrial matrix proteins	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-9838093	https://reactome.org/PathwayBrowser/#/R-DME-9838093	LONP1 binds mitochondrial matrix proteins	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-9838289	https://reactome.org/PathwayBrowser/#/R-DME-9838289	CLPXP degrades mitochondrial matrix proteins	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-9866272	https://reactome.org/PathwayBrowser/#/R-DME-9866272	2Fe-2S is inserted in UQCRFS1	IEA	Drosophila melanogaster
 FBpp0087084	R-DME-9629591	https://reactome.org/PathwayBrowser/#/R-DME-9629591	JMJD7 dimer hydroxlates a lysine residue of DRG1	IEA	Drosophila melanogaster
 FBpp0087566	R-DME-176298	https://reactome.org/PathwayBrowser/#/R-DME-176298	Activation of claspin	IEA	Drosophila melanogaster
 FBpp0087566	R-DME-176318	https://reactome.org/PathwayBrowser/#/R-DME-176318	Loading of claspin onto DNA during replication origin firing	IEA	Drosophila melanogaster
@@ -10082,6 +10014,8 @@ FBpp0100125	R-DME-9934294	https://reactome.org/PathwayBrowser/#/R-DME-9934294	CD
 FBpp0100125	R-DME-9934410	https://reactome.org/PathwayBrowser/#/R-DME-9934410	CDH1 forms homotypic trans-dimers	IEA	Drosophila melanogaster
 FBpp0100125	R-DME-9934486	https://reactome.org/PathwayBrowser/#/R-DME-9934486	CDH1-associated CTNNA1 binds F-actin	IEA	Drosophila melanogaster
 FBpp0100125	R-DME-9958873	https://reactome.org/PathwayBrowser/#/R-DME-9958873	Cell-to-cell contact through homophilic cadherin interactions inhibits RAC1/CDC42 ubiquitination	IEA	Drosophila melanogaster
+FBpp0110410	R-DME-2470935	https://reactome.org/PathwayBrowser/#/R-DME-2470935	Cohesin binding to decondensed chromatin is facilitated by NIPBL:MAU2	IEA	Drosophila melanogaster
+FBpp0110411	R-DME-2470935	https://reactome.org/PathwayBrowser/#/R-DME-2470935	Cohesin binding to decondensed chromatin is facilitated by NIPBL:MAU2	IEA	Drosophila melanogaster
 FBpp0113035	R-DME-113504	https://reactome.org/PathwayBrowser/#/R-DME-113504	Detection of damage during initiation of DNA synthesis in S-phase	IEA	Drosophila melanogaster
 FBpp0113035	R-DME-68913	https://reactome.org/PathwayBrowser/#/R-DME-68913	The primase component of DNA polymerase:primase synthesizes a 6-10 nucleotide RNA primer at the origin	IEA	Drosophila melanogaster
 FBpp0113035	R-DME-68914	https://reactome.org/PathwayBrowser/#/R-DME-68914	DNA polymerase alpha:primase binds at the origin	IEA	Drosophila melanogaster
@@ -10184,48 +10118,6 @@ FBpp0289609	R-DME-5610722	https://reactome.org/PathwayBrowser/#/R-DME-5610722	CK
 FBpp0289609	R-DME-5633040	https://reactome.org/PathwayBrowser/#/R-DME-5633040	CSNK1A1 and ADRBK1 dissociate from p-SMO dimer	IEA	Drosophila melanogaster
 FBpp0289609	R-DME-881988	https://reactome.org/PathwayBrowser/#/R-DME-881988	CRY is phosphorylated by SGG	TAS	Drosophila melanogaster
 FBpp0289609	R-DME-9943736	https://reactome.org/PathwayBrowser/#/R-DME-9943736	Casein kinase I phosphorylates CDC25A	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-1363303	https://reactome.org/PathwayBrowser/#/R-DME-1363303	p130 (RBL2) in complex with E2F4/5:DP1/2 binds to cyclin E/A:CDK2	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-1363306	https://reactome.org/PathwayBrowser/#/R-DME-1363306	p130 (RBL2) binds Cyclin E/A:CDK2	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-1363311	https://reactome.org/PathwayBrowser/#/R-DME-1363311	p107 (RBL1) in complex with E2F4:DP1/2 binds to cyclin E/A:CDK2	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-1363314	https://reactome.org/PathwayBrowser/#/R-DME-1363314	p107 (RBL1) binds CyclinE/A:CDK2	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-157906	https://reactome.org/PathwayBrowser/#/R-DME-157906	Translocation of Cyclin E:Cdk2 complex to the nucleus	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-174054	https://reactome.org/PathwayBrowser/#/R-DME-174054	Formation of Cyclin A:Cdk2 complexes	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-174079	https://reactome.org/PathwayBrowser/#/R-DME-174079	Phosphorylation of Cdh1 by Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-174110	https://reactome.org/PathwayBrowser/#/R-DME-174110	Cdc25A mediated dephosphorylation of Cyclin A:phospho-Cdk2	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-174164	https://reactome.org/PathwayBrowser/#/R-DME-174164	Phosphorylation of Cyclin A:Cdk2 at Tyr 15	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-174273	https://reactome.org/PathwayBrowser/#/R-DME-174273	Translocation of Cyclin A:Cdk2 complexes to the nucleus	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-176298	https://reactome.org/PathwayBrowser/#/R-DME-176298	Activation of claspin	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-176318	https://reactome.org/PathwayBrowser/#/R-DME-176318	Loading of claspin onto DNA during replication origin firing	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-187520	https://reactome.org/PathwayBrowser/#/R-DME-187520	Cyclin E/A:Cdk2-mediated  phosphorylation of p27/p21	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-187552	https://reactome.org/PathwayBrowser/#/R-DME-187552	Binding of phospho-p27/p21:Cdk2:Cyclin E/A to the SCF(Skp2):Cks1 complex	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-187574	https://reactome.org/PathwayBrowser/#/R-DME-187574	Degradation of ubiquitinated p27/p21 by the 26S proteasome	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-187575	https://reactome.org/PathwayBrowser/#/R-DME-187575	Ubiquitination of phospho-p27/p21	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-187916	https://reactome.org/PathwayBrowser/#/R-DME-187916	Cyclin A:Cdk2 mediated phosphorylation of p27/p21	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-187934	https://reactome.org/PathwayBrowser/#/R-DME-187934	Inactivation of Cyclin A:Cdk2 complexes by p27/p21	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-187937	https://reactome.org/PathwayBrowser/#/R-DME-187937	Association of Cyclin A:phospho-Cdk2(Thr 160) with E2F1/E2F3	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-187948	https://reactome.org/PathwayBrowser/#/R-DME-187948	Phosphorylation of proteins involved in the G1/S transition by Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-187949	https://reactome.org/PathwayBrowser/#/R-DME-187949	CAK-mediated phosphorylation of Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-187959	https://reactome.org/PathwayBrowser/#/R-DME-187959	Phosphorylation of E2F1/E2F3 by Cyclin A:phosph-Cdk2(Thr 160)	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-188350	https://reactome.org/PathwayBrowser/#/R-DME-188350	CAK-mediated phosphorylation of Cyclin E:Cdk2	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-188371	https://reactome.org/PathwayBrowser/#/R-DME-188371	Association of Cyclin A:Cdk2 with Cdh1	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-188386	https://reactome.org/PathwayBrowser/#/R-DME-188386	Association of Rb with Cyclin E:Cdk2 complexes	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-188390	https://reactome.org/PathwayBrowser/#/R-DME-188390	Cyclin E:CDK2-mediated phosphorylation of RB1	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-3788705	https://reactome.org/PathwayBrowser/#/R-DME-3788705	CDKN1A (p21) prevents phosphorylation of Cdh1 by Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-3788708	https://reactome.org/PathwayBrowser/#/R-DME-3788708	CDKN1A (p21) prevents association of Cyclin A:Cdk2 with Cdh1	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-5684096	https://reactome.org/PathwayBrowser/#/R-DME-5684096	CDK2 phosphorylates RBBP8	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-6805109	https://reactome.org/PathwayBrowser/#/R-DME-6805109	CDK2 phosphorylates TP53	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-68914	https://reactome.org/PathwayBrowser/#/R-DME-68914	DNA polymerase alpha:primase binds at the origin	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-68916	https://reactome.org/PathwayBrowser/#/R-DME-68916	DNA Replication Factor A (RPA) associates with the pre-replicative complex at the origin	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-68917	https://reactome.org/PathwayBrowser/#/R-DME-68917	Cdc45 associates with the pre-replicative complex at the origin	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-68944	https://reactome.org/PathwayBrowser/#/R-DME-68944	Orc1 is phosphorylated by cyclin A/CDK2	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-68960	https://reactome.org/PathwayBrowser/#/R-DME-68960	DNA polymerase epsilon binds at the origin	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69005	https://reactome.org/PathwayBrowser/#/R-DME-69005	Cdc6 protein is phosphorylated by CDK	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69191	https://reactome.org/PathwayBrowser/#/R-DME-69191	Formation of Cyclin E:Cdk2 complexes	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69195	https://reactome.org/PathwayBrowser/#/R-DME-69195	Phosphorylation of Cyclin E:CDK2 complexes by WEE1	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69199	https://reactome.org/PathwayBrowser/#/R-DME-69199	Dephosphorylation of Cyclin E:Cdk2 complexes by Cdc25A	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69562	https://reactome.org/PathwayBrowser/#/R-DME-69562	Inactivation of Cyclin E:Cdk2 complexes by p27/p21	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-9018017	https://reactome.org/PathwayBrowser/#/R-DME-9018017	RB1 binds and inhibits E2F1/2/3:DP1/2 complexes	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-9624120	https://reactome.org/PathwayBrowser/#/R-DME-9624120	CEBPA binds CDK2	IEA	Drosophila melanogaster
 FBpp0290052	R-DME-156808	https://reactome.org/PathwayBrowser/#/R-DME-156808	Formation of translation initiation complexes yielding circularized Ceruloplasmin mRNA in a  'closed-loop' conformation	IEA	Drosophila melanogaster
 FBpp0290052	R-DME-156823	https://reactome.org/PathwayBrowser/#/R-DME-156823	Association of phospho-L13a with GAIT element of Ceruloplasmin mRNA	IEA	Drosophila melanogaster
 FBpp0290052	R-DME-157849	https://reactome.org/PathwayBrowser/#/R-DME-157849	Formation of translation initiation complexes containing mRNA that does not circularize	IEA	Drosophila melanogaster
@@ -11324,18 +11216,6 @@ FBpp0308680	R-DME-6800434	https://reactome.org/PathwayBrowser/#/R-DME-6800434	Ex
 FBpp0308680	R-DME-70342	https://reactome.org/PathwayBrowser/#/R-DME-70342	ALDOB tetramer cleaves Fru-1-P to GA and DHAP	IEA	Drosophila melanogaster
 FBpp0308680	R-DME-71495	https://reactome.org/PathwayBrowser/#/R-DME-71495	Aldolase tetramers convert GA3P and DHAP to F1,6PP	IEA	Drosophila melanogaster
 FBpp0308680	R-DME-71496	https://reactome.org/PathwayBrowser/#/R-DME-71496	Aldolase tetramer cleaves F1,6PP	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-5251942	https://reactome.org/PathwayBrowser/#/R-DME-5251942	Hikeshi binds HSP70s:ATP	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-5251955	https://reactome.org/PathwayBrowser/#/R-DME-5251955	HSP40s activate intrinsic ATPase activity of HSP70s in the nucleoplasm	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-5251959	https://reactome.org/PathwayBrowser/#/R-DME-5251959	HSP40s activate intrinsic ATPase activity of HSP70s in the cytosol	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-5252041	https://reactome.org/PathwayBrowser/#/R-DME-5252041	NPC transports Hikeshi:HSP70s:ATP from cytosol to nucleoplasm	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-5252079	https://reactome.org/PathwayBrowser/#/R-DME-5252079	HSP110s exchange ATP for ADP on HSP70s:ADP	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-6788523	https://reactome.org/PathwayBrowser/#/R-DME-6788523	NUBPL transfers 4Fe-4S to Complex I subunits	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-6788556	https://reactome.org/PathwayBrowser/#/R-DME-6788556	NUBPL transfers 4Fe-4S to NDUFV1, V2	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-9838035	https://reactome.org/PathwayBrowser/#/R-DME-9838035	CLPXP binds mitochondrial matrix proteins	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-9838081	https://reactome.org/PathwayBrowser/#/R-DME-9838081	LONP1 degrades mitochondrial matrix proteins	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-9838093	https://reactome.org/PathwayBrowser/#/R-DME-9838093	LONP1 binds mitochondrial matrix proteins	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-9838289	https://reactome.org/PathwayBrowser/#/R-DME-9838289	CLPXP degrades mitochondrial matrix proteins	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-9866272	https://reactome.org/PathwayBrowser/#/R-DME-9866272	2Fe-2S is inserted in UQCRFS1	IEA	Drosophila melanogaster
 FBpp0309135	R-DME-156808	https://reactome.org/PathwayBrowser/#/R-DME-156808	Formation of translation initiation complexes yielding circularized Ceruloplasmin mRNA in a  'closed-loop' conformation	IEA	Drosophila melanogaster
 FBpp0309135	R-DME-156823	https://reactome.org/PathwayBrowser/#/R-DME-156823	Association of phospho-L13a with GAIT element of Ceruloplasmin mRNA	IEA	Drosophila melanogaster
 FBpp0309135	R-DME-157849	https://reactome.org/PathwayBrowser/#/R-DME-157849	Formation of translation initiation complexes containing mRNA that does not circularize	IEA	Drosophila melanogaster
@@ -12058,15 +11938,6 @@ FBtr0070290	R-DME-9948317	https://reactome.org/PathwayBrowser/#/R-DME-9948317	ZN
 FBtr0070290	R-DME-9954730	https://reactome.org/PathwayBrowser/#/R-DME-9954730	PELO:HBS1L-1:GTP binds 80S ribosome:non-stop mRNA:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
 FBtr0070290	R-DME-9954919	https://reactome.org/PathwayBrowser/#/R-DME-9954919	ABCE1:ATP binds PELO:HBS1L-1:GTP:80S ribosome:non-stop mRNA:peptidyl-tRNA with nascent peptide and HBS1L-1:GDP is released	IEA	Drosophila melanogaster
 FBtr0070290	R-DME-9955731	https://reactome.org/PathwayBrowser/#/R-DME-9955731	ABCE1:PELO:80S Ribosome:non-stop mRNA:peptidyl-tRNA with elongating peptide dissociates yielding ABCE1:40S ribosomal subunit, PELO, and 60S ribosomal subunit:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
-FBtr0070311	R-DME-3247836	https://reactome.org/PathwayBrowser/#/R-DME-3247836	Retromer recycles WLS to the Golgi	IEA	Drosophila melanogaster
-FBtr0070311	R-DME-3247839	https://reactome.org/PathwayBrowser/#/R-DME-3247839	Retromer associates with WLS	IEA	Drosophila melanogaster
-FBtr0070311	R-DME-3247849	https://reactome.org/PathwayBrowser/#/R-DME-3247849	WLS dissociates from retromer	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-430308	https://reactome.org/PathwayBrowser/#/R-DME-430308	PARVB interacts with Alpha-actinin	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-432164	https://reactome.org/PathwayBrowser/#/R-DME-432164	Ca2+ influx into the post-synaptic cell	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-438037	https://reactome.org/PathwayBrowser/#/R-DME-438037	Membrane depolarization upon activation of Ca impermeable AMPA receptors	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-481007	https://reactome.org/PathwayBrowser/#/R-DME-481007	Exocytosis of platelet alpha granule contents	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-9018787	https://reactome.org/PathwayBrowser/#/R-DME-9018787	RHOBTB2 binds interacting proteins at the endosome membrane	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-9693125	https://reactome.org/PathwayBrowser/#/R-DME-9693125	RHOF binds effectors at the plasma membrane	IEA	Drosophila melanogaster
 FBtr0070384	R-DME-71299	https://reactome.org/PathwayBrowser/#/R-DME-71299	PGD decarboxylates 6-phospho-D-gluconate	IEA	Drosophila melanogaster
 FBtr0070459	R-DME-5419261	https://reactome.org/PathwayBrowser/#/R-DME-5419261	55S ribosome with peptidyl-tRNA in A site binds GFM1:GTP	IEA	Drosophila melanogaster
 FBtr0070459	R-DME-5419264	https://reactome.org/PathwayBrowser/#/R-DME-5419264	MTRF1L (MTRF1a) or ICT1 binds stop codon in 55S ribosome:mRNA:peptidyl-tRNA	IEA	Drosophila melanogaster
@@ -12266,9 +12137,20 @@ FBtr0071135	R-DME-9948317	https://reactome.org/PathwayBrowser/#/R-DME-9948317	ZN
 FBtr0071135	R-DME-9954730	https://reactome.org/PathwayBrowser/#/R-DME-9954730	PELO:HBS1L-1:GTP binds 80S ribosome:non-stop mRNA:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
 FBtr0071135	R-DME-9954919	https://reactome.org/PathwayBrowser/#/R-DME-9954919	ABCE1:ATP binds PELO:HBS1L-1:GTP:80S ribosome:non-stop mRNA:peptidyl-tRNA with nascent peptide and HBS1L-1:GDP is released	IEA	Drosophila melanogaster
 FBtr0071135	R-DME-9955731	https://reactome.org/PathwayBrowser/#/R-DME-9955731	ABCE1:PELO:80S Ribosome:non-stop mRNA:peptidyl-tRNA with elongating peptide dissociates yielding ABCE1:40S ribosomal subunit, PELO, and 60S ribosomal subunit:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
-FBtr0071168	R-DME-5263614	https://reactome.org/PathwayBrowser/#/R-DME-5263614	MeSeOH is reduced to MeSeH by TXNRD1	IEA	Drosophila melanogaster
-FBtr0071168	R-DME-5263616	https://reactome.org/PathwayBrowser/#/R-DME-5263616	MeSeO2H is reduced to MeSeOH by TXNRD1	IEA	Drosophila melanogaster
-FBtr0071168	R-DME-73646	https://reactome.org/PathwayBrowser/#/R-DME-73646	Regeneration of active (reduced) Thioredoxin	IEA	Drosophila melanogaster
+FBtr0071180	R-DME-163217	https://reactome.org/PathwayBrowser/#/R-DME-163217	Complex I oxidises NADH to NAD+, reduces CoQ to CoQH2	IEA	Drosophila melanogaster
+FBtr0071180	R-DME-6788523	https://reactome.org/PathwayBrowser/#/R-DME-6788523	NUBPL transfers 4Fe-4S to Complex I subunits	IEA	Drosophila melanogaster
+FBtr0071180	R-DME-6799196	https://reactome.org/PathwayBrowser/#/R-DME-6799196	The MCIA complex, NDUFAF2-7 all dissociate from the 980kDa complex, resulting in Complex I	IEA	Drosophila melanogaster
+FBtr0071180	R-DME-9838035	https://reactome.org/PathwayBrowser/#/R-DME-9838035	CLPXP binds mitochondrial matrix proteins	IEA	Drosophila melanogaster
+FBtr0071180	R-DME-9838081	https://reactome.org/PathwayBrowser/#/R-DME-9838081	LONP1 degrades mitochondrial matrix proteins	IEA	Drosophila melanogaster
+FBtr0071180	R-DME-9838093	https://reactome.org/PathwayBrowser/#/R-DME-9838093	LONP1 binds mitochondrial matrix proteins	IEA	Drosophila melanogaster
+FBtr0071180	R-DME-9838289	https://reactome.org/PathwayBrowser/#/R-DME-9838289	CLPXP degrades mitochondrial matrix proteins	IEA	Drosophila melanogaster
+FBtr0071181	R-DME-163217	https://reactome.org/PathwayBrowser/#/R-DME-163217	Complex I oxidises NADH to NAD+, reduces CoQ to CoQH2	IEA	Drosophila melanogaster
+FBtr0071181	R-DME-6788523	https://reactome.org/PathwayBrowser/#/R-DME-6788523	NUBPL transfers 4Fe-4S to Complex I subunits	IEA	Drosophila melanogaster
+FBtr0071181	R-DME-6799196	https://reactome.org/PathwayBrowser/#/R-DME-6799196	The MCIA complex, NDUFAF2-7 all dissociate from the 980kDa complex, resulting in Complex I	IEA	Drosophila melanogaster
+FBtr0071181	R-DME-9838035	https://reactome.org/PathwayBrowser/#/R-DME-9838035	CLPXP binds mitochondrial matrix proteins	IEA	Drosophila melanogaster
+FBtr0071181	R-DME-9838081	https://reactome.org/PathwayBrowser/#/R-DME-9838081	LONP1 degrades mitochondrial matrix proteins	IEA	Drosophila melanogaster
+FBtr0071181	R-DME-9838093	https://reactome.org/PathwayBrowser/#/R-DME-9838093	LONP1 binds mitochondrial matrix proteins	IEA	Drosophila melanogaster
+FBtr0071181	R-DME-9838289	https://reactome.org/PathwayBrowser/#/R-DME-9838289	CLPXP degrades mitochondrial matrix proteins	IEA	Drosophila melanogaster
 FBtr0071563	R-DME-1675773	https://reactome.org/PathwayBrowser/#/R-DME-1675773	PI(3,4)P2 is phosphorylated to PI(3,4,5)P3 by PIP5K1A-C at the plasma membrane	IEA	Drosophila melanogaster
 FBtr0071563	R-DME-1675810	https://reactome.org/PathwayBrowser/#/R-DME-1675810	PI is phosphorylated to PI5P by PIP5K1A/B at the plasma membrane	IEA	Drosophila melanogaster
 FBtr0071563	R-DME-1676082	https://reactome.org/PathwayBrowser/#/R-DME-1676082	PI4P is phosphorylated to PI(4,5)P2 by PIP5K1A-C at the plasma membrane	IEA	Drosophila melanogaster
@@ -13674,6 +13556,10 @@ FBtr0073795	R-DME-9954919	https://reactome.org/PathwayBrowser/#/R-DME-9954919	AB
 FBtr0073795	R-DME-9955731	https://reactome.org/PathwayBrowser/#/R-DME-9955731	ABCE1:PELO:80S Ribosome:non-stop mRNA:peptidyl-tRNA with elongating peptide dissociates yielding ABCE1:40S ribosomal subunit, PELO, and 60S ribosomal subunit:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
 FBtr0074112	R-DME-70449	https://reactome.org/PathwayBrowser/#/R-DME-70449	GADPH tetramer dehydrogenates GA3P	IEA	Drosophila melanogaster
 FBtr0074112	R-DME-70482	https://reactome.org/PathwayBrowser/#/R-DME-70482	GAPDH tetramers reduce 1,3BPG to GA3P	IEA	Drosophila melanogaster
+FBtr0074176	R-DME-164832	https://reactome.org/PathwayBrowser/#/R-DME-164832	ATPase synthesizes ATP	IEA	Drosophila melanogaster
+FBtr0074176	R-DME-164834	https://reactome.org/PathwayBrowser/#/R-DME-164834	Enzyme-bound ATP is released	IEA	Drosophila melanogaster
+FBtr0074176	R-DME-164840	https://reactome.org/PathwayBrowser/#/R-DME-164840	ADP and Pi bind to ATPase	IEA	Drosophila melanogaster
+FBtr0074176	R-DME-8949580	https://reactome.org/PathwayBrowser/#/R-DME-8949580	F1Fo ATP synthase dimerizes	IEA	Drosophila melanogaster
 FBtr0074311	R-DME-156808	https://reactome.org/PathwayBrowser/#/R-DME-156808	Formation of translation initiation complexes yielding circularized Ceruloplasmin mRNA in a  'closed-loop' conformation	IEA	Drosophila melanogaster
 FBtr0074311	R-DME-156823	https://reactome.org/PathwayBrowser/#/R-DME-156823	Association of phospho-L13a with GAIT element of Ceruloplasmin mRNA	IEA	Drosophila melanogaster
 FBtr0074311	R-DME-157849	https://reactome.org/PathwayBrowser/#/R-DME-157849	Formation of translation initiation complexes containing mRNA that does not circularize	IEA	Drosophila melanogaster
@@ -13928,9 +13814,6 @@ FBtr0076633	R-DME-9954723	https://reactome.org/PathwayBrowser/#/R-DME-9954723	NE
 FBtr0076633	R-DME-9954730	https://reactome.org/PathwayBrowser/#/R-DME-9954730	PELO:HBS1L-1:GTP binds 80S ribosome:non-stop mRNA:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
 FBtr0076633	R-DME-9954919	https://reactome.org/PathwayBrowser/#/R-DME-9954919	ABCE1:ATP binds PELO:HBS1L-1:GTP:80S ribosome:non-stop mRNA:peptidyl-tRNA with nascent peptide and HBS1L-1:GDP is released	IEA	Drosophila melanogaster
 FBtr0076633	R-DME-9955731	https://reactome.org/PathwayBrowser/#/R-DME-9955731	ABCE1:PELO:80S Ribosome:non-stop mRNA:peptidyl-tRNA with elongating peptide dissociates yielding ABCE1:40S ribosomal subunit, PELO, and 60S ribosomal subunit:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
-FBtr0077074	R-DME-9624845	https://reactome.org/PathwayBrowser/#/R-DME-9624845	RCC1 stimulates GDP to GTP exchange on RAN	IEA	Drosophila melanogaster
-FBtr0077075	R-DME-9624845	https://reactome.org/PathwayBrowser/#/R-DME-9624845	RCC1 stimulates GDP to GTP exchange on RAN	IEA	Drosophila melanogaster
-FBtr0077076	R-DME-9624845	https://reactome.org/PathwayBrowser/#/R-DME-9624845	RCC1 stimulates GDP to GTP exchange on RAN	IEA	Drosophila melanogaster
 FBtr0077189	R-DME-1168640	https://reactome.org/PathwayBrowser/#/R-DME-1168640	Ubiquitinated IkB is degraded	IEA	Drosophila melanogaster
 FBtr0077189	R-DME-1234159	https://reactome.org/PathwayBrowser/#/R-DME-1234159	Proteasome proteolyzes ub-HIF-alpha	IEA	Drosophila melanogaster
 FBtr0077189	R-DME-1236970	https://reactome.org/PathwayBrowser/#/R-DME-1236970	Proteasomal clevage of exogenous antigen (26S proteasome catalyst)	IEA	Drosophila melanogaster
@@ -14409,6 +14292,14 @@ FBtr0078481	R-DME-9954723	https://reactome.org/PathwayBrowser/#/R-DME-9954723	NE
 FBtr0078481	R-DME-9954730	https://reactome.org/PathwayBrowser/#/R-DME-9954730	PELO:HBS1L-1:GTP binds 80S ribosome:non-stop mRNA:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
 FBtr0078481	R-DME-9954919	https://reactome.org/PathwayBrowser/#/R-DME-9954919	ABCE1:ATP binds PELO:HBS1L-1:GTP:80S ribosome:non-stop mRNA:peptidyl-tRNA with nascent peptide and HBS1L-1:GDP is released	IEA	Drosophila melanogaster
 FBtr0078481	R-DME-9955731	https://reactome.org/PathwayBrowser/#/R-DME-9955731	ABCE1:PELO:80S Ribosome:non-stop mRNA:peptidyl-tRNA with elongating peptide dissociates yielding ABCE1:40S ribosomal subunit, PELO, and 60S ribosomal subunit:peptidyl-tRNA with nascent peptide	IEA	Drosophila melanogaster
+FBtr0078751	R-DME-9770131	https://reactome.org/PathwayBrowser/#/R-DME-9770131	Formation of the Spliceosomal B* complex	IEA	Drosophila melanogaster
+FBtr0078751	R-DME-9943567	https://reactome.org/PathwayBrowser/#/R-DME-9943567	CHD1:H3K4me3 interacts with post-initiation transcription complexes	IEA	Drosophila melanogaster
+FBtr0078751	R-DME-9970141	https://reactome.org/PathwayBrowser/#/R-DME-9970141	Core CPA complex binds capped pre-mRNA	IEA	Drosophila melanogaster
+FBtr0078751	R-DME-9970189	https://reactome.org/PathwayBrowser/#/R-DME-9970189	PABPN1-stimulated PAPOL synthesizes polyA tail at distal 3'UTR PAS	IEA	Drosophila melanogaster
+FBtr0078751	R-DME-9970190	https://reactome.org/PathwayBrowser/#/R-DME-9970190	PP1 dephosphorylates RNA Pol II	IEA	Drosophila melanogaster
+FBtr0078751	R-DME-9970191	https://reactome.org/PathwayBrowser/#/R-DME-9970191	RBBP6 activates CPSF complex	IEA	Drosophila melanogaster
+FBtr0078751	R-DME-9970318	https://reactome.org/PathwayBrowser/#/R-DME-9970318	PABPN1-stimulated PAPOL synthesizes polyA tail at proximal 3'UTR PAS	IEA	Drosophila melanogaster
+FBtr0078751	R-DME-9970320	https://reactome.org/PathwayBrowser/#/R-DME-9970320	PABPN1-stimulated PAPOL synthesizes polyA tail at intronic PAS	IEA	Drosophila melanogaster
 FBtr0078787	R-DME-109638	https://reactome.org/PathwayBrowser/#/R-DME-109638	Recruitment of RNA Polymerase II Holoenzyme by TFIIF to the pol II promoter:TFIID:TFIIA:TFIIB complex	IEA	Drosophila melanogaster
 FBtr0078787	R-DME-109639	https://reactome.org/PathwayBrowser/#/R-DME-109639	Formation of the closed pre-initiation complex	IEA	Drosophila melanogaster
 FBtr0078787	R-DME-111264	https://reactome.org/PathwayBrowser/#/R-DME-111264	Addition of nucleotides between position +11 and +30	IEA	Drosophila melanogaster
@@ -14494,38 +14385,6 @@ FBtr0078787	R-DME-9970190	https://reactome.org/PathwayBrowser/#/R-DME-9970190	PP
 FBtr0078787	R-DME-9970191	https://reactome.org/PathwayBrowser/#/R-DME-9970191	RBBP6 activates CPSF complex	IEA	Drosophila melanogaster
 FBtr0078787	R-DME-9970318	https://reactome.org/PathwayBrowser/#/R-DME-9970318	PABPN1-stimulated PAPOL synthesizes polyA tail at proximal 3'UTR PAS	IEA	Drosophila melanogaster
 FBtr0078787	R-DME-9970320	https://reactome.org/PathwayBrowser/#/R-DME-9970320	PABPN1-stimulated PAPOL synthesizes polyA tail at intronic PAS	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-110307	https://reactome.org/PathwayBrowser/#/R-DME-110307	REV1 binds AP-dsDNA	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-110308	https://reactome.org/PathwayBrowser/#/R-DME-110308	REV1 inserts dCMP opposite to AP sites in DNA	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-110311	https://reactome.org/PathwayBrowser/#/R-DME-110311	POLZ extends translesion synthesis	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-110316	https://reactome.org/PathwayBrowser/#/R-DME-110316	POLH binds monoUb:K164-PCNA at damaged TT-CPD-DNA template	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-110317	https://reactome.org/PathwayBrowser/#/R-DME-110317	Insertion of correct bases opposite the lesion by POLH	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-110319	https://reactome.org/PathwayBrowser/#/R-DME-110319	Elongation by POLH	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-110368	https://reactome.org/PathwayBrowser/#/R-DME-110368	POLD,POLE-mediated DNA strand displacement synthesis	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-110371	https://reactome.org/PathwayBrowser/#/R-DME-110371	LIG1 binds APEX1 and PCNA at SSB	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5651805	https://reactome.org/PathwayBrowser/#/R-DME-5651805	LIG1 bound to APEX1 and PCNA ligates SSB	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5652005	https://reactome.org/PathwayBrowser/#/R-DME-5652005	RAD18:UBE2B or RBX1:CUL4:DDB1:DTL ubiquitin ligase complex binds PCNA:POLD,POLE:RPA:RFC associated with damaged dsDNA	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5652009	https://reactome.org/PathwayBrowser/#/R-DME-5652009	RAD18:UBE2B or RBX1:CUL4:DDB1:DTL monoubiquitinates PCNA	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5652151	https://reactome.org/PathwayBrowser/#/R-DME-5652151	REV1 recruits POLZ to (AP:Cyt)-DNA Template	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5653780	https://reactome.org/PathwayBrowser/#/R-DME-5653780	USP43 binds ISG:K164,ISG:K168-PCNA	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5653838	https://reactome.org/PathwayBrowser/#/R-DME-5653838	POLD,POLE binds deISGylated PCNA after TLS	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5654985	https://reactome.org/PathwayBrowser/#/R-DME-5654985	SPRTN recruits VCP to monoUb:K164-PCNA associated with POLH	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5654986	https://reactome.org/PathwayBrowser/#/R-DME-5654986	SPRTN binds monoUb:K164-PCNA associated with POLH	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5654989	https://reactome.org/PathwayBrowser/#/R-DME-5654989	SPRTN:VCP-mediated release of POLH from monoUb:K164-PCNA	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5655466	https://reactome.org/PathwayBrowser/#/R-DME-5655466	USP1:WDR48 deubiquitinates monoUb:K164-PCNA	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5655481	https://reactome.org/PathwayBrowser/#/R-DME-5655481	USP1:WDR48 binds monoUb:K164-PCNA	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5655892	https://reactome.org/PathwayBrowser/#/R-DME-5655892	POLK incorporates dNMP opposite to damaged DNA base	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5655965	https://reactome.org/PathwayBrowser/#/R-DME-5655965	POLK and POLZ cooperate in elongation of mispaired primer termini	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5656105	https://reactome.org/PathwayBrowser/#/R-DME-5656105	POLI simultaneously binds REV1 and monoUb:K164-PCNA at damaged DNA	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5656148	https://reactome.org/PathwayBrowser/#/R-DME-5656148	POLI incorporates dNMP opposite to damaged DNA base	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5656158	https://reactome.org/PathwayBrowser/#/R-DME-5656158	POLZ elongates POLI-incorporated dNMP	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5690213	https://reactome.org/PathwayBrowser/#/R-DME-5690213	DNA polymerases delta, epsilon or kappa bind the GG-NER site	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5691001	https://reactome.org/PathwayBrowser/#/R-DME-5691001	Repair DNA synthesis of ~27-30 bases long patch by POLD, POLE or POLK in GG-NER	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-6782208	https://reactome.org/PathwayBrowser/#/R-DME-6782208	Repair DNA synthesis of ~27-30 bases long patch by POLD, POLE or POLK in TC-NER	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-6782211	https://reactome.org/PathwayBrowser/#/R-DME-6782211	DNA polymerases delta, epsilon or kappa bind the TC-NER site	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-6782227	https://reactome.org/PathwayBrowser/#/R-DME-6782227	Ligation of newly synthesized repair patch to incised DNA in TC-NER	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-69053	https://reactome.org/PathwayBrowser/#/R-DME-69053	RFC binding displaces Pol Alpha	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-69063	https://reactome.org/PathwayBrowser/#/R-DME-69063	Loading of PCNA - Sliding Clamp Formation	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-69068	https://reactome.org/PathwayBrowser/#/R-DME-69068	RFC dissociates after sliding clamp formation	IEA	Drosophila melanogaster
 FBtr0079053	R-DME-156808	https://reactome.org/PathwayBrowser/#/R-DME-156808	Formation of translation initiation complexes yielding circularized Ceruloplasmin mRNA in a  'closed-loop' conformation	IEA	Drosophila melanogaster
 FBtr0079053	R-DME-156823	https://reactome.org/PathwayBrowser/#/R-DME-156823	Association of phospho-L13a with GAIT element of Ceruloplasmin mRNA	IEA	Drosophila melanogaster
 FBtr0079053	R-DME-157849	https://reactome.org/PathwayBrowser/#/R-DME-157849	Formation of translation initiation complexes containing mRNA that does not circularize	IEA	Drosophila melanogaster
@@ -14978,20 +14837,6 @@ FBtr0080180	R-DME-174195	https://reactome.org/PathwayBrowser/#/R-DME-174195	Ubiq
 FBtr0080180	R-DME-4655355	https://reactome.org/PathwayBrowser/#/R-DME-4655355	RANBP2 SUMOylates CDCA8 (Borealin) and PIAS3 SUMOylates AURKB (Aurora-B)	IEA	Drosophila melanogaster
 FBtr0080180	R-DME-6805122	https://reactome.org/PathwayBrowser/#/R-DME-6805122	AURKB binds TP53	IEA	Drosophila melanogaster
 FBtr0080180	R-DME-6805126	https://reactome.org/PathwayBrowser/#/R-DME-6805126	AURKB phosphorylates TP53	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-176298	https://reactome.org/PathwayBrowser/#/R-DME-176298	Activation of claspin	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-176318	https://reactome.org/PathwayBrowser/#/R-DME-176318	Loading of claspin onto DNA during replication origin firing	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-68603	https://reactome.org/PathwayBrowser/#/R-DME-68603	ORC5 binds ORC2:ORC3	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-68610	https://reactome.org/PathwayBrowser/#/R-DME-68610	Formation of ORC(2-5) complex	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-68611	https://reactome.org/PathwayBrowser/#/R-DME-68611	Formation of ORC(1-5) complex	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-68615	https://reactome.org/PathwayBrowser/#/R-DME-68615	Formation of ORC(1-6) complex	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-68688	https://reactome.org/PathwayBrowser/#/R-DME-68688	CDC6 association with ORC(1-6) at replication origins	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-68914	https://reactome.org/PathwayBrowser/#/R-DME-68914	DNA polymerase alpha:primase binds at the origin	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-68916	https://reactome.org/PathwayBrowser/#/R-DME-68916	DNA Replication Factor A (RPA) associates with the pre-replicative complex at the origin	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-68917	https://reactome.org/PathwayBrowser/#/R-DME-68917	Cdc45 associates with the pre-replicative complex at the origin	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-68919	https://reactome.org/PathwayBrowser/#/R-DME-68919	Mcm10 associates with the pre-replicative complex, stabilizing Mcm2-7	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-68940	https://reactome.org/PathwayBrowser/#/R-DME-68940	Cdt1 is displaced from the pre-replicative complex	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-68944	https://reactome.org/PathwayBrowser/#/R-DME-68944	Orc1 is phosphorylated by cyclin A/CDK2	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-68960	https://reactome.org/PathwayBrowser/#/R-DME-68960	DNA polymerase epsilon binds at the origin	IEA	Drosophila melanogaster
 FBtr0080630	R-DME-5358510	https://reactome.org/PathwayBrowser/#/R-DME-5358510	MSH2:MSH6 recruits MLH1:PMS2 to mismatch and interacts with PCNA	IEA	Drosophila melanogaster
 FBtr0080630	R-DME-5358518	https://reactome.org/PathwayBrowser/#/R-DME-5358518	MLH1:PMS2 makes single strand incision near 1-2 base mismatch	IEA	Drosophila melanogaster
 FBtr0080630	R-DME-5358525	https://reactome.org/PathwayBrowser/#/R-DME-5358525	MSH2:MSH6 binds 1 base mismatch or 1-2 base insertion/deletion loop	IEA	Drosophila melanogaster
@@ -15292,6 +15137,12 @@ FBtr0083279	R-DME-9770131	https://reactome.org/PathwayBrowser/#/R-DME-9770131	Fo
 FBtr0083279	R-DME-9770141	https://reactome.org/PathwayBrowser/#/R-DME-9770141	Formation of the Spliceosomal C* complex	IEA	Drosophila melanogaster
 FBtr0083279	R-DME-9770236	https://reactome.org/PathwayBrowser/#/R-DME-9770236	Formation of the Spliceosomal P complex and exon ligation	IEA	Drosophila melanogaster
 FBtr0083279	R-DME-9794542	https://reactome.org/PathwayBrowser/#/R-DME-9794542	Formation of the Spliceosomal C complex containing intron lariat	IEA	Drosophila melanogaster
+FBtr0083292	R-DME-5691006	https://reactome.org/PathwayBrowser/#/R-DME-5691006	XPC:RAD23:CETN2 and UV-DDB bind distorted dsDNA site	IEA	Drosophila melanogaster
+FBtr0083292	R-DME-6781833	https://reactome.org/PathwayBrowser/#/R-DME-6781833	ERCC8 (CSA) binds stalled RNA Pol II	IEA	Drosophila melanogaster
+FBtr0083292	R-DME-8863721	https://reactome.org/PathwayBrowser/#/R-DME-8863721	NEDD8-STON binds TOR1 hexamer and COP9 complex	IEA	Drosophila melanogaster
+FBtr0083292	R-DME-8863723	https://reactome.org/PathwayBrowser/#/R-DME-8863723	COP9 and TOR1 deneddylate STON2	IEA	Drosophila melanogaster
+FBtr0083292	R-DME-8956040	https://reactome.org/PathwayBrowser/#/R-DME-8956040	COP9 signalosome deneddylates cytosolic CRL E3 ubiquitin ligase complexes	IEA	Drosophila melanogaster
+FBtr0083292	R-DME-8956045	https://reactome.org/PathwayBrowser/#/R-DME-8956045	COP9 signalosome deneddylates nuclear CRL4 E3 ubiquitin ligase complex	IEA	Drosophila melanogaster
 FBtr0083337	R-DME-391266	https://reactome.org/PathwayBrowser/#/R-DME-391266	Association of CCT/TriC with sphingosine kinase 1	IEA	Drosophila melanogaster
 FBtr0083337	R-DME-6814119	https://reactome.org/PathwayBrowser/#/R-DME-6814119	TRiC/CCT binds unfolded G-protein beta subunit	IEA	Drosophila melanogaster
 FBtr0083337	R-DME-6814120	https://reactome.org/PathwayBrowser/#/R-DME-6814120	ATP hydrolysis promotes folding of G-protein beta by TRiC/CCT	IEA	Drosophila melanogaster
@@ -15324,90 +15175,6 @@ FBtr0083728	R-DME-164840	https://reactome.org/PathwayBrowser/#/R-DME-164840	ADP 
 FBtr0083728	R-DME-8949580	https://reactome.org/PathwayBrowser/#/R-DME-8949580	F1Fo ATP synthase dimerizes	IEA	Drosophila melanogaster
 FBtr0083728	R-DME-9837978	https://reactome.org/PathwayBrowser/#/R-DME-9837978	LONP1 binds mitochondrial inner membrane proteins	IEA	Drosophila melanogaster
 FBtr0083728	R-DME-9838004	https://reactome.org/PathwayBrowser/#/R-DME-9838004	LONP1 degrades mitochondrial inner membrane proteins	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-1363303	https://reactome.org/PathwayBrowser/#/R-DME-1363303	p130 (RBL2) in complex with E2F4/5:DP1/2 binds to cyclin E/A:CDK2	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-1363306	https://reactome.org/PathwayBrowser/#/R-DME-1363306	p130 (RBL2) binds Cyclin E/A:CDK2	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-1363311	https://reactome.org/PathwayBrowser/#/R-DME-1363311	p107 (RBL1) in complex with E2F4:DP1/2 binds to cyclin E/A:CDK2	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-1363314	https://reactome.org/PathwayBrowser/#/R-DME-1363314	p107 (RBL1) binds CyclinE/A:CDK2	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-157906	https://reactome.org/PathwayBrowser/#/R-DME-157906	Translocation of Cyclin E:Cdk2 complex to the nucleus	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-174054	https://reactome.org/PathwayBrowser/#/R-DME-174054	Formation of Cyclin A:Cdk2 complexes	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-174079	https://reactome.org/PathwayBrowser/#/R-DME-174079	Phosphorylation of Cdh1 by Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-174110	https://reactome.org/PathwayBrowser/#/R-DME-174110	Cdc25A mediated dephosphorylation of Cyclin A:phospho-Cdk2	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-174164	https://reactome.org/PathwayBrowser/#/R-DME-174164	Phosphorylation of Cyclin A:Cdk2 at Tyr 15	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-174273	https://reactome.org/PathwayBrowser/#/R-DME-174273	Translocation of Cyclin A:Cdk2 complexes to the nucleus	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-176298	https://reactome.org/PathwayBrowser/#/R-DME-176298	Activation of claspin	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-176318	https://reactome.org/PathwayBrowser/#/R-DME-176318	Loading of claspin onto DNA during replication origin firing	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-187520	https://reactome.org/PathwayBrowser/#/R-DME-187520	Cyclin E/A:Cdk2-mediated  phosphorylation of p27/p21	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-187552	https://reactome.org/PathwayBrowser/#/R-DME-187552	Binding of phospho-p27/p21:Cdk2:Cyclin E/A to the SCF(Skp2):Cks1 complex	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-187574	https://reactome.org/PathwayBrowser/#/R-DME-187574	Degradation of ubiquitinated p27/p21 by the 26S proteasome	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-187575	https://reactome.org/PathwayBrowser/#/R-DME-187575	Ubiquitination of phospho-p27/p21	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-187916	https://reactome.org/PathwayBrowser/#/R-DME-187916	Cyclin A:Cdk2 mediated phosphorylation of p27/p21	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-187934	https://reactome.org/PathwayBrowser/#/R-DME-187934	Inactivation of Cyclin A:Cdk2 complexes by p27/p21	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-187937	https://reactome.org/PathwayBrowser/#/R-DME-187937	Association of Cyclin A:phospho-Cdk2(Thr 160) with E2F1/E2F3	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-187948	https://reactome.org/PathwayBrowser/#/R-DME-187948	Phosphorylation of proteins involved in the G1/S transition by Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-187949	https://reactome.org/PathwayBrowser/#/R-DME-187949	CAK-mediated phosphorylation of Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-187959	https://reactome.org/PathwayBrowser/#/R-DME-187959	Phosphorylation of E2F1/E2F3 by Cyclin A:phosph-Cdk2(Thr 160)	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-188350	https://reactome.org/PathwayBrowser/#/R-DME-188350	CAK-mediated phosphorylation of Cyclin E:Cdk2	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-188371	https://reactome.org/PathwayBrowser/#/R-DME-188371	Association of Cyclin A:Cdk2 with Cdh1	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-188386	https://reactome.org/PathwayBrowser/#/R-DME-188386	Association of Rb with Cyclin E:Cdk2 complexes	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-188390	https://reactome.org/PathwayBrowser/#/R-DME-188390	Cyclin E:CDK2-mediated phosphorylation of RB1	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-3788705	https://reactome.org/PathwayBrowser/#/R-DME-3788705	CDKN1A (p21) prevents phosphorylation of Cdh1 by Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-3788708	https://reactome.org/PathwayBrowser/#/R-DME-3788708	CDKN1A (p21) prevents association of Cyclin A:Cdk2 with Cdh1	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-5684096	https://reactome.org/PathwayBrowser/#/R-DME-5684096	CDK2 phosphorylates RBBP8	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-6805109	https://reactome.org/PathwayBrowser/#/R-DME-6805109	CDK2 phosphorylates TP53	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-68914	https://reactome.org/PathwayBrowser/#/R-DME-68914	DNA polymerase alpha:primase binds at the origin	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-68916	https://reactome.org/PathwayBrowser/#/R-DME-68916	DNA Replication Factor A (RPA) associates with the pre-replicative complex at the origin	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-68917	https://reactome.org/PathwayBrowser/#/R-DME-68917	Cdc45 associates with the pre-replicative complex at the origin	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-68944	https://reactome.org/PathwayBrowser/#/R-DME-68944	Orc1 is phosphorylated by cyclin A/CDK2	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-68960	https://reactome.org/PathwayBrowser/#/R-DME-68960	DNA polymerase epsilon binds at the origin	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69005	https://reactome.org/PathwayBrowser/#/R-DME-69005	Cdc6 protein is phosphorylated by CDK	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69191	https://reactome.org/PathwayBrowser/#/R-DME-69191	Formation of Cyclin E:Cdk2 complexes	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69195	https://reactome.org/PathwayBrowser/#/R-DME-69195	Phosphorylation of Cyclin E:CDK2 complexes by WEE1	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69199	https://reactome.org/PathwayBrowser/#/R-DME-69199	Dephosphorylation of Cyclin E:Cdk2 complexes by Cdc25A	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69562	https://reactome.org/PathwayBrowser/#/R-DME-69562	Inactivation of Cyclin E:Cdk2 complexes by p27/p21	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-9018017	https://reactome.org/PathwayBrowser/#/R-DME-9018017	RB1 binds and inhibits E2F1/2/3:DP1/2 complexes	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-9624120	https://reactome.org/PathwayBrowser/#/R-DME-9624120	CEBPA binds CDK2	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-1363303	https://reactome.org/PathwayBrowser/#/R-DME-1363303	p130 (RBL2) in complex with E2F4/5:DP1/2 binds to cyclin E/A:CDK2	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-1363306	https://reactome.org/PathwayBrowser/#/R-DME-1363306	p130 (RBL2) binds Cyclin E/A:CDK2	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-1363311	https://reactome.org/PathwayBrowser/#/R-DME-1363311	p107 (RBL1) in complex with E2F4:DP1/2 binds to cyclin E/A:CDK2	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-1363314	https://reactome.org/PathwayBrowser/#/R-DME-1363314	p107 (RBL1) binds CyclinE/A:CDK2	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-157906	https://reactome.org/PathwayBrowser/#/R-DME-157906	Translocation of Cyclin E:Cdk2 complex to the nucleus	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-174054	https://reactome.org/PathwayBrowser/#/R-DME-174054	Formation of Cyclin A:Cdk2 complexes	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-174079	https://reactome.org/PathwayBrowser/#/R-DME-174079	Phosphorylation of Cdh1 by Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-174110	https://reactome.org/PathwayBrowser/#/R-DME-174110	Cdc25A mediated dephosphorylation of Cyclin A:phospho-Cdk2	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-174164	https://reactome.org/PathwayBrowser/#/R-DME-174164	Phosphorylation of Cyclin A:Cdk2 at Tyr 15	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-174273	https://reactome.org/PathwayBrowser/#/R-DME-174273	Translocation of Cyclin A:Cdk2 complexes to the nucleus	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-176298	https://reactome.org/PathwayBrowser/#/R-DME-176298	Activation of claspin	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-176318	https://reactome.org/PathwayBrowser/#/R-DME-176318	Loading of claspin onto DNA during replication origin firing	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-187520	https://reactome.org/PathwayBrowser/#/R-DME-187520	Cyclin E/A:Cdk2-mediated  phosphorylation of p27/p21	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-187552	https://reactome.org/PathwayBrowser/#/R-DME-187552	Binding of phospho-p27/p21:Cdk2:Cyclin E/A to the SCF(Skp2):Cks1 complex	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-187574	https://reactome.org/PathwayBrowser/#/R-DME-187574	Degradation of ubiquitinated p27/p21 by the 26S proteasome	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-187575	https://reactome.org/PathwayBrowser/#/R-DME-187575	Ubiquitination of phospho-p27/p21	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-187916	https://reactome.org/PathwayBrowser/#/R-DME-187916	Cyclin A:Cdk2 mediated phosphorylation of p27/p21	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-187934	https://reactome.org/PathwayBrowser/#/R-DME-187934	Inactivation of Cyclin A:Cdk2 complexes by p27/p21	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-187937	https://reactome.org/PathwayBrowser/#/R-DME-187937	Association of Cyclin A:phospho-Cdk2(Thr 160) with E2F1/E2F3	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-187948	https://reactome.org/PathwayBrowser/#/R-DME-187948	Phosphorylation of proteins involved in the G1/S transition by Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-187949	https://reactome.org/PathwayBrowser/#/R-DME-187949	CAK-mediated phosphorylation of Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-187959	https://reactome.org/PathwayBrowser/#/R-DME-187959	Phosphorylation of E2F1/E2F3 by Cyclin A:phosph-Cdk2(Thr 160)	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-188350	https://reactome.org/PathwayBrowser/#/R-DME-188350	CAK-mediated phosphorylation of Cyclin E:Cdk2	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-188371	https://reactome.org/PathwayBrowser/#/R-DME-188371	Association of Cyclin A:Cdk2 with Cdh1	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-188386	https://reactome.org/PathwayBrowser/#/R-DME-188386	Association of Rb with Cyclin E:Cdk2 complexes	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-188390	https://reactome.org/PathwayBrowser/#/R-DME-188390	Cyclin E:CDK2-mediated phosphorylation of RB1	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-3788705	https://reactome.org/PathwayBrowser/#/R-DME-3788705	CDKN1A (p21) prevents phosphorylation of Cdh1 by Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-3788708	https://reactome.org/PathwayBrowser/#/R-DME-3788708	CDKN1A (p21) prevents association of Cyclin A:Cdk2 with Cdh1	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-5684096	https://reactome.org/PathwayBrowser/#/R-DME-5684096	CDK2 phosphorylates RBBP8	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-6805109	https://reactome.org/PathwayBrowser/#/R-DME-6805109	CDK2 phosphorylates TP53	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-68914	https://reactome.org/PathwayBrowser/#/R-DME-68914	DNA polymerase alpha:primase binds at the origin	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-68916	https://reactome.org/PathwayBrowser/#/R-DME-68916	DNA Replication Factor A (RPA) associates with the pre-replicative complex at the origin	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-68917	https://reactome.org/PathwayBrowser/#/R-DME-68917	Cdc45 associates with the pre-replicative complex at the origin	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-68944	https://reactome.org/PathwayBrowser/#/R-DME-68944	Orc1 is phosphorylated by cyclin A/CDK2	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-68960	https://reactome.org/PathwayBrowser/#/R-DME-68960	DNA polymerase epsilon binds at the origin	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69005	https://reactome.org/PathwayBrowser/#/R-DME-69005	Cdc6 protein is phosphorylated by CDK	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69191	https://reactome.org/PathwayBrowser/#/R-DME-69191	Formation of Cyclin E:Cdk2 complexes	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69195	https://reactome.org/PathwayBrowser/#/R-DME-69195	Phosphorylation of Cyclin E:CDK2 complexes by WEE1	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69199	https://reactome.org/PathwayBrowser/#/R-DME-69199	Dephosphorylation of Cyclin E:Cdk2 complexes by Cdc25A	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69562	https://reactome.org/PathwayBrowser/#/R-DME-69562	Inactivation of Cyclin E:Cdk2 complexes by p27/p21	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-9018017	https://reactome.org/PathwayBrowser/#/R-DME-9018017	RB1 binds and inhibits E2F1/2/3:DP1/2 complexes	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-9624120	https://reactome.org/PathwayBrowser/#/R-DME-9624120	CEBPA binds CDK2	IEA	Drosophila melanogaster
 FBtr0083964	R-DME-156808	https://reactome.org/PathwayBrowser/#/R-DME-156808	Formation of translation initiation complexes yielding circularized Ceruloplasmin mRNA in a  'closed-loop' conformation	IEA	Drosophila melanogaster
 FBtr0083964	R-DME-156823	https://reactome.org/PathwayBrowser/#/R-DME-156823	Association of phospho-L13a with GAIT element of Ceruloplasmin mRNA	IEA	Drosophila melanogaster
 FBtr0083964	R-DME-157849	https://reactome.org/PathwayBrowser/#/R-DME-157849	Formation of translation initiation complexes containing mRNA that does not circularize	IEA	Drosophila melanogaster
@@ -15817,18 +15584,6 @@ FBtr0087075	R-DME-69152	https://reactome.org/PathwayBrowser/#/R-DME-69152	Remova
 FBtr0087511	R-DME-73757	https://reactome.org/PathwayBrowser/#/R-DME-73757	Binding of RRN3 to RNA Polymerase I	IEA	Drosophila melanogaster
 FBtr0087511	R-DME-73769	https://reactome.org/PathwayBrowser/#/R-DME-73769	Loss of Rrn3 from RNA Polymerase I promoter escape complex	IEA	Drosophila melanogaster
 FBtr0087511	R-DME-74986	https://reactome.org/PathwayBrowser/#/R-DME-74986	Elongation of pre-rRNA transcript	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-5251942	https://reactome.org/PathwayBrowser/#/R-DME-5251942	Hikeshi binds HSP70s:ATP	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-5251955	https://reactome.org/PathwayBrowser/#/R-DME-5251955	HSP40s activate intrinsic ATPase activity of HSP70s in the nucleoplasm	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-5251959	https://reactome.org/PathwayBrowser/#/R-DME-5251959	HSP40s activate intrinsic ATPase activity of HSP70s in the cytosol	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-5252041	https://reactome.org/PathwayBrowser/#/R-DME-5252041	NPC transports Hikeshi:HSP70s:ATP from cytosol to nucleoplasm	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-5252079	https://reactome.org/PathwayBrowser/#/R-DME-5252079	HSP110s exchange ATP for ADP on HSP70s:ADP	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-6788523	https://reactome.org/PathwayBrowser/#/R-DME-6788523	NUBPL transfers 4Fe-4S to Complex I subunits	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-6788556	https://reactome.org/PathwayBrowser/#/R-DME-6788556	NUBPL transfers 4Fe-4S to NDUFV1, V2	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-9838035	https://reactome.org/PathwayBrowser/#/R-DME-9838035	CLPXP binds mitochondrial matrix proteins	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-9838081	https://reactome.org/PathwayBrowser/#/R-DME-9838081	LONP1 degrades mitochondrial matrix proteins	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-9838093	https://reactome.org/PathwayBrowser/#/R-DME-9838093	LONP1 binds mitochondrial matrix proteins	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-9838289	https://reactome.org/PathwayBrowser/#/R-DME-9838289	CLPXP degrades mitochondrial matrix proteins	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-9866272	https://reactome.org/PathwayBrowser/#/R-DME-9866272	2Fe-2S is inserted in UQCRFS1	IEA	Drosophila melanogaster
 FBtr0087976	R-DME-9629591	https://reactome.org/PathwayBrowser/#/R-DME-9629591	JMJD7 dimer hydroxlates a lysine residue of DRG1	IEA	Drosophila melanogaster
 FBtr0088482	R-DME-176298	https://reactome.org/PathwayBrowser/#/R-DME-176298	Activation of claspin	IEA	Drosophila melanogaster
 FBtr0088482	R-DME-176318	https://reactome.org/PathwayBrowser/#/R-DME-176318	Loading of claspin onto DNA during replication origin firing	IEA	Drosophila melanogaster
@@ -16157,6 +15912,8 @@ FBtr0100663	R-DME-9934294	https://reactome.org/PathwayBrowser/#/R-DME-9934294	CD
 FBtr0100663	R-DME-9934410	https://reactome.org/PathwayBrowser/#/R-DME-9934410	CDH1 forms homotypic trans-dimers	IEA	Drosophila melanogaster
 FBtr0100663	R-DME-9934486	https://reactome.org/PathwayBrowser/#/R-DME-9934486	CDH1-associated CTNNA1 binds F-actin	IEA	Drosophila melanogaster
 FBtr0100663	R-DME-9958873	https://reactome.org/PathwayBrowser/#/R-DME-9958873	Cell-to-cell contact through homophilic cadherin interactions inhibits RAC1/CDC42 ubiquitination	IEA	Drosophila melanogaster
+FBtr0111118	R-DME-2470935	https://reactome.org/PathwayBrowser/#/R-DME-2470935	Cohesin binding to decondensed chromatin is facilitated by NIPBL:MAU2	IEA	Drosophila melanogaster
+FBtr0111119	R-DME-2470935	https://reactome.org/PathwayBrowser/#/R-DME-2470935	Cohesin binding to decondensed chromatin is facilitated by NIPBL:MAU2	IEA	Drosophila melanogaster
 FBtr0114543	R-DME-113504	https://reactome.org/PathwayBrowser/#/R-DME-113504	Detection of damage during initiation of DNA synthesis in S-phase	IEA	Drosophila melanogaster
 FBtr0114543	R-DME-68913	https://reactome.org/PathwayBrowser/#/R-DME-68913	The primase component of DNA polymerase:primase synthesizes a 6-10 nucleotide RNA primer at the origin	IEA	Drosophila melanogaster
 FBtr0114543	R-DME-68914	https://reactome.org/PathwayBrowser/#/R-DME-68914	DNA polymerase alpha:primase binds at the origin	IEA	Drosophila melanogaster
@@ -16259,48 +16016,6 @@ FBtr0300380	R-DME-5610722	https://reactome.org/PathwayBrowser/#/R-DME-5610722	CK
 FBtr0300380	R-DME-5633040	https://reactome.org/PathwayBrowser/#/R-DME-5633040	CSNK1A1 and ADRBK1 dissociate from p-SMO dimer	IEA	Drosophila melanogaster
 FBtr0300380	R-DME-881988	https://reactome.org/PathwayBrowser/#/R-DME-881988	CRY is phosphorylated by SGG	TAS	Drosophila melanogaster
 FBtr0300380	R-DME-9943736	https://reactome.org/PathwayBrowser/#/R-DME-9943736	Casein kinase I phosphorylates CDC25A	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-1363303	https://reactome.org/PathwayBrowser/#/R-DME-1363303	p130 (RBL2) in complex with E2F4/5:DP1/2 binds to cyclin E/A:CDK2	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-1363306	https://reactome.org/PathwayBrowser/#/R-DME-1363306	p130 (RBL2) binds Cyclin E/A:CDK2	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-1363311	https://reactome.org/PathwayBrowser/#/R-DME-1363311	p107 (RBL1) in complex with E2F4:DP1/2 binds to cyclin E/A:CDK2	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-1363314	https://reactome.org/PathwayBrowser/#/R-DME-1363314	p107 (RBL1) binds CyclinE/A:CDK2	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-157906	https://reactome.org/PathwayBrowser/#/R-DME-157906	Translocation of Cyclin E:Cdk2 complex to the nucleus	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-174054	https://reactome.org/PathwayBrowser/#/R-DME-174054	Formation of Cyclin A:Cdk2 complexes	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-174079	https://reactome.org/PathwayBrowser/#/R-DME-174079	Phosphorylation of Cdh1 by Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-174110	https://reactome.org/PathwayBrowser/#/R-DME-174110	Cdc25A mediated dephosphorylation of Cyclin A:phospho-Cdk2	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-174164	https://reactome.org/PathwayBrowser/#/R-DME-174164	Phosphorylation of Cyclin A:Cdk2 at Tyr 15	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-174273	https://reactome.org/PathwayBrowser/#/R-DME-174273	Translocation of Cyclin A:Cdk2 complexes to the nucleus	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-176298	https://reactome.org/PathwayBrowser/#/R-DME-176298	Activation of claspin	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-176318	https://reactome.org/PathwayBrowser/#/R-DME-176318	Loading of claspin onto DNA during replication origin firing	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-187520	https://reactome.org/PathwayBrowser/#/R-DME-187520	Cyclin E/A:Cdk2-mediated  phosphorylation of p27/p21	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-187552	https://reactome.org/PathwayBrowser/#/R-DME-187552	Binding of phospho-p27/p21:Cdk2:Cyclin E/A to the SCF(Skp2):Cks1 complex	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-187574	https://reactome.org/PathwayBrowser/#/R-DME-187574	Degradation of ubiquitinated p27/p21 by the 26S proteasome	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-187575	https://reactome.org/PathwayBrowser/#/R-DME-187575	Ubiquitination of phospho-p27/p21	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-187916	https://reactome.org/PathwayBrowser/#/R-DME-187916	Cyclin A:Cdk2 mediated phosphorylation of p27/p21	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-187934	https://reactome.org/PathwayBrowser/#/R-DME-187934	Inactivation of Cyclin A:Cdk2 complexes by p27/p21	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-187937	https://reactome.org/PathwayBrowser/#/R-DME-187937	Association of Cyclin A:phospho-Cdk2(Thr 160) with E2F1/E2F3	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-187948	https://reactome.org/PathwayBrowser/#/R-DME-187948	Phosphorylation of proteins involved in the G1/S transition by Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-187949	https://reactome.org/PathwayBrowser/#/R-DME-187949	CAK-mediated phosphorylation of Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-187959	https://reactome.org/PathwayBrowser/#/R-DME-187959	Phosphorylation of E2F1/E2F3 by Cyclin A:phosph-Cdk2(Thr 160)	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-188350	https://reactome.org/PathwayBrowser/#/R-DME-188350	CAK-mediated phosphorylation of Cyclin E:Cdk2	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-188371	https://reactome.org/PathwayBrowser/#/R-DME-188371	Association of Cyclin A:Cdk2 with Cdh1	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-188386	https://reactome.org/PathwayBrowser/#/R-DME-188386	Association of Rb with Cyclin E:Cdk2 complexes	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-188390	https://reactome.org/PathwayBrowser/#/R-DME-188390	Cyclin E:CDK2-mediated phosphorylation of RB1	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-3788705	https://reactome.org/PathwayBrowser/#/R-DME-3788705	CDKN1A (p21) prevents phosphorylation of Cdh1 by Cyclin A:Cdk2	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-3788708	https://reactome.org/PathwayBrowser/#/R-DME-3788708	CDKN1A (p21) prevents association of Cyclin A:Cdk2 with Cdh1	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-5684096	https://reactome.org/PathwayBrowser/#/R-DME-5684096	CDK2 phosphorylates RBBP8	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-6805109	https://reactome.org/PathwayBrowser/#/R-DME-6805109	CDK2 phosphorylates TP53	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-68914	https://reactome.org/PathwayBrowser/#/R-DME-68914	DNA polymerase alpha:primase binds at the origin	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-68916	https://reactome.org/PathwayBrowser/#/R-DME-68916	DNA Replication Factor A (RPA) associates with the pre-replicative complex at the origin	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-68917	https://reactome.org/PathwayBrowser/#/R-DME-68917	Cdc45 associates with the pre-replicative complex at the origin	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-68944	https://reactome.org/PathwayBrowser/#/R-DME-68944	Orc1 is phosphorylated by cyclin A/CDK2	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-68960	https://reactome.org/PathwayBrowser/#/R-DME-68960	DNA polymerase epsilon binds at the origin	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69005	https://reactome.org/PathwayBrowser/#/R-DME-69005	Cdc6 protein is phosphorylated by CDK	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69191	https://reactome.org/PathwayBrowser/#/R-DME-69191	Formation of Cyclin E:Cdk2 complexes	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69195	https://reactome.org/PathwayBrowser/#/R-DME-69195	Phosphorylation of Cyclin E:CDK2 complexes by WEE1	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69199	https://reactome.org/PathwayBrowser/#/R-DME-69199	Dephosphorylation of Cyclin E:Cdk2 complexes by Cdc25A	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69562	https://reactome.org/PathwayBrowser/#/R-DME-69562	Inactivation of Cyclin E:Cdk2 complexes by p27/p21	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-9018017	https://reactome.org/PathwayBrowser/#/R-DME-9018017	RB1 binds and inhibits E2F1/2/3:DP1/2 complexes	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-9624120	https://reactome.org/PathwayBrowser/#/R-DME-9624120	CEBPA binds CDK2	IEA	Drosophila melanogaster
 FBtr0300828	R-DME-156808	https://reactome.org/PathwayBrowser/#/R-DME-156808	Formation of translation initiation complexes yielding circularized Ceruloplasmin mRNA in a  'closed-loop' conformation	IEA	Drosophila melanogaster
 FBtr0300828	R-DME-156823	https://reactome.org/PathwayBrowser/#/R-DME-156823	Association of phospho-L13a with GAIT element of Ceruloplasmin mRNA	IEA	Drosophila melanogaster
 FBtr0300828	R-DME-157849	https://reactome.org/PathwayBrowser/#/R-DME-157849	Formation of translation initiation complexes containing mRNA that does not circularize	IEA	Drosophila melanogaster
@@ -17399,18 +17114,6 @@ FBtr0339614	R-DME-6800434	https://reactome.org/PathwayBrowser/#/R-DME-6800434	Ex
 FBtr0339614	R-DME-70342	https://reactome.org/PathwayBrowser/#/R-DME-70342	ALDOB tetramer cleaves Fru-1-P to GA and DHAP	IEA	Drosophila melanogaster
 FBtr0339614	R-DME-71495	https://reactome.org/PathwayBrowser/#/R-DME-71495	Aldolase tetramers convert GA3P and DHAP to F1,6PP	IEA	Drosophila melanogaster
 FBtr0339614	R-DME-71496	https://reactome.org/PathwayBrowser/#/R-DME-71496	Aldolase tetramer cleaves F1,6PP	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-5251942	https://reactome.org/PathwayBrowser/#/R-DME-5251942	Hikeshi binds HSP70s:ATP	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-5251955	https://reactome.org/PathwayBrowser/#/R-DME-5251955	HSP40s activate intrinsic ATPase activity of HSP70s in the nucleoplasm	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-5251959	https://reactome.org/PathwayBrowser/#/R-DME-5251959	HSP40s activate intrinsic ATPase activity of HSP70s in the cytosol	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-5252041	https://reactome.org/PathwayBrowser/#/R-DME-5252041	NPC transports Hikeshi:HSP70s:ATP from cytosol to nucleoplasm	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-5252079	https://reactome.org/PathwayBrowser/#/R-DME-5252079	HSP110s exchange ATP for ADP on HSP70s:ADP	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-6788523	https://reactome.org/PathwayBrowser/#/R-DME-6788523	NUBPL transfers 4Fe-4S to Complex I subunits	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-6788556	https://reactome.org/PathwayBrowser/#/R-DME-6788556	NUBPL transfers 4Fe-4S to NDUFV1, V2	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-9838035	https://reactome.org/PathwayBrowser/#/R-DME-9838035	CLPXP binds mitochondrial matrix proteins	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-9838081	https://reactome.org/PathwayBrowser/#/R-DME-9838081	LONP1 degrades mitochondrial matrix proteins	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-9838093	https://reactome.org/PathwayBrowser/#/R-DME-9838093	LONP1 binds mitochondrial matrix proteins	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-9838289	https://reactome.org/PathwayBrowser/#/R-DME-9838289	CLPXP degrades mitochondrial matrix proteins	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-9866272	https://reactome.org/PathwayBrowser/#/R-DME-9866272	2Fe-2S is inserted in UQCRFS1	IEA	Drosophila melanogaster
 FBtr0340149	R-DME-156808	https://reactome.org/PathwayBrowser/#/R-DME-156808	Formation of translation initiation complexes yielding circularized Ceruloplasmin mRNA in a  'closed-loop' conformation	IEA	Drosophila melanogaster
 FBtr0340149	R-DME-156823	https://reactome.org/PathwayBrowser/#/R-DME-156823	Association of phospho-L13a with GAIT element of Ceruloplasmin mRNA	IEA	Drosophila melanogaster
 FBtr0340149	R-DME-157849	https://reactome.org/PathwayBrowser/#/R-DME-157849	Formation of translation initiation complexes containing mRNA that does not circularize	IEA	Drosophila melanogaster

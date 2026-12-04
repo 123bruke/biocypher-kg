@@ -226,26 +226,6 @@ FBgn0000579	R-DME-70171	https://reactome.org/PathwayBrowser/#/R-DME-70171	Glycol
 FBgn0000579	R-DME-70263	https://reactome.org/PathwayBrowser/#/R-DME-70263	Gluconeogenesis	IEA	Drosophila melanogaster
 FBgn0000579	R-DME-70326	https://reactome.org/PathwayBrowser/#/R-DME-70326	Glucose metabolism	IEA	Drosophila melanogaster
 FBgn0000579	R-DME-71387	https://reactome.org/PathwayBrowser/#/R-DME-71387	Metabolism of carbohydrates and carbohydrate derivatives	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-109582	https://reactome.org/PathwayBrowser/#/R-DME-109582	Hemostasis	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-112314	https://reactome.org/PathwayBrowser/#/R-DME-112314	Neurotransmitter receptors and postsynaptic signal transmission	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-112315	https://reactome.org/PathwayBrowser/#/R-DME-112315	Transmission across Chemical Synapses	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-112316	https://reactome.org/PathwayBrowser/#/R-DME-112316	Neuronal System	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-114608	https://reactome.org/PathwayBrowser/#/R-DME-114608	Platelet degranulation 	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-1500931	https://reactome.org/PathwayBrowser/#/R-DME-1500931	Cell-Cell communication	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-162582	https://reactome.org/PathwayBrowser/#/R-DME-162582	Signal Transduction	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-194315	https://reactome.org/PathwayBrowser/#/R-DME-194315	Signaling by Rho GTPases	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-438066	https://reactome.org/PathwayBrowser/#/R-DME-438066	Unblocking of NMDA receptors, glutamate binding and activation	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-442755	https://reactome.org/PathwayBrowser/#/R-DME-442755	Activation of NMDA receptors and postsynaptic events	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-446353	https://reactome.org/PathwayBrowser/#/R-DME-446353	Cell-extracellular matrix interactions	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-446388	https://reactome.org/PathwayBrowser/#/R-DME-446388	Regulation of cytoskeletal remodeling and cell spreading by IPP complex components	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-446728	https://reactome.org/PathwayBrowser/#/R-DME-446728	Cell junction organization	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-76002	https://reactome.org/PathwayBrowser/#/R-DME-76002	Platelet activation, signaling and aggregation	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-76005	https://reactome.org/PathwayBrowser/#/R-DME-76005	Response to elevated platelet cytosolic Ca2+	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-9012999	https://reactome.org/PathwayBrowser/#/R-DME-9012999	RHO GTPase cycle	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-9013418	https://reactome.org/PathwayBrowser/#/R-DME-9013418	RHOBTB2 GTPase cycle	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-9035034	https://reactome.org/PathwayBrowser/#/R-DME-9035034	RHOF GTPase cycle	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-9706574	https://reactome.org/PathwayBrowser/#/R-DME-9706574	RHOBTB GTPase Cycle	IEA	Drosophila melanogaster
-FBgn0000667	R-DME-9716542	https://reactome.org/PathwayBrowser/#/R-DME-9716542	Signaling by Rho GTPases, Miro GTPases and RHOBTB3	IEA	Drosophila melanogaster
 FBgn0000996	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
 FBgn0000996	R-DME-453279	https://reactome.org/PathwayBrowser/#/R-DME-453279	Mitotic G1 phase and G1/S transition	IEA	Drosophila melanogaster
 FBgn0000996	R-DME-68867	https://reactome.org/PathwayBrowser/#/R-DME-68867	Assembly of the pre-replicative complex	IEA	Drosophila melanogaster
@@ -350,17 +330,6 @@ FBgn0001218	R-DME-2262752	https://reactome.org/PathwayBrowser/#/R-DME-2262752	Ce
 FBgn0001218	R-DME-3371453	https://reactome.org/PathwayBrowser/#/R-DME-3371453	Regulation of HSF1-mediated heat shock response	IEA	Drosophila melanogaster
 FBgn0001218	R-DME-3371556	https://reactome.org/PathwayBrowser/#/R-DME-3371556	Cellular response to heat stress	IEA	Drosophila melanogaster
 FBgn0001218	R-DME-8953897	https://reactome.org/PathwayBrowser/#/R-DME-8953897	Cellular responses to stimuli	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-1428517	https://reactome.org/PathwayBrowser/#/R-DME-1428517	Aerobic respiration and respiratory electron transport	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-2262752	https://reactome.org/PathwayBrowser/#/R-DME-2262752	Cellular responses to stress	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-3371453	https://reactome.org/PathwayBrowser/#/R-DME-3371453	Regulation of HSF1-mediated heat shock response	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-3371556	https://reactome.org/PathwayBrowser/#/R-DME-3371556	Cellular response to heat stress	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-611105	https://reactome.org/PathwayBrowser/#/R-DME-611105	Respiratory electron transport	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-6799198	https://reactome.org/PathwayBrowser/#/R-DME-6799198	Complex I biogenesis	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-8953897	https://reactome.org/PathwayBrowser/#/R-DME-8953897	Cellular responses to stimuli	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-9837999	https://reactome.org/PathwayBrowser/#/R-DME-9837999	Mitochondrial protein degradation	IEA	Drosophila melanogaster
-FBgn0001220	R-DME-9865881	https://reactome.org/PathwayBrowser/#/R-DME-9865881	Complex III assembly	IEA	Drosophila melanogaster
 FBgn0001248	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
 FBgn0001248	R-DME-168249	https://reactome.org/PathwayBrowser/#/R-DME-168249	Innate Immune System	IEA	Drosophila melanogaster
 FBgn0001248	R-DME-168256	https://reactome.org/PathwayBrowser/#/R-DME-168256	Immune System	IEA	Drosophila melanogaster
@@ -381,14 +350,6 @@ FBgn0001942	R-DME-72702	https://reactome.org/PathwayBrowser/#/R-DME-72702	Riboso
 FBgn0001942	R-DME-72737	https://reactome.org/PathwayBrowser/#/R-DME-72737	Cap-dependent Translation Initiation	IEA	Drosophila melanogaster
 FBgn0001942	R-DME-72766	https://reactome.org/PathwayBrowser/#/R-DME-72766	Translation	IEA	Drosophila melanogaster
 FBgn0001942	R-DME-8953854	https://reactome.org/PathwayBrowser/#/R-DME-8953854	Metabolism of RNA	IEA	Drosophila melanogaster
-FBgn0002466	R-DME-162582	https://reactome.org/PathwayBrowser/#/R-DME-162582	Signal Transduction	IEA	Drosophila melanogaster
-FBgn0002466	R-DME-194315	https://reactome.org/PathwayBrowser/#/R-DME-194315	Signaling by Rho GTPases	IEA	Drosophila melanogaster
-FBgn0002466	R-DME-195258	https://reactome.org/PathwayBrowser/#/R-DME-195258	RHO GTPase Effectors	IEA	Drosophila melanogaster
-FBgn0002466	R-DME-5625900	https://reactome.org/PathwayBrowser/#/R-DME-5625900	RHO GTPases activate CIT	IEA	Drosophila melanogaster
-FBgn0002466	R-DME-8980692	https://reactome.org/PathwayBrowser/#/R-DME-8980692	RHOA GTPase cycle	IEA	Drosophila melanogaster
-FBgn0002466	R-DME-9012999	https://reactome.org/PathwayBrowser/#/R-DME-9012999	RHO GTPase cycle	IEA	Drosophila melanogaster
-FBgn0002466	R-DME-9013149	https://reactome.org/PathwayBrowser/#/R-DME-9013149	RAC1 GTPase cycle	IEA	Drosophila melanogaster
-FBgn0002466	R-DME-9716542	https://reactome.org/PathwayBrowser/#/R-DME-9716542	Signaling by Rho GTPases, Miro GTPases and RHOBTB3	IEA	Drosophila melanogaster
 FBgn0002579	R-DME-156827	https://reactome.org/PathwayBrowser/#/R-DME-156827	L13a-mediated translational silencing of Ceruloplasmin expression	IEA	Drosophila melanogaster
 FBgn0002579	R-DME-1799339	https://reactome.org/PathwayBrowser/#/R-DME-1799339	SRP-dependent cotranslational protein targeting to membrane	IEA	Drosophila melanogaster
 FBgn0002579	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
@@ -443,13 +404,6 @@ FBgn0002626	R-DME-9948299	https://reactome.org/PathwayBrowser/#/R-DME-9948299	Ri
 FBgn0002626	R-DME-9954709	https://reactome.org/PathwayBrowser/#/R-DME-9954709	Ribosome Quality Control (RQC) complex extracts and degrades nascent peptide	IEA	Drosophila melanogaster
 FBgn0002626	R-DME-9954714	https://reactome.org/PathwayBrowser/#/R-DME-9954714	PELO:HBS1L and ABCE1 dissociate a ribosome on a non-stop mRNA	IEA	Drosophila melanogaster
 FBgn0002626	R-DME-9954716	https://reactome.org/PathwayBrowser/#/R-DME-9954716	ZNF598 and the Ribosome-associated Quality Trigger (RQT) complex dissociate a ribosome stalled on a no-go mRNA	IEA	Drosophila melanogaster
-FBgn0002638	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
-FBgn0002638	R-DME-2555396	https://reactome.org/PathwayBrowser/#/R-DME-2555396	Mitotic Metaphase and Anaphase	IEA	Drosophila melanogaster
-FBgn0002638	R-DME-2995410	https://reactome.org/PathwayBrowser/#/R-DME-2995410	Nuclear Envelope (NE) Reassembly	IEA	Drosophila melanogaster
-FBgn0002638	R-DME-68882	https://reactome.org/PathwayBrowser/#/R-DME-68882	Mitotic Anaphase	IEA	Drosophila melanogaster
-FBgn0002638	R-DME-68886	https://reactome.org/PathwayBrowser/#/R-DME-68886	M Phase	IEA	Drosophila melanogaster
-FBgn0002638	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
-FBgn0002638	R-DME-9615933	https://reactome.org/PathwayBrowser/#/R-DME-9615933	Postmitotic nuclear pore complex (NPC) reformation	IEA	Drosophila melanogaster
 FBgn0002783	R-DME-212436	https://reactome.org/PathwayBrowser/#/R-DME-212436	Generic Transcription Pathway	IEA	Drosophila melanogaster
 FBgn0002783	R-DME-3214858	https://reactome.org/PathwayBrowser/#/R-DME-3214858	RMTs methylate histone arginines	IEA	Drosophila melanogaster
 FBgn0002783	R-DME-3247509	https://reactome.org/PathwayBrowser/#/R-DME-3247509	Chromatin modifying enzymes	IEA	Drosophila melanogaster
@@ -1765,56 +1719,6 @@ FBgn0004106	R-DME-75035	https://reactome.org/PathwayBrowser/#/R-DME-75035	Chk1/C
 FBgn0004106	R-DME-8878166	https://reactome.org/PathwayBrowser/#/R-DME-8878166	Transcriptional regulation by RUNX2	IEA	Drosophila melanogaster
 FBgn0004106	R-DME-913531	https://reactome.org/PathwayBrowser/#/R-DME-913531	Interferon Signaling	IEA	Drosophila melanogaster
 FBgn0004106	R-DME-9833482	https://reactome.org/PathwayBrowser/#/R-DME-9833482	PKR-mediated signaling	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-1266738	https://reactome.org/PathwayBrowser/#/R-DME-1266738	Developmental Biology	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-1538133	https://reactome.org/PathwayBrowser/#/R-DME-1538133	G0 and Early G1	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-174143	https://reactome.org/PathwayBrowser/#/R-DME-174143	APC/C-mediated degradation of cell cycle proteins	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-176187	https://reactome.org/PathwayBrowser/#/R-DME-176187	Activation of ATR in response to replication stress	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-176408	https://reactome.org/PathwayBrowser/#/R-DME-176408	Regulation of APC/C activators between G1/S and early anaphase	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-187577	https://reactome.org/PathwayBrowser/#/R-DME-187577	SCF(Skp2)-mediated degradation of p27/p21	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-212436	https://reactome.org/PathwayBrowser/#/R-DME-212436	Generic Transcription Pathway	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-2262752	https://reactome.org/PathwayBrowser/#/R-DME-2262752	Cellular responses to stress	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-2559582	https://reactome.org/PathwayBrowser/#/R-DME-2559582	Senescence-Associated Secretory Phenotype (SASP)	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-2559583	https://reactome.org/PathwayBrowser/#/R-DME-2559583	Cellular Senescence	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-2559586	https://reactome.org/PathwayBrowser/#/R-DME-2559586	DNA Damage/Telomere Stress Induced Senescence	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-3700989	https://reactome.org/PathwayBrowser/#/R-DME-3700989	Transcriptional Regulation by TP53	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-453274	https://reactome.org/PathwayBrowser/#/R-DME-453274	Mitotic G2-G2/M phases	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-453276	https://reactome.org/PathwayBrowser/#/R-DME-453276	Regulation of mitotic cell cycle	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-453279	https://reactome.org/PathwayBrowser/#/R-DME-453279	Mitotic G1 phase and G1/S transition	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-5633007	https://reactome.org/PathwayBrowser/#/R-DME-5633007	Regulation of TP53 Activity	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-5693532	https://reactome.org/PathwayBrowser/#/R-DME-5693532	DNA Double-Strand Break Repair	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-5693538	https://reactome.org/PathwayBrowser/#/R-DME-5693538	Homology Directed Repair	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-5693567	https://reactome.org/PathwayBrowser/#/R-DME-5693567	HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-5693607	https://reactome.org/PathwayBrowser/#/R-DME-5693607	Processing of DNA double-strand break ends	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-6791312	https://reactome.org/PathwayBrowser/#/R-DME-6791312	TP53 Regulates Transcription of Cell Cycle Genes	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-6804116	https://reactome.org/PathwayBrowser/#/R-DME-6804116	TP53 Regulates Transcription of Genes Involved in G1 Cell Cycle Arrest	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-6804756	https://reactome.org/PathwayBrowser/#/R-DME-6804756	Regulation of TP53 Activity through Phosphorylation	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-68911	https://reactome.org/PathwayBrowser/#/R-DME-68911	G2 Phase	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-68949	https://reactome.org/PathwayBrowser/#/R-DME-68949	Orc1 removal from chromatin	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-68962	https://reactome.org/PathwayBrowser/#/R-DME-68962	Activation of the pre-replicative complex	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69002	https://reactome.org/PathwayBrowser/#/R-DME-69002	DNA Replication Pre-Initiation	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69017	https://reactome.org/PathwayBrowser/#/R-DME-69017	CDK-mediated phosphorylation and removal of Cdc6	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69052	https://reactome.org/PathwayBrowser/#/R-DME-69052	Switching of origins to a post-replicative state	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69200	https://reactome.org/PathwayBrowser/#/R-DME-69200	Phosphorylation of proteins involved in G1/S transition by active Cyclin E:Cdk2 complexes	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69202	https://reactome.org/PathwayBrowser/#/R-DME-69202	Cyclin E associated events during G1/S transition 	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69206	https://reactome.org/PathwayBrowser/#/R-DME-69206	G1/S Transition	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69231	https://reactome.org/PathwayBrowser/#/R-DME-69231	Cyclin D associated events in G1	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69236	https://reactome.org/PathwayBrowser/#/R-DME-69236	G1 Phase	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69239	https://reactome.org/PathwayBrowser/#/R-DME-69239	Synthesis of DNA	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69242	https://reactome.org/PathwayBrowser/#/R-DME-69242	S Phase	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69306	https://reactome.org/PathwayBrowser/#/R-DME-69306	DNA Replication	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69481	https://reactome.org/PathwayBrowser/#/R-DME-69481	G2/M Checkpoints	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69563	https://reactome.org/PathwayBrowser/#/R-DME-69563	p53-Dependent G1 DNA Damage Response	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69580	https://reactome.org/PathwayBrowser/#/R-DME-69580	p53-Dependent G1/S DNA damage checkpoint	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69615	https://reactome.org/PathwayBrowser/#/R-DME-69615	G1/S DNA Damage Checkpoints	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69620	https://reactome.org/PathwayBrowser/#/R-DME-69620	Cell Cycle Checkpoints	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-69656	https://reactome.org/PathwayBrowser/#/R-DME-69656	Cyclin A:Cdk2-associated events at S phase entry	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-73857	https://reactome.org/PathwayBrowser/#/R-DME-73857	RNA Polymerase II Transcription	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-73894	https://reactome.org/PathwayBrowser/#/R-DME-73894	DNA Repair	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-74160	https://reactome.org/PathwayBrowser/#/R-DME-74160	Gene expression (Transcription)	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-8953897	https://reactome.org/PathwayBrowser/#/R-DME-8953897	Cellular responses to stimuli	IEA	Drosophila melanogaster
-FBgn0004107	R-DME-9616222	https://reactome.org/PathwayBrowser/#/R-DME-9616222	Transcriptional regulation of granulopoiesis	IEA	Drosophila melanogaster
 FBgn0004403	R-DME-156827	https://reactome.org/PathwayBrowser/#/R-DME-156827	L13a-mediated translational silencing of Ceruloplasmin expression	IEA	Drosophila melanogaster
 FBgn0004403	R-DME-1799339	https://reactome.org/PathwayBrowser/#/R-DME-1799339	SRP-dependent cotranslational protein targeting to membrane	IEA	Drosophila melanogaster
 FBgn0004403	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
@@ -1899,35 +1803,6 @@ FBgn0004867	R-DME-9954716	https://reactome.org/PathwayBrowser/#/R-DME-9954716	ZN
 FBgn0004888	R-DME-1428517	https://reactome.org/PathwayBrowser/#/R-DME-1428517	Aerobic respiration and respiratory electron transport	IEA	Drosophila melanogaster
 FBgn0004888	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
 FBgn0004888	R-DME-71403	https://reactome.org/PathwayBrowser/#/R-DME-71403	Citric acid cycle (TCA cycle)	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-110312	https://reactome.org/PathwayBrowser/#/R-DME-110312	Translesion synthesis by REV1	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-110313	https://reactome.org/PathwayBrowser/#/R-DME-110313	Translesion synthesis by Y family DNA polymerases bypasses lesions on DNA template	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-110314	https://reactome.org/PathwayBrowser/#/R-DME-110314	Recognition of DNA damage by PCNA-containing replication complex	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-110320	https://reactome.org/PathwayBrowser/#/R-DME-110320	Translesion Synthesis by POLH	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-110373	https://reactome.org/PathwayBrowser/#/R-DME-110373	Resolution of AP sites via the multiple-nucleotide patch replacement pathway	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5651801	https://reactome.org/PathwayBrowser/#/R-DME-5651801	PCNA-Dependent Long Patch Base Excision Repair	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5655862	https://reactome.org/PathwayBrowser/#/R-DME-5655862	Translesion synthesis by POLK	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5656121	https://reactome.org/PathwayBrowser/#/R-DME-5656121	Translesion synthesis by POLI	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5656169	https://reactome.org/PathwayBrowser/#/R-DME-5656169	Termination of translesion DNA synthesis	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5696397	https://reactome.org/PathwayBrowser/#/R-DME-5696397	Gap-filling DNA repair synthesis and ligation in GG-NER	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5696398	https://reactome.org/PathwayBrowser/#/R-DME-5696398	Nucleotide Excision Repair	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5696399	https://reactome.org/PathwayBrowser/#/R-DME-5696399	Global Genome Nucleotide Excision Repair (GG-NER)	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-5696400	https://reactome.org/PathwayBrowser/#/R-DME-5696400	Dual Incision in GG-NER	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-6781827	https://reactome.org/PathwayBrowser/#/R-DME-6781827	Transcription-Coupled Nucleotide Excision Repair (TC-NER)	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-6782135	https://reactome.org/PathwayBrowser/#/R-DME-6782135	Dual incision in TC-NER	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-6782210	https://reactome.org/PathwayBrowser/#/R-DME-6782210	Gap-filling DNA repair synthesis and ligation in TC-NER	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-69091	https://reactome.org/PathwayBrowser/#/R-DME-69091	Polymerase switching	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-69109	https://reactome.org/PathwayBrowser/#/R-DME-69109	Leading Strand Synthesis	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-69186	https://reactome.org/PathwayBrowser/#/R-DME-69186	Lagging Strand Synthesis	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-69190	https://reactome.org/PathwayBrowser/#/R-DME-69190	DNA strand elongation	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-69239	https://reactome.org/PathwayBrowser/#/R-DME-69239	Synthesis of DNA	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-69242	https://reactome.org/PathwayBrowser/#/R-DME-69242	S Phase	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-69306	https://reactome.org/PathwayBrowser/#/R-DME-69306	DNA Replication	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-73884	https://reactome.org/PathwayBrowser/#/R-DME-73884	Base Excision Repair	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-73893	https://reactome.org/PathwayBrowser/#/R-DME-73893	DNA Damage Bypass	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-73894	https://reactome.org/PathwayBrowser/#/R-DME-73894	DNA Repair	IEA	Drosophila melanogaster
-FBgn0004913	R-DME-73933	https://reactome.org/PathwayBrowser/#/R-DME-73933	Resolution of Abasic Sites (AP sites)	IEA	Drosophila melanogaster
 FBgn0004926	R-DME-156827	https://reactome.org/PathwayBrowser/#/R-DME-156827	L13a-mediated translational silencing of Ceruloplasmin expression	IEA	Drosophila melanogaster
 FBgn0004926	R-DME-2262752	https://reactome.org/PathwayBrowser/#/R-DME-2262752	Cellular responses to stress	IEA	Drosophila melanogaster
 FBgn0004926	R-DME-381042	https://reactome.org/PathwayBrowser/#/R-DME-381042	PERK regulates gene expression	IEA	Drosophila melanogaster
@@ -2457,9 +2332,22 @@ FBgn0014127	R-DME-2514853	https://reactome.org/PathwayBrowser/#/R-DME-2514853	Co
 FBgn0014127	R-DME-68877	https://reactome.org/PathwayBrowser/#/R-DME-68877	Mitotic Prometaphase	IEA	Drosophila melanogaster
 FBgn0014127	R-DME-68886	https://reactome.org/PathwayBrowser/#/R-DME-68886	M Phase	IEA	Drosophila melanogaster
 FBgn0014127	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
-FBgn0014411	R-DME-162582	https://reactome.org/PathwayBrowser/#/R-DME-162582	Signal Transduction	IEA	Drosophila melanogaster
-FBgn0014411	R-DME-195721	https://reactome.org/PathwayBrowser/#/R-DME-195721	Signaling by WNT	IEA	Drosophila melanogaster
-FBgn0014411	R-DME-3238698	https://reactome.org/PathwayBrowser/#/R-DME-3238698	WNT ligand biogenesis and trafficking	IEA	Drosophila melanogaster
+FBgn0014366	R-DME-4839726	https://reactome.org/PathwayBrowser/#/R-DME-4839726	Chromatin organization	IEA	Drosophila melanogaster
+FBgn0014366	R-DME-72163	https://reactome.org/PathwayBrowser/#/R-DME-72163	mRNA Splicing - Major Pathway	IEA	Drosophila melanogaster
+FBgn0014366	R-DME-72172	https://reactome.org/PathwayBrowser/#/R-DME-72172	mRNA Splicing	IEA	Drosophila melanogaster
+FBgn0014366	R-DME-72187	https://reactome.org/PathwayBrowser/#/R-DME-72187	mRNA 3'-end processing	IEA	Drosophila melanogaster
+FBgn0014366	R-DME-72203	https://reactome.org/PathwayBrowser/#/R-DME-72203	Processing of Capped Intron-Containing Pre-mRNA	IEA	Drosophila melanogaster
+FBgn0014366	R-DME-8953854	https://reactome.org/PathwayBrowser/#/R-DME-8953854	Metabolism of RNA	IEA	Drosophila melanogaster
+FBgn0014366	R-DME-9770562	https://reactome.org/PathwayBrowser/#/R-DME-9770562	mRNA Polyadenylation	IEA	Drosophila melanogaster
+FBgn0014366	R-DME-9932444	https://reactome.org/PathwayBrowser/#/R-DME-9932444	ATP-dependent chromatin remodelers	IEA	Drosophila melanogaster
+FBgn0014366	R-DME-9937848	https://reactome.org/PathwayBrowser/#/R-DME-9937848	CHD chromatin remodelers	IEA	Drosophila melanogaster
+FBgn0014366	R-DME-9943411	https://reactome.org/PathwayBrowser/#/R-DME-9943411	CHD1 and CHD2 subfamily	IEA	Drosophila melanogaster
+FBgn0014391	R-DME-1428517	https://reactome.org/PathwayBrowser/#/R-DME-1428517	Aerobic respiration and respiratory electron transport	IEA	Drosophila melanogaster
+FBgn0014391	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
+FBgn0014391	R-DME-1592230	https://reactome.org/PathwayBrowser/#/R-DME-1592230	Mitochondrial biogenesis	IEA	Drosophila melanogaster
+FBgn0014391	R-DME-163210	https://reactome.org/PathwayBrowser/#/R-DME-163210	Formation of ATP by chemiosmotic coupling	IEA	Drosophila melanogaster
+FBgn0014391	R-DME-1852241	https://reactome.org/PathwayBrowser/#/R-DME-1852241	Organelle biogenesis and maintenance	IEA	Drosophila melanogaster
+FBgn0014391	R-DME-8949613	https://reactome.org/PathwayBrowser/#/R-DME-8949613	Cristae formation	IEA	Drosophila melanogaster
 FBgn0014861	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
 FBgn0014861	R-DME-176187	https://reactome.org/PathwayBrowser/#/R-DME-176187	Activation of ATR in response to replication stress	IEA	Drosophila melanogaster
 FBgn0014861	R-DME-453279	https://reactome.org/PathwayBrowser/#/R-DME-453279	Mitotic G1 phase and G1/S transition	IEA	Drosophila melanogaster
@@ -2549,23 +2437,6 @@ FBgn0015270	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell C
 FBgn0015270	R-DME-69306	https://reactome.org/PathwayBrowser/#/R-DME-69306	DNA Replication	IEA	Drosophila melanogaster
 FBgn0015270	R-DME-69481	https://reactome.org/PathwayBrowser/#/R-DME-69481	G2/M Checkpoints	IEA	Drosophila melanogaster
 FBgn0015270	R-DME-69620	https://reactome.org/PathwayBrowser/#/R-DME-69620	Cell Cycle Checkpoints	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-176187	https://reactome.org/PathwayBrowser/#/R-DME-176187	Activation of ATR in response to replication stress	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-453279	https://reactome.org/PathwayBrowser/#/R-DME-453279	Mitotic G1 phase and G1/S transition	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-68616	https://reactome.org/PathwayBrowser/#/R-DME-68616	Assembly of the ORC complex at the origin of replication	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-68689	https://reactome.org/PathwayBrowser/#/R-DME-68689	CDC6 association with the ORC:origin complex	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-68867	https://reactome.org/PathwayBrowser/#/R-DME-68867	Assembly of the pre-replicative complex	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-68949	https://reactome.org/PathwayBrowser/#/R-DME-68949	Orc1 removal from chromatin	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-68962	https://reactome.org/PathwayBrowser/#/R-DME-68962	Activation of the pre-replicative complex	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-69002	https://reactome.org/PathwayBrowser/#/R-DME-69002	DNA Replication Pre-Initiation	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-69052	https://reactome.org/PathwayBrowser/#/R-DME-69052	Switching of origins to a post-replicative state	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-69206	https://reactome.org/PathwayBrowser/#/R-DME-69206	G1/S Transition	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-69239	https://reactome.org/PathwayBrowser/#/R-DME-69239	Synthesis of DNA	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-69242	https://reactome.org/PathwayBrowser/#/R-DME-69242	S Phase	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-69306	https://reactome.org/PathwayBrowser/#/R-DME-69306	DNA Replication	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-69481	https://reactome.org/PathwayBrowser/#/R-DME-69481	G2/M Checkpoints	IEA	Drosophila melanogaster
-FBgn0015271	R-DME-69620	https://reactome.org/PathwayBrowser/#/R-DME-69620	Cell Cycle Checkpoints	IEA	Drosophila melanogaster
 FBgn0015282	R-DME-1168372	https://reactome.org/PathwayBrowser/#/R-DME-1168372	Downstream signaling events of B Cell Receptor (BCR)	IEA	Drosophila melanogaster
 FBgn0015282	R-DME-1169091	https://reactome.org/PathwayBrowser/#/R-DME-1169091	Activation of NF-kappaB in B cells	IEA	Drosophila melanogaster
 FBgn0015282	R-DME-1234174	https://reactome.org/PathwayBrowser/#/R-DME-1234174	Cellular response to hypoxia	IEA	Drosophila melanogaster
@@ -2890,6 +2761,12 @@ FBgn0017558	R-DME-70268	https://reactome.org/PathwayBrowser/#/R-DME-70268	Pyruva
 FBgn0017558	R-DME-9006931	https://reactome.org/PathwayBrowser/#/R-DME-9006931	Signaling by Nuclear Receptors	IEA	Drosophila melanogaster
 FBgn0017558	R-DME-9837999	https://reactome.org/PathwayBrowser/#/R-DME-9837999	Mitochondrial protein degradation	IEA	Drosophila melanogaster
 FBgn0017558	R-DME-9861718	https://reactome.org/PathwayBrowser/#/R-DME-9861718	Regulation of pyruvate metabolism	IEA	Drosophila melanogaster
+FBgn0017566	R-DME-1428517	https://reactome.org/PathwayBrowser/#/R-DME-1428517	Aerobic respiration and respiratory electron transport	IEA	Drosophila melanogaster
+FBgn0017566	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
+FBgn0017566	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
+FBgn0017566	R-DME-611105	https://reactome.org/PathwayBrowser/#/R-DME-611105	Respiratory electron transport	IEA	Drosophila melanogaster
+FBgn0017566	R-DME-6799198	https://reactome.org/PathwayBrowser/#/R-DME-6799198	Complex I biogenesis	IEA	Drosophila melanogaster
+FBgn0017566	R-DME-9837999	https://reactome.org/PathwayBrowser/#/R-DME-9837999	Mitochondrial protein degradation	IEA	Drosophila melanogaster
 FBgn0017579	R-DME-156827	https://reactome.org/PathwayBrowser/#/R-DME-156827	L13a-mediated translational silencing of Ceruloplasmin expression	IEA	Drosophila melanogaster
 FBgn0017579	R-DME-1799339	https://reactome.org/PathwayBrowser/#/R-DME-1799339	SRP-dependent cotranslational protein targeting to membrane	IEA	Drosophila melanogaster
 FBgn0017579	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
@@ -2966,6 +2843,13 @@ FBgn0019938	R-DME-73772	https://reactome.org/PathwayBrowser/#/R-DME-73772	RNA Po
 FBgn0019938	R-DME-73854	https://reactome.org/PathwayBrowser/#/R-DME-73854	RNA Polymerase I Promoter Clearance	IEA	Drosophila melanogaster
 FBgn0019938	R-DME-73864	https://reactome.org/PathwayBrowser/#/R-DME-73864	RNA Polymerase I Transcription	IEA	Drosophila melanogaster
 FBgn0019938	R-DME-74160	https://reactome.org/PathwayBrowser/#/R-DME-74160	Gene expression (Transcription)	IEA	Drosophila melanogaster
+FBgn0020236	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
+FBgn0020236	R-DME-168249	https://reactome.org/PathwayBrowser/#/R-DME-168249	Innate Immune System	IEA	Drosophila melanogaster
+FBgn0020236	R-DME-168256	https://reactome.org/PathwayBrowser/#/R-DME-168256	Immune System	IEA	Drosophila melanogaster
+FBgn0020236	R-DME-556833	https://reactome.org/PathwayBrowser/#/R-DME-556833	Metabolism of lipids	IEA	Drosophila melanogaster
+FBgn0020236	R-DME-6798695	https://reactome.org/PathwayBrowser/#/R-DME-6798695	Neutrophil degranulation	IEA	Drosophila melanogaster
+FBgn0020236	R-DME-75105	https://reactome.org/PathwayBrowser/#/R-DME-75105	Fatty acyl-CoA biosynthesis	IEA	Drosophila melanogaster
+FBgn0020236	R-DME-8978868	https://reactome.org/PathwayBrowser/#/R-DME-8978868	Fatty acid metabolism	IEA	Drosophila melanogaster
 FBgn0020255	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
 FBgn0020255	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
 FBgn0020255	R-DME-1655829	https://reactome.org/PathwayBrowser/#/R-DME-1655829	Regulation of cholesterol biosynthesis by SREBP (SREBF)	IEA	Drosophila melanogaster
@@ -3124,6 +3008,13 @@ FBgn0020369	R-DME-9929491	https://reactome.org/PathwayBrowser/#/R-DME-9929491	SP
 FBgn0020369	R-DME-9932298	https://reactome.org/PathwayBrowser/#/R-DME-9932298	Degradation of CRY and PER proteins	IEA	Drosophila melanogaster
 FBgn0020369	R-DME-9948299	https://reactome.org/PathwayBrowser/#/R-DME-9948299	Ribosome-associated quality control	IEA	Drosophila melanogaster
 FBgn0020369	R-DME-9954709	https://reactome.org/PathwayBrowser/#/R-DME-9954709	Ribosome Quality Control (RQC) complex extracts and degrades nascent peptide	IEA	Drosophila melanogaster
+FBgn0020443	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
+FBgn0020443	R-DME-72764	https://reactome.org/PathwayBrowser/#/R-DME-72764	Eukaryotic Translation Termination	IEA	Drosophila melanogaster
+FBgn0020443	R-DME-72766	https://reactome.org/PathwayBrowser/#/R-DME-72766	Translation	IEA	Drosophila melanogaster
+FBgn0020443	R-DME-8953854	https://reactome.org/PathwayBrowser/#/R-DME-8953854	Metabolism of RNA	IEA	Drosophila melanogaster
+FBgn0020443	R-DME-927802	https://reactome.org/PathwayBrowser/#/R-DME-927802	Nonsense-Mediated Decay (NMD)	IEA	Drosophila melanogaster
+FBgn0020443	R-DME-975956	https://reactome.org/PathwayBrowser/#/R-DME-975956	Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC)	IEA	Drosophila melanogaster
+FBgn0020443	R-DME-975957	https://reactome.org/PathwayBrowser/#/R-DME-975957	Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC)	IEA	Drosophila melanogaster
 FBgn0020618	R-DME-162582	https://reactome.org/PathwayBrowser/#/R-DME-162582	Signal Transduction	IEA	Drosophila melanogaster
 FBgn0020618	R-DME-5357905	https://reactome.org/PathwayBrowser/#/R-DME-5357905	Regulation of TNFR1 signaling	IEA	Drosophila melanogaster
 FBgn0020618	R-DME-73887	https://reactome.org/PathwayBrowser/#/R-DME-73887	Death Receptor Signaling	IEA	Drosophila melanogaster
@@ -3143,21 +3034,6 @@ FBgn0020633	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell C
 FBgn0020633	R-DME-69306	https://reactome.org/PathwayBrowser/#/R-DME-69306	DNA Replication	IEA	Drosophila melanogaster
 FBgn0020633	R-DME-69481	https://reactome.org/PathwayBrowser/#/R-DME-69481	G2/M Checkpoints	IEA	Drosophila melanogaster
 FBgn0020633	R-DME-69620	https://reactome.org/PathwayBrowser/#/R-DME-69620	Cell Cycle Checkpoints	IEA	Drosophila melanogaster
-FBgn0020653	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
-FBgn0020653	R-DME-15869	https://reactome.org/PathwayBrowser/#/R-DME-15869	Metabolism of nucleotides	IEA	Drosophila melanogaster
-FBgn0020653	R-DME-212436	https://reactome.org/PathwayBrowser/#/R-DME-212436	Generic Transcription Pathway	IEA	Drosophila melanogaster
-FBgn0020653	R-DME-2262752	https://reactome.org/PathwayBrowser/#/R-DME-2262752	Cellular responses to stress	IEA	Drosophila melanogaster
-FBgn0020653	R-DME-2408522	https://reactome.org/PathwayBrowser/#/R-DME-2408522	Selenoamino acid metabolism	IEA	Drosophila melanogaster
-FBgn0020653	R-DME-3299685	https://reactome.org/PathwayBrowser/#/R-DME-3299685	Detoxification of Reactive Oxygen Species	IEA	Drosophila melanogaster
-FBgn0020653	R-DME-3700989	https://reactome.org/PathwayBrowser/#/R-DME-3700989	Transcriptional Regulation by TP53	IEA	Drosophila melanogaster
-FBgn0020653	R-DME-499943	https://reactome.org/PathwayBrowser/#/R-DME-499943	Interconversion of nucleotide di- and triphosphates	IEA	Drosophila melanogaster
-FBgn0020653	R-DME-5263617	https://reactome.org/PathwayBrowser/#/R-DME-5263617	Metabolism of ingested MeSeO2H into MeSeH	IEA	Drosophila melanogaster
-FBgn0020653	R-DME-5628897	https://reactome.org/PathwayBrowser/#/R-DME-5628897	TP53 Regulates Metabolic Genes	IEA	Drosophila melanogaster
-FBgn0020653	R-DME-71291	https://reactome.org/PathwayBrowser/#/R-DME-71291	Metabolism of amino acids and derivatives	IEA	Drosophila melanogaster
-FBgn0020653	R-DME-73857	https://reactome.org/PathwayBrowser/#/R-DME-73857	RNA Polymerase II Transcription	IEA	Drosophila melanogaster
-FBgn0020653	R-DME-74160	https://reactome.org/PathwayBrowser/#/R-DME-74160	Gene expression (Transcription)	IEA	Drosophila melanogaster
-FBgn0020653	R-DME-8953897	https://reactome.org/PathwayBrowser/#/R-DME-8953897	Cellular responses to stimuli	IEA	Drosophila melanogaster
-FBgn0020653	R-DME-9711123	https://reactome.org/PathwayBrowser/#/R-DME-9711123	Cellular response to chemical stress	IEA	Drosophila melanogaster
 FBgn0020910	R-DME-156827	https://reactome.org/PathwayBrowser/#/R-DME-156827	L13a-mediated translational silencing of Ceruloplasmin expression	IEA	Drosophila melanogaster
 FBgn0020910	R-DME-1799339	https://reactome.org/PathwayBrowser/#/R-DME-1799339	SRP-dependent cotranslational protein targeting to membrane	IEA	Drosophila melanogaster
 FBgn0020910	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
@@ -3187,6 +3063,17 @@ FBgn0021768	R-DME-9648025	https://reactome.org/PathwayBrowser/#/R-DME-9648025	EM
 FBgn0022709	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
 FBgn0022709	R-DME-15869	https://reactome.org/PathwayBrowser/#/R-DME-15869	Metabolism of nucleotides	IEA	Drosophila melanogaster
 FBgn0022709	R-DME-499943	https://reactome.org/PathwayBrowser/#/R-DME-499943	Interconversion of nucleotide di- and triphosphates	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-1280215	https://reactome.org/PathwayBrowser/#/R-DME-1280215	Cytokine Signaling in Immune system	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-168256	https://reactome.org/PathwayBrowser/#/R-DME-168256	Immune System	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-72163	https://reactome.org/PathwayBrowser/#/R-DME-72163	mRNA Splicing - Major Pathway	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-72165	https://reactome.org/PathwayBrowser/#/R-DME-72165	mRNA Splicing - Minor Pathway	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-72172	https://reactome.org/PathwayBrowser/#/R-DME-72172	mRNA Splicing	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-72187	https://reactome.org/PathwayBrowser/#/R-DME-72187	mRNA 3'-end processing	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-72203	https://reactome.org/PathwayBrowser/#/R-DME-72203	Processing of Capped Intron-Containing Pre-mRNA	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-877300	https://reactome.org/PathwayBrowser/#/R-DME-877300	Interferon gamma signaling	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-8953854	https://reactome.org/PathwayBrowser/#/R-DME-8953854	Metabolism of RNA	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-913531	https://reactome.org/PathwayBrowser/#/R-DME-913531	Interferon Signaling	IEA	Drosophila melanogaster
+FBgn0022959	R-DME-9770562	https://reactome.org/PathwayBrowser/#/R-DME-9770562	mRNA Polyadenylation	IEA	Drosophila melanogaster
 FBgn0023170	R-DME-156827	https://reactome.org/PathwayBrowser/#/R-DME-156827	L13a-mediated translational silencing of Ceruloplasmin expression	IEA	Drosophila melanogaster
 FBgn0023170	R-DME-1799339	https://reactome.org/PathwayBrowser/#/R-DME-1799339	SRP-dependent cotranslational protein targeting to membrane	IEA	Drosophila melanogaster
 FBgn0023170	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
@@ -3362,6 +3249,28 @@ FBgn0023180	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell C
 FBgn0023180	R-DME-69306	https://reactome.org/PathwayBrowser/#/R-DME-69306	DNA Replication	IEA	Drosophila melanogaster
 FBgn0023180	R-DME-69481	https://reactome.org/PathwayBrowser/#/R-DME-69481	G2/M Checkpoints	IEA	Drosophila melanogaster
 FBgn0023180	R-DME-69620	https://reactome.org/PathwayBrowser/#/R-DME-69620	Cell Cycle Checkpoints	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-112382	https://reactome.org/PathwayBrowser/#/R-DME-112382	Formation of RNA Pol II elongation complex 	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-1234174	https://reactome.org/PathwayBrowser/#/R-DME-1234174	Cellular response to hypoxia	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-1234176	https://reactome.org/PathwayBrowser/#/R-DME-1234176	Oxygen-dependent proline hydroxylation of Hypoxia-inducible Factor Alpha	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-1280218	https://reactome.org/PathwayBrowser/#/R-DME-1280218	Adaptive Immune System	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-168256	https://reactome.org/PathwayBrowser/#/R-DME-168256	Immune System	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-212436	https://reactome.org/PathwayBrowser/#/R-DME-212436	Generic Transcription Pathway	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-2262752	https://reactome.org/PathwayBrowser/#/R-DME-2262752	Cellular responses to stress	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-3700989	https://reactome.org/PathwayBrowser/#/R-DME-3700989	Transcriptional Regulation by TP53	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-597592	https://reactome.org/PathwayBrowser/#/R-DME-597592	Post-translational protein modification	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-674695	https://reactome.org/PathwayBrowser/#/R-DME-674695	RNA Polymerase II Pre-transcription Events	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-6796648	https://reactome.org/PathwayBrowser/#/R-DME-6796648	TP53 Regulates Transcription of DNA Repair Genes	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-72766	https://reactome.org/PathwayBrowser/#/R-DME-72766	Translation	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-73857	https://reactome.org/PathwayBrowser/#/R-DME-73857	RNA Polymerase II Transcription	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-74160	https://reactome.org/PathwayBrowser/#/R-DME-74160	Gene expression (Transcription)	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-75955	https://reactome.org/PathwayBrowser/#/R-DME-75955	RNA Polymerase II Transcription Elongation	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-8951664	https://reactome.org/PathwayBrowser/#/R-DME-8951664	Neddylation	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-8953897	https://reactome.org/PathwayBrowser/#/R-DME-8953897	Cellular responses to stimuli	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-983168	https://reactome.org/PathwayBrowser/#/R-DME-983168	Antigen processing: Ubiquitination & Proteasome degradation	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-983169	https://reactome.org/PathwayBrowser/#/R-DME-983169	Class I MHC mediated antigen processing & presentation	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-9948299	https://reactome.org/PathwayBrowser/#/R-DME-9948299	Ribosome-associated quality control	IEA	Drosophila melanogaster
+FBgn0023212	R-DME-9954709	https://reactome.org/PathwayBrowser/#/R-DME-9954709	Ribosome Quality Control (RQC) complex extracts and degrades nascent peptide	IEA	Drosophila melanogaster
 FBgn0023477	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
 FBgn0023477	R-DME-163685	https://reactome.org/PathwayBrowser/#/R-DME-163685	Integration of energy metabolism	IEA	Drosophila melanogaster
 FBgn0023477	R-DME-163754	https://reactome.org/PathwayBrowser/#/R-DME-163754	Insulin effects increased synthesis of Xylulose-5-Phosphate	IEA	Drosophila melanogaster
@@ -3480,6 +3389,66 @@ FBgn0026372	R-DME-9948299	https://reactome.org/PathwayBrowser/#/R-DME-9948299	Ri
 FBgn0026372	R-DME-9954709	https://reactome.org/PathwayBrowser/#/R-DME-9954709	Ribosome Quality Control (RQC) complex extracts and degrades nascent peptide	IEA	Drosophila melanogaster
 FBgn0026372	R-DME-9954714	https://reactome.org/PathwayBrowser/#/R-DME-9954714	PELO:HBS1L and ABCE1 dissociate a ribosome on a non-stop mRNA	IEA	Drosophila melanogaster
 FBgn0026372	R-DME-9954716	https://reactome.org/PathwayBrowser/#/R-DME-9954716	ZNF598 and the Ribosome-associated Quality Trigger (RQT) complex dissociate a ribosome stalled on a no-go mRNA	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-112382	https://reactome.org/PathwayBrowser/#/R-DME-112382	Formation of RNA Pol II elongation complex 	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-113418	https://reactome.org/PathwayBrowser/#/R-DME-113418	Formation of the Early Elongation Complex	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-162582	https://reactome.org/PathwayBrowser/#/R-DME-162582	Signal Transduction	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-211000	https://reactome.org/PathwayBrowser/#/R-DME-211000	Gene Silencing by RNA	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-212436	https://reactome.org/PathwayBrowser/#/R-DME-212436	Generic Transcription Pathway	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-3700989	https://reactome.org/PathwayBrowser/#/R-DME-3700989	Transcriptional Regulation by TP53	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-5578749	https://reactome.org/PathwayBrowser/#/R-DME-5578749	Transcriptional regulation by small RNAs	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-5696398	https://reactome.org/PathwayBrowser/#/R-DME-5696398	Nucleotide Excision Repair	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-674695	https://reactome.org/PathwayBrowser/#/R-DME-674695	RNA Polymerase II Pre-transcription Events	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6781823	https://reactome.org/PathwayBrowser/#/R-DME-6781823	Formation of TC-NER Pre-Incision Complex	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6781827	https://reactome.org/PathwayBrowser/#/R-DME-6781827	Transcription-Coupled Nucleotide Excision Repair (TC-NER)	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6782135	https://reactome.org/PathwayBrowser/#/R-DME-6782135	Dual incision in TC-NER	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6782210	https://reactome.org/PathwayBrowser/#/R-DME-6782210	Gap-filling DNA repair synthesis and ligation in TC-NER	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6796648	https://reactome.org/PathwayBrowser/#/R-DME-6796648	TP53 Regulates Transcription of DNA Repair Genes	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-6807505	https://reactome.org/PathwayBrowser/#/R-DME-6807505	RNA polymerase II transcribes snRNA genes	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-72086	https://reactome.org/PathwayBrowser/#/R-DME-72086	mRNA Capping	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-72163	https://reactome.org/PathwayBrowser/#/R-DME-72163	mRNA Splicing - Major Pathway	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-72165	https://reactome.org/PathwayBrowser/#/R-DME-72165	mRNA Splicing - Minor Pathway	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-72172	https://reactome.org/PathwayBrowser/#/R-DME-72172	mRNA Splicing	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-72187	https://reactome.org/PathwayBrowser/#/R-DME-72187	mRNA 3'-end processing	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-72203	https://reactome.org/PathwayBrowser/#/R-DME-72203	Processing of Capped Intron-Containing Pre-mRNA	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-73776	https://reactome.org/PathwayBrowser/#/R-DME-73776	RNA Polymerase II Promoter Escape	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-73779	https://reactome.org/PathwayBrowser/#/R-DME-73779	RNA Polymerase II Transcription Pre-Initiation And Promoter Opening	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-73857	https://reactome.org/PathwayBrowser/#/R-DME-73857	RNA Polymerase II Transcription	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-73894	https://reactome.org/PathwayBrowser/#/R-DME-73894	DNA Repair	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-74160	https://reactome.org/PathwayBrowser/#/R-DME-74160	Gene expression (Transcription)	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-75953	https://reactome.org/PathwayBrowser/#/R-DME-75953	RNA Polymerase II Transcription Initiation	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-75955	https://reactome.org/PathwayBrowser/#/R-DME-75955	RNA Polymerase II Transcription Elongation	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-76042	https://reactome.org/PathwayBrowser/#/R-DME-76042	RNA Polymerase II Transcription Initiation And Promoter Clearance	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-77075	https://reactome.org/PathwayBrowser/#/R-DME-77075	RNA Pol II CTD phosphorylation and interaction with CE	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-8939211	https://reactome.org/PathwayBrowser/#/R-DME-8939211	ESR-mediated signaling	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-8953854	https://reactome.org/PathwayBrowser/#/R-DME-8953854	Metabolism of RNA	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-9006931	https://reactome.org/PathwayBrowser/#/R-DME-9006931	Signaling by Nuclear Receptors	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-9018519	https://reactome.org/PathwayBrowser/#/R-DME-9018519	Estrogen-dependent gene expression	IEA	Drosophila melanogaster
+FBgn0026373	R-DME-9770562	https://reactome.org/PathwayBrowser/#/R-DME-9770562	mRNA Polyadenylation	IEA	Drosophila melanogaster
+FBgn0026401	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
+FBgn0026401	R-DME-2470946	https://reactome.org/PathwayBrowser/#/R-DME-2470946	Cohesin Loading onto Chromatin	IEA	Drosophila melanogaster
+FBgn0026401	R-DME-68884	https://reactome.org/PathwayBrowser/#/R-DME-68884	Mitotic Telophase/Cytokinesis	IEA	Drosophila melanogaster
+FBgn0026401	R-DME-68886	https://reactome.org/PathwayBrowser/#/R-DME-68886	M Phase	IEA	Drosophila melanogaster
+FBgn0026401	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
+FBgn0026418	R-DME-2262752	https://reactome.org/PathwayBrowser/#/R-DME-2262752	Cellular responses to stress	IEA	Drosophila melanogaster
+FBgn0026418	R-DME-3371453	https://reactome.org/PathwayBrowser/#/R-DME-3371453	Regulation of HSF1-mediated heat shock response	IEA	Drosophila melanogaster
+FBgn0026418	R-DME-3371556	https://reactome.org/PathwayBrowser/#/R-DME-3371556	Cellular response to heat stress	IEA	Drosophila melanogaster
+FBgn0026418	R-DME-8953897	https://reactome.org/PathwayBrowser/#/R-DME-8953897	Cellular responses to stimuli	IEA	Drosophila melanogaster
+FBgn0027053	R-DME-199991	https://reactome.org/PathwayBrowser/#/R-DME-199991	Membrane Trafficking	IEA	Drosophila melanogaster
+FBgn0027053	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
+FBgn0027053	R-DME-5653656	https://reactome.org/PathwayBrowser/#/R-DME-5653656	Vesicle-mediated transport	IEA	Drosophila melanogaster
+FBgn0027053	R-DME-5696394	https://reactome.org/PathwayBrowser/#/R-DME-5696394	DNA Damage Recognition in GG-NER	IEA	Drosophila melanogaster
+FBgn0027053	R-DME-5696398	https://reactome.org/PathwayBrowser/#/R-DME-5696398	Nucleotide Excision Repair	IEA	Drosophila melanogaster
+FBgn0027053	R-DME-5696399	https://reactome.org/PathwayBrowser/#/R-DME-5696399	Global Genome Nucleotide Excision Repair (GG-NER)	IEA	Drosophila melanogaster
+FBgn0027053	R-DME-597592	https://reactome.org/PathwayBrowser/#/R-DME-597592	Post-translational protein modification	IEA	Drosophila melanogaster
+FBgn0027053	R-DME-6781823	https://reactome.org/PathwayBrowser/#/R-DME-6781823	Formation of TC-NER Pre-Incision Complex	IEA	Drosophila melanogaster
+FBgn0027053	R-DME-6781827	https://reactome.org/PathwayBrowser/#/R-DME-6781827	Transcription-Coupled Nucleotide Excision Repair (TC-NER)	IEA	Drosophila melanogaster
+FBgn0027053	R-DME-73894	https://reactome.org/PathwayBrowser/#/R-DME-73894	DNA Repair	IEA	Drosophila melanogaster
+FBgn0027053	R-DME-8856825	https://reactome.org/PathwayBrowser/#/R-DME-8856825	Cargo recognition for clathrin-mediated endocytosis	IEA	Drosophila melanogaster
+FBgn0027053	R-DME-8856828	https://reactome.org/PathwayBrowser/#/R-DME-8856828	Clathrin-mediated endocytosis	IEA	Drosophila melanogaster
+FBgn0027053	R-DME-8951664	https://reactome.org/PathwayBrowser/#/R-DME-8951664	Neddylation	IEA	Drosophila melanogaster
+FBgn0027084	R-DME-1266738	https://reactome.org/PathwayBrowser/#/R-DME-1266738	Developmental Biology	IEA	Drosophila melanogaster
+FBgn0027084	R-DME-9730414	https://reactome.org/PathwayBrowser/#/R-DME-9730414	MITF-M-regulated melanocyte development	IEA	Drosophila melanogaster
+FBgn0027084	R-DME-9856649	https://reactome.org/PathwayBrowser/#/R-DME-9856649	Transcriptional and post-translational regulation of MITF-M expression and activity	IEA	Drosophila melanogaster
 FBgn0029134	R-DME-1168372	https://reactome.org/PathwayBrowser/#/R-DME-1168372	Downstream signaling events of B Cell Receptor (BCR)	IEA	Drosophila melanogaster
 FBgn0029134	R-DME-1169091	https://reactome.org/PathwayBrowser/#/R-DME-1169091	Activation of NF-kappaB in B cells	IEA	Drosophila melanogaster
 FBgn0029134	R-DME-1234174	https://reactome.org/PathwayBrowser/#/R-DME-1234174	Cellular response to hypoxia	IEA	Drosophila melanogaster
@@ -5494,29 +5463,6 @@ FBpp0070278	R-DME-975957	https://reactome.org/PathwayBrowser/#/R-DME-975957	Nons
 FBpp0070278	R-DME-9948299	https://reactome.org/PathwayBrowser/#/R-DME-9948299	Ribosome-associated quality control	IEA	Drosophila melanogaster
 FBpp0070278	R-DME-9954714	https://reactome.org/PathwayBrowser/#/R-DME-9954714	PELO:HBS1L and ABCE1 dissociate a ribosome on a non-stop mRNA	IEA	Drosophila melanogaster
 FBpp0070278	R-DME-9954716	https://reactome.org/PathwayBrowser/#/R-DME-9954716	ZNF598 and the Ribosome-associated Quality Trigger (RQT) complex dissociate a ribosome stalled on a no-go mRNA	IEA	Drosophila melanogaster
-FBpp0070298	R-DME-162582	https://reactome.org/PathwayBrowser/#/R-DME-162582	Signal Transduction	IEA	Drosophila melanogaster
-FBpp0070298	R-DME-195721	https://reactome.org/PathwayBrowser/#/R-DME-195721	Signaling by WNT	IEA	Drosophila melanogaster
-FBpp0070298	R-DME-3238698	https://reactome.org/PathwayBrowser/#/R-DME-3238698	WNT ligand biogenesis and trafficking	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-109582	https://reactome.org/PathwayBrowser/#/R-DME-109582	Hemostasis	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-112314	https://reactome.org/PathwayBrowser/#/R-DME-112314	Neurotransmitter receptors and postsynaptic signal transmission	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-112315	https://reactome.org/PathwayBrowser/#/R-DME-112315	Transmission across Chemical Synapses	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-112316	https://reactome.org/PathwayBrowser/#/R-DME-112316	Neuronal System	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-114608	https://reactome.org/PathwayBrowser/#/R-DME-114608	Platelet degranulation 	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-1500931	https://reactome.org/PathwayBrowser/#/R-DME-1500931	Cell-Cell communication	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-162582	https://reactome.org/PathwayBrowser/#/R-DME-162582	Signal Transduction	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-194315	https://reactome.org/PathwayBrowser/#/R-DME-194315	Signaling by Rho GTPases	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-438066	https://reactome.org/PathwayBrowser/#/R-DME-438066	Unblocking of NMDA receptors, glutamate binding and activation	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-442755	https://reactome.org/PathwayBrowser/#/R-DME-442755	Activation of NMDA receptors and postsynaptic events	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-446353	https://reactome.org/PathwayBrowser/#/R-DME-446353	Cell-extracellular matrix interactions	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-446388	https://reactome.org/PathwayBrowser/#/R-DME-446388	Regulation of cytoskeletal remodeling and cell spreading by IPP complex components	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-446728	https://reactome.org/PathwayBrowser/#/R-DME-446728	Cell junction organization	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-76002	https://reactome.org/PathwayBrowser/#/R-DME-76002	Platelet activation, signaling and aggregation	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-76005	https://reactome.org/PathwayBrowser/#/R-DME-76005	Response to elevated platelet cytosolic Ca2+	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-9012999	https://reactome.org/PathwayBrowser/#/R-DME-9012999	RHO GTPase cycle	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-9013418	https://reactome.org/PathwayBrowser/#/R-DME-9013418	RHOBTB2 GTPase cycle	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-9035034	https://reactome.org/PathwayBrowser/#/R-DME-9035034	RHOF GTPase cycle	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-9706574	https://reactome.org/PathwayBrowser/#/R-DME-9706574	RHOBTB GTPase Cycle	IEA	Drosophila melanogaster
-FBpp0070331	R-DME-9716542	https://reactome.org/PathwayBrowser/#/R-DME-9716542	Signaling by Rho GTPases, Miro GTPases and RHOBTB3	IEA	Drosophila melanogaster
 FBpp0070368	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
 FBpp0070368	R-DME-71336	https://reactome.org/PathwayBrowser/#/R-DME-71336	Pentose phosphate pathway	IEA	Drosophila melanogaster
 FBpp0070368	R-DME-71387	https://reactome.org/PathwayBrowser/#/R-DME-71387	Metabolism of carbohydrates and carbohydrate derivatives	IEA	Drosophila melanogaster
@@ -5782,21 +5728,18 @@ FBpp0071087	R-DME-975957	https://reactome.org/PathwayBrowser/#/R-DME-975957	Nons
 FBpp0071087	R-DME-9948299	https://reactome.org/PathwayBrowser/#/R-DME-9948299	Ribosome-associated quality control	IEA	Drosophila melanogaster
 FBpp0071087	R-DME-9954714	https://reactome.org/PathwayBrowser/#/R-DME-9954714	PELO:HBS1L and ABCE1 dissociate a ribosome on a non-stop mRNA	IEA	Drosophila melanogaster
 FBpp0071087	R-DME-9954716	https://reactome.org/PathwayBrowser/#/R-DME-9954716	ZNF598 and the Ribosome-associated Quality Trigger (RQT) complex dissociate a ribosome stalled on a no-go mRNA	IEA	Drosophila melanogaster
-FBpp0071116	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
-FBpp0071116	R-DME-15869	https://reactome.org/PathwayBrowser/#/R-DME-15869	Metabolism of nucleotides	IEA	Drosophila melanogaster
-FBpp0071116	R-DME-212436	https://reactome.org/PathwayBrowser/#/R-DME-212436	Generic Transcription Pathway	IEA	Drosophila melanogaster
-FBpp0071116	R-DME-2262752	https://reactome.org/PathwayBrowser/#/R-DME-2262752	Cellular responses to stress	IEA	Drosophila melanogaster
-FBpp0071116	R-DME-2408522	https://reactome.org/PathwayBrowser/#/R-DME-2408522	Selenoamino acid metabolism	IEA	Drosophila melanogaster
-FBpp0071116	R-DME-3299685	https://reactome.org/PathwayBrowser/#/R-DME-3299685	Detoxification of Reactive Oxygen Species	IEA	Drosophila melanogaster
-FBpp0071116	R-DME-3700989	https://reactome.org/PathwayBrowser/#/R-DME-3700989	Transcriptional Regulation by TP53	IEA	Drosophila melanogaster
-FBpp0071116	R-DME-499943	https://reactome.org/PathwayBrowser/#/R-DME-499943	Interconversion of nucleotide di- and triphosphates	IEA	Drosophila melanogaster
-FBpp0071116	R-DME-5263617	https://reactome.org/PathwayBrowser/#/R-DME-5263617	Metabolism of ingested MeSeO2H into MeSeH	IEA	Drosophila melanogaster
-FBpp0071116	R-DME-5628897	https://reactome.org/PathwayBrowser/#/R-DME-5628897	TP53 Regulates Metabolic Genes	IEA	Drosophila melanogaster
-FBpp0071116	R-DME-71291	https://reactome.org/PathwayBrowser/#/R-DME-71291	Metabolism of amino acids and derivatives	IEA	Drosophila melanogaster
-FBpp0071116	R-DME-73857	https://reactome.org/PathwayBrowser/#/R-DME-73857	RNA Polymerase II Transcription	IEA	Drosophila melanogaster
-FBpp0071116	R-DME-74160	https://reactome.org/PathwayBrowser/#/R-DME-74160	Gene expression (Transcription)	IEA	Drosophila melanogaster
-FBpp0071116	R-DME-8953897	https://reactome.org/PathwayBrowser/#/R-DME-8953897	Cellular responses to stimuli	IEA	Drosophila melanogaster
-FBpp0071116	R-DME-9711123	https://reactome.org/PathwayBrowser/#/R-DME-9711123	Cellular response to chemical stress	IEA	Drosophila melanogaster
+FBpp0071128	R-DME-1428517	https://reactome.org/PathwayBrowser/#/R-DME-1428517	Aerobic respiration and respiratory electron transport	IEA	Drosophila melanogaster
+FBpp0071128	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
+FBpp0071128	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
+FBpp0071128	R-DME-611105	https://reactome.org/PathwayBrowser/#/R-DME-611105	Respiratory electron transport	IEA	Drosophila melanogaster
+FBpp0071128	R-DME-6799198	https://reactome.org/PathwayBrowser/#/R-DME-6799198	Complex I biogenesis	IEA	Drosophila melanogaster
+FBpp0071128	R-DME-9837999	https://reactome.org/PathwayBrowser/#/R-DME-9837999	Mitochondrial protein degradation	IEA	Drosophila melanogaster
+FBpp0071129	R-DME-1428517	https://reactome.org/PathwayBrowser/#/R-DME-1428517	Aerobic respiration and respiratory electron transport	IEA	Drosophila melanogaster
+FBpp0071129	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
+FBpp0071129	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
+FBpp0071129	R-DME-611105	https://reactome.org/PathwayBrowser/#/R-DME-611105	Respiratory electron transport	IEA	Drosophila melanogaster
+FBpp0071129	R-DME-6799198	https://reactome.org/PathwayBrowser/#/R-DME-6799198	Complex I biogenesis	IEA	Drosophila melanogaster
+FBpp0071129	R-DME-9837999	https://reactome.org/PathwayBrowser/#/R-DME-9837999	Mitochondrial protein degradation	IEA	Drosophila melanogaster
 FBpp0071491	R-DME-1257604	https://reactome.org/PathwayBrowser/#/R-DME-1257604	PIP3 activates AKT signaling	IEA	Drosophila melanogaster
 FBpp0071491	R-DME-1266738	https://reactome.org/PathwayBrowser/#/R-DME-1266738	Developmental Biology	IEA	Drosophila melanogaster
 FBpp0071491	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
@@ -6958,6 +6901,12 @@ FBpp0073922	R-DME-70171	https://reactome.org/PathwayBrowser/#/R-DME-70171	Glycol
 FBpp0073922	R-DME-70263	https://reactome.org/PathwayBrowser/#/R-DME-70263	Gluconeogenesis	IEA	Drosophila melanogaster
 FBpp0073922	R-DME-70326	https://reactome.org/PathwayBrowser/#/R-DME-70326	Glucose metabolism	IEA	Drosophila melanogaster
 FBpp0073922	R-DME-71387	https://reactome.org/PathwayBrowser/#/R-DME-71387	Metabolism of carbohydrates and carbohydrate derivatives	IEA	Drosophila melanogaster
+FBpp0073963	R-DME-1428517	https://reactome.org/PathwayBrowser/#/R-DME-1428517	Aerobic respiration and respiratory electron transport	IEA	Drosophila melanogaster
+FBpp0073963	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
+FBpp0073963	R-DME-1592230	https://reactome.org/PathwayBrowser/#/R-DME-1592230	Mitochondrial biogenesis	IEA	Drosophila melanogaster
+FBpp0073963	R-DME-163210	https://reactome.org/PathwayBrowser/#/R-DME-163210	Formation of ATP by chemiosmotic coupling	IEA	Drosophila melanogaster
+FBpp0073963	R-DME-1852241	https://reactome.org/PathwayBrowser/#/R-DME-1852241	Organelle biogenesis and maintenance	IEA	Drosophila melanogaster
+FBpp0073963	R-DME-8949613	https://reactome.org/PathwayBrowser/#/R-DME-8949613	Cristae formation	IEA	Drosophila melanogaster
 FBpp0074086	R-DME-156827	https://reactome.org/PathwayBrowser/#/R-DME-156827	L13a-mediated translational silencing of Ceruloplasmin expression	IEA	Drosophila melanogaster
 FBpp0074086	R-DME-1799339	https://reactome.org/PathwayBrowser/#/R-DME-1799339	SRP-dependent cotranslational protein targeting to membrane	IEA	Drosophila melanogaster
 FBpp0074086	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
@@ -7230,27 +7179,6 @@ FBpp0076359	R-DME-9948299	https://reactome.org/PathwayBrowser/#/R-DME-9948299	Ri
 FBpp0076359	R-DME-9954709	https://reactome.org/PathwayBrowser/#/R-DME-9954709	Ribosome Quality Control (RQC) complex extracts and degrades nascent peptide	IEA	Drosophila melanogaster
 FBpp0076359	R-DME-9954714	https://reactome.org/PathwayBrowser/#/R-DME-9954714	PELO:HBS1L and ABCE1 dissociate a ribosome on a non-stop mRNA	IEA	Drosophila melanogaster
 FBpp0076359	R-DME-9954716	https://reactome.org/PathwayBrowser/#/R-DME-9954716	ZNF598 and the Ribosome-associated Quality Trigger (RQT) complex dissociate a ribosome stalled on a no-go mRNA	IEA	Drosophila melanogaster
-FBpp0076782	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
-FBpp0076782	R-DME-2555396	https://reactome.org/PathwayBrowser/#/R-DME-2555396	Mitotic Metaphase and Anaphase	IEA	Drosophila melanogaster
-FBpp0076782	R-DME-2995410	https://reactome.org/PathwayBrowser/#/R-DME-2995410	Nuclear Envelope (NE) Reassembly	IEA	Drosophila melanogaster
-FBpp0076782	R-DME-68882	https://reactome.org/PathwayBrowser/#/R-DME-68882	Mitotic Anaphase	IEA	Drosophila melanogaster
-FBpp0076782	R-DME-68886	https://reactome.org/PathwayBrowser/#/R-DME-68886	M Phase	IEA	Drosophila melanogaster
-FBpp0076782	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
-FBpp0076782	R-DME-9615933	https://reactome.org/PathwayBrowser/#/R-DME-9615933	Postmitotic nuclear pore complex (NPC) reformation	IEA	Drosophila melanogaster
-FBpp0076783	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
-FBpp0076783	R-DME-2555396	https://reactome.org/PathwayBrowser/#/R-DME-2555396	Mitotic Metaphase and Anaphase	IEA	Drosophila melanogaster
-FBpp0076783	R-DME-2995410	https://reactome.org/PathwayBrowser/#/R-DME-2995410	Nuclear Envelope (NE) Reassembly	IEA	Drosophila melanogaster
-FBpp0076783	R-DME-68882	https://reactome.org/PathwayBrowser/#/R-DME-68882	Mitotic Anaphase	IEA	Drosophila melanogaster
-FBpp0076783	R-DME-68886	https://reactome.org/PathwayBrowser/#/R-DME-68886	M Phase	IEA	Drosophila melanogaster
-FBpp0076783	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
-FBpp0076783	R-DME-9615933	https://reactome.org/PathwayBrowser/#/R-DME-9615933	Postmitotic nuclear pore complex (NPC) reformation	IEA	Drosophila melanogaster
-FBpp0076784	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
-FBpp0076784	R-DME-2555396	https://reactome.org/PathwayBrowser/#/R-DME-2555396	Mitotic Metaphase and Anaphase	IEA	Drosophila melanogaster
-FBpp0076784	R-DME-2995410	https://reactome.org/PathwayBrowser/#/R-DME-2995410	Nuclear Envelope (NE) Reassembly	IEA	Drosophila melanogaster
-FBpp0076784	R-DME-68882	https://reactome.org/PathwayBrowser/#/R-DME-68882	Mitotic Anaphase	IEA	Drosophila melanogaster
-FBpp0076784	R-DME-68886	https://reactome.org/PathwayBrowser/#/R-DME-68886	M Phase	IEA	Drosophila melanogaster
-FBpp0076784	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
-FBpp0076784	R-DME-9615933	https://reactome.org/PathwayBrowser/#/R-DME-9615933	Postmitotic nuclear pore complex (NPC) reformation	IEA	Drosophila melanogaster
 FBpp0076890	R-DME-1168372	https://reactome.org/PathwayBrowser/#/R-DME-1168372	Downstream signaling events of B Cell Receptor (BCR)	IEA	Drosophila melanogaster
 FBpp0076890	R-DME-1169091	https://reactome.org/PathwayBrowser/#/R-DME-1169091	Activation of NF-kappaB in B cells	IEA	Drosophila melanogaster
 FBpp0076890	R-DME-1234174	https://reactome.org/PathwayBrowser/#/R-DME-1234174	Cellular response to hypoxia	IEA	Drosophila melanogaster
@@ -7821,6 +7749,16 @@ FBpp0078134	R-DME-9948299	https://reactome.org/PathwayBrowser/#/R-DME-9948299	Ri
 FBpp0078134	R-DME-9954709	https://reactome.org/PathwayBrowser/#/R-DME-9954709	Ribosome Quality Control (RQC) complex extracts and degrades nascent peptide	IEA	Drosophila melanogaster
 FBpp0078134	R-DME-9954714	https://reactome.org/PathwayBrowser/#/R-DME-9954714	PELO:HBS1L and ABCE1 dissociate a ribosome on a non-stop mRNA	IEA	Drosophila melanogaster
 FBpp0078134	R-DME-9954716	https://reactome.org/PathwayBrowser/#/R-DME-9954716	ZNF598 and the Ribosome-associated Quality Trigger (RQT) complex dissociate a ribosome stalled on a no-go mRNA	IEA	Drosophila melanogaster
+FBpp0078400	R-DME-4839726	https://reactome.org/PathwayBrowser/#/R-DME-4839726	Chromatin organization	IEA	Drosophila melanogaster
+FBpp0078400	R-DME-72163	https://reactome.org/PathwayBrowser/#/R-DME-72163	mRNA Splicing - Major Pathway	IEA	Drosophila melanogaster
+FBpp0078400	R-DME-72172	https://reactome.org/PathwayBrowser/#/R-DME-72172	mRNA Splicing	IEA	Drosophila melanogaster
+FBpp0078400	R-DME-72187	https://reactome.org/PathwayBrowser/#/R-DME-72187	mRNA 3'-end processing	IEA	Drosophila melanogaster
+FBpp0078400	R-DME-72203	https://reactome.org/PathwayBrowser/#/R-DME-72203	Processing of Capped Intron-Containing Pre-mRNA	IEA	Drosophila melanogaster
+FBpp0078400	R-DME-8953854	https://reactome.org/PathwayBrowser/#/R-DME-8953854	Metabolism of RNA	IEA	Drosophila melanogaster
+FBpp0078400	R-DME-9770562	https://reactome.org/PathwayBrowser/#/R-DME-9770562	mRNA Polyadenylation	IEA	Drosophila melanogaster
+FBpp0078400	R-DME-9932444	https://reactome.org/PathwayBrowser/#/R-DME-9932444	ATP-dependent chromatin remodelers	IEA	Drosophila melanogaster
+FBpp0078400	R-DME-9937848	https://reactome.org/PathwayBrowser/#/R-DME-9937848	CHD chromatin remodelers	IEA	Drosophila melanogaster
+FBpp0078400	R-DME-9943411	https://reactome.org/PathwayBrowser/#/R-DME-9943411	CHD1 and CHD2 subfamily	IEA	Drosophila melanogaster
 FBpp0078433	R-DME-112382	https://reactome.org/PathwayBrowser/#/R-DME-112382	Formation of RNA Pol II elongation complex 	IEA	Drosophila melanogaster
 FBpp0078433	R-DME-113418	https://reactome.org/PathwayBrowser/#/R-DME-113418	Formation of the Early Elongation Complex	IEA	Drosophila melanogaster
 FBpp0078433	R-DME-162582	https://reactome.org/PathwayBrowser/#/R-DME-162582	Signal Transduction	IEA	Drosophila melanogaster
@@ -7864,35 +7802,6 @@ FBpp0078433	R-DME-8953854	https://reactome.org/PathwayBrowser/#/R-DME-8953854	Me
 FBpp0078433	R-DME-9006931	https://reactome.org/PathwayBrowser/#/R-DME-9006931	Signaling by Nuclear Receptors	IEA	Drosophila melanogaster
 FBpp0078433	R-DME-9018519	https://reactome.org/PathwayBrowser/#/R-DME-9018519	Estrogen-dependent gene expression	IEA	Drosophila melanogaster
 FBpp0078433	R-DME-9770562	https://reactome.org/PathwayBrowser/#/R-DME-9770562	mRNA Polyadenylation	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-110312	https://reactome.org/PathwayBrowser/#/R-DME-110312	Translesion synthesis by REV1	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-110313	https://reactome.org/PathwayBrowser/#/R-DME-110313	Translesion synthesis by Y family DNA polymerases bypasses lesions on DNA template	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-110314	https://reactome.org/PathwayBrowser/#/R-DME-110314	Recognition of DNA damage by PCNA-containing replication complex	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-110320	https://reactome.org/PathwayBrowser/#/R-DME-110320	Translesion Synthesis by POLH	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-110373	https://reactome.org/PathwayBrowser/#/R-DME-110373	Resolution of AP sites via the multiple-nucleotide patch replacement pathway	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5651801	https://reactome.org/PathwayBrowser/#/R-DME-5651801	PCNA-Dependent Long Patch Base Excision Repair	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5655862	https://reactome.org/PathwayBrowser/#/R-DME-5655862	Translesion synthesis by POLK	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5656121	https://reactome.org/PathwayBrowser/#/R-DME-5656121	Translesion synthesis by POLI	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5656169	https://reactome.org/PathwayBrowser/#/R-DME-5656169	Termination of translesion DNA synthesis	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5696397	https://reactome.org/PathwayBrowser/#/R-DME-5696397	Gap-filling DNA repair synthesis and ligation in GG-NER	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5696398	https://reactome.org/PathwayBrowser/#/R-DME-5696398	Nucleotide Excision Repair	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5696399	https://reactome.org/PathwayBrowser/#/R-DME-5696399	Global Genome Nucleotide Excision Repair (GG-NER)	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-5696400	https://reactome.org/PathwayBrowser/#/R-DME-5696400	Dual Incision in GG-NER	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-6781827	https://reactome.org/PathwayBrowser/#/R-DME-6781827	Transcription-Coupled Nucleotide Excision Repair (TC-NER)	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-6782135	https://reactome.org/PathwayBrowser/#/R-DME-6782135	Dual incision in TC-NER	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-6782210	https://reactome.org/PathwayBrowser/#/R-DME-6782210	Gap-filling DNA repair synthesis and ligation in TC-NER	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-69091	https://reactome.org/PathwayBrowser/#/R-DME-69091	Polymerase switching	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-69109	https://reactome.org/PathwayBrowser/#/R-DME-69109	Leading Strand Synthesis	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-69186	https://reactome.org/PathwayBrowser/#/R-DME-69186	Lagging Strand Synthesis	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-69190	https://reactome.org/PathwayBrowser/#/R-DME-69190	DNA strand elongation	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-69239	https://reactome.org/PathwayBrowser/#/R-DME-69239	Synthesis of DNA	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-69242	https://reactome.org/PathwayBrowser/#/R-DME-69242	S Phase	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-69306	https://reactome.org/PathwayBrowser/#/R-DME-69306	DNA Replication	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-73884	https://reactome.org/PathwayBrowser/#/R-DME-73884	Base Excision Repair	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-73893	https://reactome.org/PathwayBrowser/#/R-DME-73893	DNA Damage Bypass	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-73894	https://reactome.org/PathwayBrowser/#/R-DME-73894	DNA Repair	IEA	Drosophila melanogaster
-FBpp0078478	R-DME-73933	https://reactome.org/PathwayBrowser/#/R-DME-73933	Resolution of Abasic Sites (AP sites)	IEA	Drosophila melanogaster
 FBpp0078689	R-DME-156827	https://reactome.org/PathwayBrowser/#/R-DME-156827	L13a-mediated translational silencing of Ceruloplasmin expression	IEA	Drosophila melanogaster
 FBpp0078689	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
 FBpp0078689	R-DME-72613	https://reactome.org/PathwayBrowser/#/R-DME-72613	Eukaryotic Translation Initiation	IEA	Drosophila melanogaster
@@ -8379,23 +8288,6 @@ FBpp0079769	R-DME-6804756	https://reactome.org/PathwayBrowser/#/R-DME-6804756	Re
 FBpp0079769	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
 FBpp0079769	R-DME-73857	https://reactome.org/PathwayBrowser/#/R-DME-73857	RNA Polymerase II Transcription	IEA	Drosophila melanogaster
 FBpp0079769	R-DME-74160	https://reactome.org/PathwayBrowser/#/R-DME-74160	Gene expression (Transcription)	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-176187	https://reactome.org/PathwayBrowser/#/R-DME-176187	Activation of ATR in response to replication stress	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-453279	https://reactome.org/PathwayBrowser/#/R-DME-453279	Mitotic G1 phase and G1/S transition	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-68616	https://reactome.org/PathwayBrowser/#/R-DME-68616	Assembly of the ORC complex at the origin of replication	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-68689	https://reactome.org/PathwayBrowser/#/R-DME-68689	CDC6 association with the ORC:origin complex	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-68867	https://reactome.org/PathwayBrowser/#/R-DME-68867	Assembly of the pre-replicative complex	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-68949	https://reactome.org/PathwayBrowser/#/R-DME-68949	Orc1 removal from chromatin	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-68962	https://reactome.org/PathwayBrowser/#/R-DME-68962	Activation of the pre-replicative complex	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-69002	https://reactome.org/PathwayBrowser/#/R-DME-69002	DNA Replication Pre-Initiation	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-69052	https://reactome.org/PathwayBrowser/#/R-DME-69052	Switching of origins to a post-replicative state	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-69206	https://reactome.org/PathwayBrowser/#/R-DME-69206	G1/S Transition	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-69239	https://reactome.org/PathwayBrowser/#/R-DME-69239	Synthesis of DNA	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-69242	https://reactome.org/PathwayBrowser/#/R-DME-69242	S Phase	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-69306	https://reactome.org/PathwayBrowser/#/R-DME-69306	DNA Replication	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-69481	https://reactome.org/PathwayBrowser/#/R-DME-69481	G2/M Checkpoints	IEA	Drosophila melanogaster
-FBpp0080120	R-DME-69620	https://reactome.org/PathwayBrowser/#/R-DME-69620	Cell Cycle Checkpoints	IEA	Drosophila melanogaster
 FBpp0080203	R-DME-5358508	https://reactome.org/PathwayBrowser/#/R-DME-5358508	Mismatch Repair	IEA	Drosophila melanogaster
 FBpp0080203	R-DME-5358565	https://reactome.org/PathwayBrowser/#/R-DME-5358565	Mismatch repair (MMR) directed by MSH2:MSH6 (MutSalpha)	IEA	Drosophila melanogaster
 FBpp0080203	R-DME-73894	https://reactome.org/PathwayBrowser/#/R-DME-73894	DNA Repair	IEA	Drosophila melanogaster
@@ -8795,6 +8687,19 @@ FBpp0082731	R-DME-72163	https://reactome.org/PathwayBrowser/#/R-DME-72163	mRNA S
 FBpp0082731	R-DME-72172	https://reactome.org/PathwayBrowser/#/R-DME-72172	mRNA Splicing	IEA	Drosophila melanogaster
 FBpp0082731	R-DME-72203	https://reactome.org/PathwayBrowser/#/R-DME-72203	Processing of Capped Intron-Containing Pre-mRNA	IEA	Drosophila melanogaster
 FBpp0082731	R-DME-8953854	https://reactome.org/PathwayBrowser/#/R-DME-8953854	Metabolism of RNA	IEA	Drosophila melanogaster
+FBpp0082743	R-DME-199991	https://reactome.org/PathwayBrowser/#/R-DME-199991	Membrane Trafficking	IEA	Drosophila melanogaster
+FBpp0082743	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
+FBpp0082743	R-DME-5653656	https://reactome.org/PathwayBrowser/#/R-DME-5653656	Vesicle-mediated transport	IEA	Drosophila melanogaster
+FBpp0082743	R-DME-5696394	https://reactome.org/PathwayBrowser/#/R-DME-5696394	DNA Damage Recognition in GG-NER	IEA	Drosophila melanogaster
+FBpp0082743	R-DME-5696398	https://reactome.org/PathwayBrowser/#/R-DME-5696398	Nucleotide Excision Repair	IEA	Drosophila melanogaster
+FBpp0082743	R-DME-5696399	https://reactome.org/PathwayBrowser/#/R-DME-5696399	Global Genome Nucleotide Excision Repair (GG-NER)	IEA	Drosophila melanogaster
+FBpp0082743	R-DME-597592	https://reactome.org/PathwayBrowser/#/R-DME-597592	Post-translational protein modification	IEA	Drosophila melanogaster
+FBpp0082743	R-DME-6781823	https://reactome.org/PathwayBrowser/#/R-DME-6781823	Formation of TC-NER Pre-Incision Complex	IEA	Drosophila melanogaster
+FBpp0082743	R-DME-6781827	https://reactome.org/PathwayBrowser/#/R-DME-6781827	Transcription-Coupled Nucleotide Excision Repair (TC-NER)	IEA	Drosophila melanogaster
+FBpp0082743	R-DME-73894	https://reactome.org/PathwayBrowser/#/R-DME-73894	DNA Repair	IEA	Drosophila melanogaster
+FBpp0082743	R-DME-8856825	https://reactome.org/PathwayBrowser/#/R-DME-8856825	Cargo recognition for clathrin-mediated endocytosis	IEA	Drosophila melanogaster
+FBpp0082743	R-DME-8856828	https://reactome.org/PathwayBrowser/#/R-DME-8856828	Clathrin-mediated endocytosis	IEA	Drosophila melanogaster
+FBpp0082743	R-DME-8951664	https://reactome.org/PathwayBrowser/#/R-DME-8951664	Neddylation	IEA	Drosophila melanogaster
 FBpp0082787	R-DME-390466	https://reactome.org/PathwayBrowser/#/R-DME-390466	Chaperonin-mediated protein folding	IEA	Drosophila melanogaster
 FBpp0082787	R-DME-390471	https://reactome.org/PathwayBrowser/#/R-DME-390471	Association of TriC/CCT with target proteins during biosynthesis	IEA	Drosophila melanogaster
 FBpp0082787	R-DME-391251	https://reactome.org/PathwayBrowser/#/R-DME-391251	Protein folding	IEA	Drosophila melanogaster
@@ -8825,106 +8730,6 @@ FBpp0083142	R-DME-1852241	https://reactome.org/PathwayBrowser/#/R-DME-1852241	Or
 FBpp0083142	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
 FBpp0083142	R-DME-8949613	https://reactome.org/PathwayBrowser/#/R-DME-8949613	Cristae formation	IEA	Drosophila melanogaster
 FBpp0083142	R-DME-9837999	https://reactome.org/PathwayBrowser/#/R-DME-9837999	Mitochondrial protein degradation	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-1266738	https://reactome.org/PathwayBrowser/#/R-DME-1266738	Developmental Biology	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-1538133	https://reactome.org/PathwayBrowser/#/R-DME-1538133	G0 and Early G1	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-174143	https://reactome.org/PathwayBrowser/#/R-DME-174143	APC/C-mediated degradation of cell cycle proteins	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-176187	https://reactome.org/PathwayBrowser/#/R-DME-176187	Activation of ATR in response to replication stress	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-176408	https://reactome.org/PathwayBrowser/#/R-DME-176408	Regulation of APC/C activators between G1/S and early anaphase	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-187577	https://reactome.org/PathwayBrowser/#/R-DME-187577	SCF(Skp2)-mediated degradation of p27/p21	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-212436	https://reactome.org/PathwayBrowser/#/R-DME-212436	Generic Transcription Pathway	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-2262752	https://reactome.org/PathwayBrowser/#/R-DME-2262752	Cellular responses to stress	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-2559582	https://reactome.org/PathwayBrowser/#/R-DME-2559582	Senescence-Associated Secretory Phenotype (SASP)	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-2559583	https://reactome.org/PathwayBrowser/#/R-DME-2559583	Cellular Senescence	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-2559586	https://reactome.org/PathwayBrowser/#/R-DME-2559586	DNA Damage/Telomere Stress Induced Senescence	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-3700989	https://reactome.org/PathwayBrowser/#/R-DME-3700989	Transcriptional Regulation by TP53	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-453274	https://reactome.org/PathwayBrowser/#/R-DME-453274	Mitotic G2-G2/M phases	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-453276	https://reactome.org/PathwayBrowser/#/R-DME-453276	Regulation of mitotic cell cycle	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-453279	https://reactome.org/PathwayBrowser/#/R-DME-453279	Mitotic G1 phase and G1/S transition	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-5633007	https://reactome.org/PathwayBrowser/#/R-DME-5633007	Regulation of TP53 Activity	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-5693532	https://reactome.org/PathwayBrowser/#/R-DME-5693532	DNA Double-Strand Break Repair	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-5693538	https://reactome.org/PathwayBrowser/#/R-DME-5693538	Homology Directed Repair	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-5693567	https://reactome.org/PathwayBrowser/#/R-DME-5693567	HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-5693607	https://reactome.org/PathwayBrowser/#/R-DME-5693607	Processing of DNA double-strand break ends	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-6791312	https://reactome.org/PathwayBrowser/#/R-DME-6791312	TP53 Regulates Transcription of Cell Cycle Genes	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-6804116	https://reactome.org/PathwayBrowser/#/R-DME-6804116	TP53 Regulates Transcription of Genes Involved in G1 Cell Cycle Arrest	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-6804756	https://reactome.org/PathwayBrowser/#/R-DME-6804756	Regulation of TP53 Activity through Phosphorylation	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-68911	https://reactome.org/PathwayBrowser/#/R-DME-68911	G2 Phase	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-68949	https://reactome.org/PathwayBrowser/#/R-DME-68949	Orc1 removal from chromatin	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-68962	https://reactome.org/PathwayBrowser/#/R-DME-68962	Activation of the pre-replicative complex	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69002	https://reactome.org/PathwayBrowser/#/R-DME-69002	DNA Replication Pre-Initiation	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69017	https://reactome.org/PathwayBrowser/#/R-DME-69017	CDK-mediated phosphorylation and removal of Cdc6	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69052	https://reactome.org/PathwayBrowser/#/R-DME-69052	Switching of origins to a post-replicative state	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69200	https://reactome.org/PathwayBrowser/#/R-DME-69200	Phosphorylation of proteins involved in G1/S transition by active Cyclin E:Cdk2 complexes	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69202	https://reactome.org/PathwayBrowser/#/R-DME-69202	Cyclin E associated events during G1/S transition 	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69206	https://reactome.org/PathwayBrowser/#/R-DME-69206	G1/S Transition	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69231	https://reactome.org/PathwayBrowser/#/R-DME-69231	Cyclin D associated events in G1	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69236	https://reactome.org/PathwayBrowser/#/R-DME-69236	G1 Phase	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69239	https://reactome.org/PathwayBrowser/#/R-DME-69239	Synthesis of DNA	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69242	https://reactome.org/PathwayBrowser/#/R-DME-69242	S Phase	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69306	https://reactome.org/PathwayBrowser/#/R-DME-69306	DNA Replication	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69481	https://reactome.org/PathwayBrowser/#/R-DME-69481	G2/M Checkpoints	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69563	https://reactome.org/PathwayBrowser/#/R-DME-69563	p53-Dependent G1 DNA Damage Response	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69580	https://reactome.org/PathwayBrowser/#/R-DME-69580	p53-Dependent G1/S DNA damage checkpoint	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69615	https://reactome.org/PathwayBrowser/#/R-DME-69615	G1/S DNA Damage Checkpoints	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69620	https://reactome.org/PathwayBrowser/#/R-DME-69620	Cell Cycle Checkpoints	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-69656	https://reactome.org/PathwayBrowser/#/R-DME-69656	Cyclin A:Cdk2-associated events at S phase entry	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-73857	https://reactome.org/PathwayBrowser/#/R-DME-73857	RNA Polymerase II Transcription	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-73894	https://reactome.org/PathwayBrowser/#/R-DME-73894	DNA Repair	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-74160	https://reactome.org/PathwayBrowser/#/R-DME-74160	Gene expression (Transcription)	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-8953897	https://reactome.org/PathwayBrowser/#/R-DME-8953897	Cellular responses to stimuli	IEA	Drosophila melanogaster
-FBpp0083329	R-DME-9616222	https://reactome.org/PathwayBrowser/#/R-DME-9616222	Transcriptional regulation of granulopoiesis	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-1266738	https://reactome.org/PathwayBrowser/#/R-DME-1266738	Developmental Biology	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-1538133	https://reactome.org/PathwayBrowser/#/R-DME-1538133	G0 and Early G1	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-174143	https://reactome.org/PathwayBrowser/#/R-DME-174143	APC/C-mediated degradation of cell cycle proteins	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-176187	https://reactome.org/PathwayBrowser/#/R-DME-176187	Activation of ATR in response to replication stress	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-176408	https://reactome.org/PathwayBrowser/#/R-DME-176408	Regulation of APC/C activators between G1/S and early anaphase	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-187577	https://reactome.org/PathwayBrowser/#/R-DME-187577	SCF(Skp2)-mediated degradation of p27/p21	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-212436	https://reactome.org/PathwayBrowser/#/R-DME-212436	Generic Transcription Pathway	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-2262752	https://reactome.org/PathwayBrowser/#/R-DME-2262752	Cellular responses to stress	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-2559582	https://reactome.org/PathwayBrowser/#/R-DME-2559582	Senescence-Associated Secretory Phenotype (SASP)	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-2559583	https://reactome.org/PathwayBrowser/#/R-DME-2559583	Cellular Senescence	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-2559586	https://reactome.org/PathwayBrowser/#/R-DME-2559586	DNA Damage/Telomere Stress Induced Senescence	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-3700989	https://reactome.org/PathwayBrowser/#/R-DME-3700989	Transcriptional Regulation by TP53	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-453274	https://reactome.org/PathwayBrowser/#/R-DME-453274	Mitotic G2-G2/M phases	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-453276	https://reactome.org/PathwayBrowser/#/R-DME-453276	Regulation of mitotic cell cycle	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-453279	https://reactome.org/PathwayBrowser/#/R-DME-453279	Mitotic G1 phase and G1/S transition	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-5633007	https://reactome.org/PathwayBrowser/#/R-DME-5633007	Regulation of TP53 Activity	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-5693532	https://reactome.org/PathwayBrowser/#/R-DME-5693532	DNA Double-Strand Break Repair	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-5693538	https://reactome.org/PathwayBrowser/#/R-DME-5693538	Homology Directed Repair	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-5693567	https://reactome.org/PathwayBrowser/#/R-DME-5693567	HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-5693607	https://reactome.org/PathwayBrowser/#/R-DME-5693607	Processing of DNA double-strand break ends	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-6791312	https://reactome.org/PathwayBrowser/#/R-DME-6791312	TP53 Regulates Transcription of Cell Cycle Genes	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-6804116	https://reactome.org/PathwayBrowser/#/R-DME-6804116	TP53 Regulates Transcription of Genes Involved in G1 Cell Cycle Arrest	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-6804756	https://reactome.org/PathwayBrowser/#/R-DME-6804756	Regulation of TP53 Activity through Phosphorylation	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-68911	https://reactome.org/PathwayBrowser/#/R-DME-68911	G2 Phase	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-68949	https://reactome.org/PathwayBrowser/#/R-DME-68949	Orc1 removal from chromatin	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-68962	https://reactome.org/PathwayBrowser/#/R-DME-68962	Activation of the pre-replicative complex	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69002	https://reactome.org/PathwayBrowser/#/R-DME-69002	DNA Replication Pre-Initiation	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69017	https://reactome.org/PathwayBrowser/#/R-DME-69017	CDK-mediated phosphorylation and removal of Cdc6	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69052	https://reactome.org/PathwayBrowser/#/R-DME-69052	Switching of origins to a post-replicative state	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69200	https://reactome.org/PathwayBrowser/#/R-DME-69200	Phosphorylation of proteins involved in G1/S transition by active Cyclin E:Cdk2 complexes	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69202	https://reactome.org/PathwayBrowser/#/R-DME-69202	Cyclin E associated events during G1/S transition 	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69206	https://reactome.org/PathwayBrowser/#/R-DME-69206	G1/S Transition	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69231	https://reactome.org/PathwayBrowser/#/R-DME-69231	Cyclin D associated events in G1	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69236	https://reactome.org/PathwayBrowser/#/R-DME-69236	G1 Phase	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69239	https://reactome.org/PathwayBrowser/#/R-DME-69239	Synthesis of DNA	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69242	https://reactome.org/PathwayBrowser/#/R-DME-69242	S Phase	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69306	https://reactome.org/PathwayBrowser/#/R-DME-69306	DNA Replication	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69481	https://reactome.org/PathwayBrowser/#/R-DME-69481	G2/M Checkpoints	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69563	https://reactome.org/PathwayBrowser/#/R-DME-69563	p53-Dependent G1 DNA Damage Response	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69580	https://reactome.org/PathwayBrowser/#/R-DME-69580	p53-Dependent G1/S DNA damage checkpoint	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69615	https://reactome.org/PathwayBrowser/#/R-DME-69615	G1/S DNA Damage Checkpoints	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69620	https://reactome.org/PathwayBrowser/#/R-DME-69620	Cell Cycle Checkpoints	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-69656	https://reactome.org/PathwayBrowser/#/R-DME-69656	Cyclin A:Cdk2-associated events at S phase entry	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-73857	https://reactome.org/PathwayBrowser/#/R-DME-73857	RNA Polymerase II Transcription	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-73894	https://reactome.org/PathwayBrowser/#/R-DME-73894	DNA Repair	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-74160	https://reactome.org/PathwayBrowser/#/R-DME-74160	Gene expression (Transcription)	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-8953897	https://reactome.org/PathwayBrowser/#/R-DME-8953897	Cellular responses to stimuli	IEA	Drosophila melanogaster
-FBpp0083330	R-DME-9616222	https://reactome.org/PathwayBrowser/#/R-DME-9616222	Transcriptional regulation of granulopoiesis	IEA	Drosophila melanogaster
 FBpp0083371	R-DME-156827	https://reactome.org/PathwayBrowser/#/R-DME-156827	L13a-mediated translational silencing of Ceruloplasmin expression	IEA	Drosophila melanogaster
 FBpp0083371	R-DME-1799339	https://reactome.org/PathwayBrowser/#/R-DME-1799339	SRP-dependent cotranslational protein targeting to membrane	IEA	Drosophila melanogaster
 FBpp0083371	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
@@ -9500,17 +9305,6 @@ FBpp0086640	R-DME-73772	https://reactome.org/PathwayBrowser/#/R-DME-73772	RNA Po
 FBpp0086640	R-DME-73854	https://reactome.org/PathwayBrowser/#/R-DME-73854	RNA Polymerase I Promoter Clearance	IEA	Drosophila melanogaster
 FBpp0086640	R-DME-73864	https://reactome.org/PathwayBrowser/#/R-DME-73864	RNA Polymerase I Transcription	IEA	Drosophila melanogaster
 FBpp0086640	R-DME-74160	https://reactome.org/PathwayBrowser/#/R-DME-74160	Gene expression (Transcription)	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-1428517	https://reactome.org/PathwayBrowser/#/R-DME-1428517	Aerobic respiration and respiratory electron transport	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-2262752	https://reactome.org/PathwayBrowser/#/R-DME-2262752	Cellular responses to stress	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-3371453	https://reactome.org/PathwayBrowser/#/R-DME-3371453	Regulation of HSF1-mediated heat shock response	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-3371556	https://reactome.org/PathwayBrowser/#/R-DME-3371556	Cellular response to heat stress	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-611105	https://reactome.org/PathwayBrowser/#/R-DME-611105	Respiratory electron transport	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-6799198	https://reactome.org/PathwayBrowser/#/R-DME-6799198	Complex I biogenesis	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-8953897	https://reactome.org/PathwayBrowser/#/R-DME-8953897	Cellular responses to stimuli	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-9837999	https://reactome.org/PathwayBrowser/#/R-DME-9837999	Mitochondrial protein degradation	IEA	Drosophila melanogaster
-FBpp0086694	R-DME-9865881	https://reactome.org/PathwayBrowser/#/R-DME-9865881	Complex III assembly	IEA	Drosophila melanogaster
 FBpp0087084	R-DME-163841	https://reactome.org/PathwayBrowser/#/R-DME-163841	Gamma carboxylation, hypusinylation, hydroxylation, and arylsulfatase activation	IEA	Drosophila melanogaster
 FBpp0087084	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
 FBpp0087084	R-DME-597592	https://reactome.org/PathwayBrowser/#/R-DME-597592	Post-translational protein modification	IEA	Drosophila melanogaster
@@ -11940,6 +11734,16 @@ FBpp0100125	R-DME-9933946	https://reactome.org/PathwayBrowser/#/R-DME-9933946	Fo
 FBpp0100125	R-DME-9933947	https://reactome.org/PathwayBrowser/#/R-DME-9933947	Formation of the non-canonical BAF (ncBAF) complex	IEA	Drosophila melanogaster
 FBpp0100125	R-DME-9934037	https://reactome.org/PathwayBrowser/#/R-DME-9934037	Formation of neuronal progenitor and neuronal BAF (npBAF and nBAF)	IEA	Drosophila melanogaster
 FBpp0100125	R-DME-9958825	https://reactome.org/PathwayBrowser/#/R-DME-9958825	Activation of STAT3 by cadherin engagement	IEA	Drosophila melanogaster
+FBpp0110410	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
+FBpp0110410	R-DME-2470946	https://reactome.org/PathwayBrowser/#/R-DME-2470946	Cohesin Loading onto Chromatin	IEA	Drosophila melanogaster
+FBpp0110410	R-DME-68884	https://reactome.org/PathwayBrowser/#/R-DME-68884	Mitotic Telophase/Cytokinesis	IEA	Drosophila melanogaster
+FBpp0110410	R-DME-68886	https://reactome.org/PathwayBrowser/#/R-DME-68886	M Phase	IEA	Drosophila melanogaster
+FBpp0110410	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
+FBpp0110411	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
+FBpp0110411	R-DME-2470946	https://reactome.org/PathwayBrowser/#/R-DME-2470946	Cohesin Loading onto Chromatin	IEA	Drosophila melanogaster
+FBpp0110411	R-DME-68884	https://reactome.org/PathwayBrowser/#/R-DME-68884	Mitotic Telophase/Cytokinesis	IEA	Drosophila melanogaster
+FBpp0110411	R-DME-68886	https://reactome.org/PathwayBrowser/#/R-DME-68886	M Phase	IEA	Drosophila melanogaster
+FBpp0110411	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
 FBpp0113035	R-DME-113501	https://reactome.org/PathwayBrowser/#/R-DME-113501	Inhibition of replication initiation of damaged DNA by RB1/E2F1	IEA	Drosophila melanogaster
 FBpp0113035	R-DME-113510	https://reactome.org/PathwayBrowser/#/R-DME-113510	E2F mediated regulation of DNA replication	IEA	Drosophila melanogaster
 FBpp0113035	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
@@ -12045,56 +11849,6 @@ FBpp0289609	R-DME-69601	https://reactome.org/PathwayBrowser/#/R-DME-69601	Ubiqui
 FBpp0289609	R-DME-69613	https://reactome.org/PathwayBrowser/#/R-DME-69613	p53-Independent G1/S DNA Damage Checkpoint	IEA	Drosophila melanogaster
 FBpp0289609	R-DME-69615	https://reactome.org/PathwayBrowser/#/R-DME-69615	G1/S DNA Damage Checkpoints	IEA	Drosophila melanogaster
 FBpp0289609	R-DME-69620	https://reactome.org/PathwayBrowser/#/R-DME-69620	Cell Cycle Checkpoints	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-1266738	https://reactome.org/PathwayBrowser/#/R-DME-1266738	Developmental Biology	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-1538133	https://reactome.org/PathwayBrowser/#/R-DME-1538133	G0 and Early G1	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-174143	https://reactome.org/PathwayBrowser/#/R-DME-174143	APC/C-mediated degradation of cell cycle proteins	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-176187	https://reactome.org/PathwayBrowser/#/R-DME-176187	Activation of ATR in response to replication stress	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-176408	https://reactome.org/PathwayBrowser/#/R-DME-176408	Regulation of APC/C activators between G1/S and early anaphase	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-187577	https://reactome.org/PathwayBrowser/#/R-DME-187577	SCF(Skp2)-mediated degradation of p27/p21	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-212436	https://reactome.org/PathwayBrowser/#/R-DME-212436	Generic Transcription Pathway	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-2262752	https://reactome.org/PathwayBrowser/#/R-DME-2262752	Cellular responses to stress	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-2559582	https://reactome.org/PathwayBrowser/#/R-DME-2559582	Senescence-Associated Secretory Phenotype (SASP)	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-2559583	https://reactome.org/PathwayBrowser/#/R-DME-2559583	Cellular Senescence	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-2559586	https://reactome.org/PathwayBrowser/#/R-DME-2559586	DNA Damage/Telomere Stress Induced Senescence	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-3700989	https://reactome.org/PathwayBrowser/#/R-DME-3700989	Transcriptional Regulation by TP53	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-453274	https://reactome.org/PathwayBrowser/#/R-DME-453274	Mitotic G2-G2/M phases	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-453276	https://reactome.org/PathwayBrowser/#/R-DME-453276	Regulation of mitotic cell cycle	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-453279	https://reactome.org/PathwayBrowser/#/R-DME-453279	Mitotic G1 phase and G1/S transition	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-5633007	https://reactome.org/PathwayBrowser/#/R-DME-5633007	Regulation of TP53 Activity	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-5693532	https://reactome.org/PathwayBrowser/#/R-DME-5693532	DNA Double-Strand Break Repair	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-5693538	https://reactome.org/PathwayBrowser/#/R-DME-5693538	Homology Directed Repair	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-5693567	https://reactome.org/PathwayBrowser/#/R-DME-5693567	HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-5693607	https://reactome.org/PathwayBrowser/#/R-DME-5693607	Processing of DNA double-strand break ends	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-6791312	https://reactome.org/PathwayBrowser/#/R-DME-6791312	TP53 Regulates Transcription of Cell Cycle Genes	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-6804116	https://reactome.org/PathwayBrowser/#/R-DME-6804116	TP53 Regulates Transcription of Genes Involved in G1 Cell Cycle Arrest	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-6804756	https://reactome.org/PathwayBrowser/#/R-DME-6804756	Regulation of TP53 Activity through Phosphorylation	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-68911	https://reactome.org/PathwayBrowser/#/R-DME-68911	G2 Phase	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-68949	https://reactome.org/PathwayBrowser/#/R-DME-68949	Orc1 removal from chromatin	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-68962	https://reactome.org/PathwayBrowser/#/R-DME-68962	Activation of the pre-replicative complex	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69002	https://reactome.org/PathwayBrowser/#/R-DME-69002	DNA Replication Pre-Initiation	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69017	https://reactome.org/PathwayBrowser/#/R-DME-69017	CDK-mediated phosphorylation and removal of Cdc6	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69052	https://reactome.org/PathwayBrowser/#/R-DME-69052	Switching of origins to a post-replicative state	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69200	https://reactome.org/PathwayBrowser/#/R-DME-69200	Phosphorylation of proteins involved in G1/S transition by active Cyclin E:Cdk2 complexes	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69202	https://reactome.org/PathwayBrowser/#/R-DME-69202	Cyclin E associated events during G1/S transition 	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69206	https://reactome.org/PathwayBrowser/#/R-DME-69206	G1/S Transition	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69231	https://reactome.org/PathwayBrowser/#/R-DME-69231	Cyclin D associated events in G1	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69236	https://reactome.org/PathwayBrowser/#/R-DME-69236	G1 Phase	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69239	https://reactome.org/PathwayBrowser/#/R-DME-69239	Synthesis of DNA	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69242	https://reactome.org/PathwayBrowser/#/R-DME-69242	S Phase	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69306	https://reactome.org/PathwayBrowser/#/R-DME-69306	DNA Replication	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69481	https://reactome.org/PathwayBrowser/#/R-DME-69481	G2/M Checkpoints	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69563	https://reactome.org/PathwayBrowser/#/R-DME-69563	p53-Dependent G1 DNA Damage Response	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69580	https://reactome.org/PathwayBrowser/#/R-DME-69580	p53-Dependent G1/S DNA damage checkpoint	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69615	https://reactome.org/PathwayBrowser/#/R-DME-69615	G1/S DNA Damage Checkpoints	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69620	https://reactome.org/PathwayBrowser/#/R-DME-69620	Cell Cycle Checkpoints	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-69656	https://reactome.org/PathwayBrowser/#/R-DME-69656	Cyclin A:Cdk2-associated events at S phase entry	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-73857	https://reactome.org/PathwayBrowser/#/R-DME-73857	RNA Polymerase II Transcription	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-73894	https://reactome.org/PathwayBrowser/#/R-DME-73894	DNA Repair	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-74160	https://reactome.org/PathwayBrowser/#/R-DME-74160	Gene expression (Transcription)	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-8953897	https://reactome.org/PathwayBrowser/#/R-DME-8953897	Cellular responses to stimuli	IEA	Drosophila melanogaster
-FBpp0289675	R-DME-9616222	https://reactome.org/PathwayBrowser/#/R-DME-9616222	Transcriptional regulation of granulopoiesis	IEA	Drosophila melanogaster
 FBpp0290052	R-DME-156827	https://reactome.org/PathwayBrowser/#/R-DME-156827	L13a-mediated translational silencing of Ceruloplasmin expression	IEA	Drosophila melanogaster
 FBpp0290052	R-DME-1799339	https://reactome.org/PathwayBrowser/#/R-DME-1799339	SRP-dependent cotranslational protein targeting to membrane	IEA	Drosophila melanogaster
 FBpp0290052	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
@@ -13308,17 +13062,6 @@ FBpp0308680	R-DME-70350	https://reactome.org/PathwayBrowser/#/R-DME-70350	Fructo
 FBpp0308680	R-DME-71387	https://reactome.org/PathwayBrowser/#/R-DME-71387	Metabolism of carbohydrates and carbohydrate derivatives	IEA	Drosophila melanogaster
 FBpp0308680	R-DME-76002	https://reactome.org/PathwayBrowser/#/R-DME-76002	Platelet activation, signaling and aggregation	IEA	Drosophila melanogaster
 FBpp0308680	R-DME-76005	https://reactome.org/PathwayBrowser/#/R-DME-76005	Response to elevated platelet cytosolic Ca2+	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-1428517	https://reactome.org/PathwayBrowser/#/R-DME-1428517	Aerobic respiration and respiratory electron transport	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-2262752	https://reactome.org/PathwayBrowser/#/R-DME-2262752	Cellular responses to stress	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-3371453	https://reactome.org/PathwayBrowser/#/R-DME-3371453	Regulation of HSF1-mediated heat shock response	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-3371556	https://reactome.org/PathwayBrowser/#/R-DME-3371556	Cellular response to heat stress	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-611105	https://reactome.org/PathwayBrowser/#/R-DME-611105	Respiratory electron transport	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-6799198	https://reactome.org/PathwayBrowser/#/R-DME-6799198	Complex I biogenesis	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-8953897	https://reactome.org/PathwayBrowser/#/R-DME-8953897	Cellular responses to stimuli	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-9837999	https://reactome.org/PathwayBrowser/#/R-DME-9837999	Mitochondrial protein degradation	IEA	Drosophila melanogaster
-FBpp0308990	R-DME-9865881	https://reactome.org/PathwayBrowser/#/R-DME-9865881	Complex III assembly	IEA	Drosophila melanogaster
 FBpp0309135	R-DME-156827	https://reactome.org/PathwayBrowser/#/R-DME-156827	L13a-mediated translational silencing of Ceruloplasmin expression	IEA	Drosophila melanogaster
 FBpp0309135	R-DME-1799339	https://reactome.org/PathwayBrowser/#/R-DME-1799339	SRP-dependent cotranslational protein targeting to membrane	IEA	Drosophila melanogaster
 FBpp0309135	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
@@ -14191,29 +13934,6 @@ FBtr0070290	R-DME-975957	https://reactome.org/PathwayBrowser/#/R-DME-975957	Nons
 FBtr0070290	R-DME-9948299	https://reactome.org/PathwayBrowser/#/R-DME-9948299	Ribosome-associated quality control	IEA	Drosophila melanogaster
 FBtr0070290	R-DME-9954714	https://reactome.org/PathwayBrowser/#/R-DME-9954714	PELO:HBS1L and ABCE1 dissociate a ribosome on a non-stop mRNA	IEA	Drosophila melanogaster
 FBtr0070290	R-DME-9954716	https://reactome.org/PathwayBrowser/#/R-DME-9954716	ZNF598 and the Ribosome-associated Quality Trigger (RQT) complex dissociate a ribosome stalled on a no-go mRNA	IEA	Drosophila melanogaster
-FBtr0070311	R-DME-162582	https://reactome.org/PathwayBrowser/#/R-DME-162582	Signal Transduction	IEA	Drosophila melanogaster
-FBtr0070311	R-DME-195721	https://reactome.org/PathwayBrowser/#/R-DME-195721	Signaling by WNT	IEA	Drosophila melanogaster
-FBtr0070311	R-DME-3238698	https://reactome.org/PathwayBrowser/#/R-DME-3238698	WNT ligand biogenesis and trafficking	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-109582	https://reactome.org/PathwayBrowser/#/R-DME-109582	Hemostasis	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-112314	https://reactome.org/PathwayBrowser/#/R-DME-112314	Neurotransmitter receptors and postsynaptic signal transmission	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-112315	https://reactome.org/PathwayBrowser/#/R-DME-112315	Transmission across Chemical Synapses	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-112316	https://reactome.org/PathwayBrowser/#/R-DME-112316	Neuronal System	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-114608	https://reactome.org/PathwayBrowser/#/R-DME-114608	Platelet degranulation 	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-1500931	https://reactome.org/PathwayBrowser/#/R-DME-1500931	Cell-Cell communication	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-162582	https://reactome.org/PathwayBrowser/#/R-DME-162582	Signal Transduction	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-194315	https://reactome.org/PathwayBrowser/#/R-DME-194315	Signaling by Rho GTPases	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-438066	https://reactome.org/PathwayBrowser/#/R-DME-438066	Unblocking of NMDA receptors, glutamate binding and activation	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-442755	https://reactome.org/PathwayBrowser/#/R-DME-442755	Activation of NMDA receptors and postsynaptic events	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-446353	https://reactome.org/PathwayBrowser/#/R-DME-446353	Cell-extracellular matrix interactions	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-446388	https://reactome.org/PathwayBrowser/#/R-DME-446388	Regulation of cytoskeletal remodeling and cell spreading by IPP complex components	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-446728	https://reactome.org/PathwayBrowser/#/R-DME-446728	Cell junction organization	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-76002	https://reactome.org/PathwayBrowser/#/R-DME-76002	Platelet activation, signaling and aggregation	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-76005	https://reactome.org/PathwayBrowser/#/R-DME-76005	Response to elevated platelet cytosolic Ca2+	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-9012999	https://reactome.org/PathwayBrowser/#/R-DME-9012999	RHO GTPase cycle	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-9013418	https://reactome.org/PathwayBrowser/#/R-DME-9013418	RHOBTB2 GTPase cycle	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-9035034	https://reactome.org/PathwayBrowser/#/R-DME-9035034	RHOF GTPase cycle	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-9706574	https://reactome.org/PathwayBrowser/#/R-DME-9706574	RHOBTB GTPase Cycle	IEA	Drosophila melanogaster
-FBtr0070345	R-DME-9716542	https://reactome.org/PathwayBrowser/#/R-DME-9716542	Signaling by Rho GTPases, Miro GTPases and RHOBTB3	IEA	Drosophila melanogaster
 FBtr0070384	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
 FBtr0070384	R-DME-71336	https://reactome.org/PathwayBrowser/#/R-DME-71336	Pentose phosphate pathway	IEA	Drosophila melanogaster
 FBtr0070384	R-DME-71387	https://reactome.org/PathwayBrowser/#/R-DME-71387	Metabolism of carbohydrates and carbohydrate derivatives	IEA	Drosophila melanogaster
@@ -14479,21 +14199,18 @@ FBtr0071135	R-DME-975957	https://reactome.org/PathwayBrowser/#/R-DME-975957	Nons
 FBtr0071135	R-DME-9948299	https://reactome.org/PathwayBrowser/#/R-DME-9948299	Ribosome-associated quality control	IEA	Drosophila melanogaster
 FBtr0071135	R-DME-9954714	https://reactome.org/PathwayBrowser/#/R-DME-9954714	PELO:HBS1L and ABCE1 dissociate a ribosome on a non-stop mRNA	IEA	Drosophila melanogaster
 FBtr0071135	R-DME-9954716	https://reactome.org/PathwayBrowser/#/R-DME-9954716	ZNF598 and the Ribosome-associated Quality Trigger (RQT) complex dissociate a ribosome stalled on a no-go mRNA	IEA	Drosophila melanogaster
-FBtr0071168	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
-FBtr0071168	R-DME-15869	https://reactome.org/PathwayBrowser/#/R-DME-15869	Metabolism of nucleotides	IEA	Drosophila melanogaster
-FBtr0071168	R-DME-212436	https://reactome.org/PathwayBrowser/#/R-DME-212436	Generic Transcription Pathway	IEA	Drosophila melanogaster
-FBtr0071168	R-DME-2262752	https://reactome.org/PathwayBrowser/#/R-DME-2262752	Cellular responses to stress	IEA	Drosophila melanogaster
-FBtr0071168	R-DME-2408522	https://reactome.org/PathwayBrowser/#/R-DME-2408522	Selenoamino acid metabolism	IEA	Drosophila melanogaster
-FBtr0071168	R-DME-3299685	https://reactome.org/PathwayBrowser/#/R-DME-3299685	Detoxification of Reactive Oxygen Species	IEA	Drosophila melanogaster
-FBtr0071168	R-DME-3700989	https://reactome.org/PathwayBrowser/#/R-DME-3700989	Transcriptional Regulation by TP53	IEA	Drosophila melanogaster
-FBtr0071168	R-DME-499943	https://reactome.org/PathwayBrowser/#/R-DME-499943	Interconversion of nucleotide di- and triphosphates	IEA	Drosophila melanogaster
-FBtr0071168	R-DME-5263617	https://reactome.org/PathwayBrowser/#/R-DME-5263617	Metabolism of ingested MeSeO2H into MeSeH	IEA	Drosophila melanogaster
-FBtr0071168	R-DME-5628897	https://reactome.org/PathwayBrowser/#/R-DME-5628897	TP53 Regulates Metabolic Genes	IEA	Drosophila melanogaster
-FBtr0071168	R-DME-71291	https://reactome.org/PathwayBrowser/#/R-DME-71291	Metabolism of amino acids and derivatives	IEA	Drosophila melanogaster
-FBtr0071168	R-DME-73857	https://reactome.org/PathwayBrowser/#/R-DME-73857	RNA Polymerase II Transcription	IEA	Drosophila melanogaster
-FBtr0071168	R-DME-74160	https://reactome.org/PathwayBrowser/#/R-DME-74160	Gene expression (Transcription)	IEA	Drosophila melanogaster
-FBtr0071168	R-DME-8953897	https://reactome.org/PathwayBrowser/#/R-DME-8953897	Cellular responses to stimuli	IEA	Drosophila melanogaster
-FBtr0071168	R-DME-9711123	https://reactome.org/PathwayBrowser/#/R-DME-9711123	Cellular response to chemical stress	IEA	Drosophila melanogaster
+FBtr0071180	R-DME-1428517	https://reactome.org/PathwayBrowser/#/R-DME-1428517	Aerobic respiration and respiratory electron transport	IEA	Drosophila melanogaster
+FBtr0071180	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
+FBtr0071180	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
+FBtr0071180	R-DME-611105	https://reactome.org/PathwayBrowser/#/R-DME-611105	Respiratory electron transport	IEA	Drosophila melanogaster
+FBtr0071180	R-DME-6799198	https://reactome.org/PathwayBrowser/#/R-DME-6799198	Complex I biogenesis	IEA	Drosophila melanogaster
+FBtr0071180	R-DME-9837999	https://reactome.org/PathwayBrowser/#/R-DME-9837999	Mitochondrial protein degradation	IEA	Drosophila melanogaster
+FBtr0071181	R-DME-1428517	https://reactome.org/PathwayBrowser/#/R-DME-1428517	Aerobic respiration and respiratory electron transport	IEA	Drosophila melanogaster
+FBtr0071181	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
+FBtr0071181	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
+FBtr0071181	R-DME-611105	https://reactome.org/PathwayBrowser/#/R-DME-611105	Respiratory electron transport	IEA	Drosophila melanogaster
+FBtr0071181	R-DME-6799198	https://reactome.org/PathwayBrowser/#/R-DME-6799198	Complex I biogenesis	IEA	Drosophila melanogaster
+FBtr0071181	R-DME-9837999	https://reactome.org/PathwayBrowser/#/R-DME-9837999	Mitochondrial protein degradation	IEA	Drosophila melanogaster
 FBtr0071563	R-DME-1257604	https://reactome.org/PathwayBrowser/#/R-DME-1257604	PIP3 activates AKT signaling	IEA	Drosophila melanogaster
 FBtr0071563	R-DME-1266738	https://reactome.org/PathwayBrowser/#/R-DME-1266738	Developmental Biology	IEA	Drosophila melanogaster
 FBtr0071563	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
@@ -15942,6 +15659,12 @@ FBtr0074112	R-DME-70171	https://reactome.org/PathwayBrowser/#/R-DME-70171	Glycol
 FBtr0074112	R-DME-70263	https://reactome.org/PathwayBrowser/#/R-DME-70263	Gluconeogenesis	IEA	Drosophila melanogaster
 FBtr0074112	R-DME-70326	https://reactome.org/PathwayBrowser/#/R-DME-70326	Glucose metabolism	IEA	Drosophila melanogaster
 FBtr0074112	R-DME-71387	https://reactome.org/PathwayBrowser/#/R-DME-71387	Metabolism of carbohydrates and carbohydrate derivatives	IEA	Drosophila melanogaster
+FBtr0074176	R-DME-1428517	https://reactome.org/PathwayBrowser/#/R-DME-1428517	Aerobic respiration and respiratory electron transport	IEA	Drosophila melanogaster
+FBtr0074176	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
+FBtr0074176	R-DME-1592230	https://reactome.org/PathwayBrowser/#/R-DME-1592230	Mitochondrial biogenesis	IEA	Drosophila melanogaster
+FBtr0074176	R-DME-163210	https://reactome.org/PathwayBrowser/#/R-DME-163210	Formation of ATP by chemiosmotic coupling	IEA	Drosophila melanogaster
+FBtr0074176	R-DME-1852241	https://reactome.org/PathwayBrowser/#/R-DME-1852241	Organelle biogenesis and maintenance	IEA	Drosophila melanogaster
+FBtr0074176	R-DME-8949613	https://reactome.org/PathwayBrowser/#/R-DME-8949613	Cristae formation	IEA	Drosophila melanogaster
 FBtr0074311	R-DME-156827	https://reactome.org/PathwayBrowser/#/R-DME-156827	L13a-mediated translational silencing of Ceruloplasmin expression	IEA	Drosophila melanogaster
 FBtr0074311	R-DME-1799339	https://reactome.org/PathwayBrowser/#/R-DME-1799339	SRP-dependent cotranslational protein targeting to membrane	IEA	Drosophila melanogaster
 FBtr0074311	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
@@ -16214,27 +15937,6 @@ FBtr0076633	R-DME-9948299	https://reactome.org/PathwayBrowser/#/R-DME-9948299	Ri
 FBtr0076633	R-DME-9954709	https://reactome.org/PathwayBrowser/#/R-DME-9954709	Ribosome Quality Control (RQC) complex extracts and degrades nascent peptide	IEA	Drosophila melanogaster
 FBtr0076633	R-DME-9954714	https://reactome.org/PathwayBrowser/#/R-DME-9954714	PELO:HBS1L and ABCE1 dissociate a ribosome on a non-stop mRNA	IEA	Drosophila melanogaster
 FBtr0076633	R-DME-9954716	https://reactome.org/PathwayBrowser/#/R-DME-9954716	ZNF598 and the Ribosome-associated Quality Trigger (RQT) complex dissociate a ribosome stalled on a no-go mRNA	IEA	Drosophila melanogaster
-FBtr0077074	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
-FBtr0077074	R-DME-2555396	https://reactome.org/PathwayBrowser/#/R-DME-2555396	Mitotic Metaphase and Anaphase	IEA	Drosophila melanogaster
-FBtr0077074	R-DME-2995410	https://reactome.org/PathwayBrowser/#/R-DME-2995410	Nuclear Envelope (NE) Reassembly	IEA	Drosophila melanogaster
-FBtr0077074	R-DME-68882	https://reactome.org/PathwayBrowser/#/R-DME-68882	Mitotic Anaphase	IEA	Drosophila melanogaster
-FBtr0077074	R-DME-68886	https://reactome.org/PathwayBrowser/#/R-DME-68886	M Phase	IEA	Drosophila melanogaster
-FBtr0077074	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
-FBtr0077074	R-DME-9615933	https://reactome.org/PathwayBrowser/#/R-DME-9615933	Postmitotic nuclear pore complex (NPC) reformation	IEA	Drosophila melanogaster
-FBtr0077075	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
-FBtr0077075	R-DME-2555396	https://reactome.org/PathwayBrowser/#/R-DME-2555396	Mitotic Metaphase and Anaphase	IEA	Drosophila melanogaster
-FBtr0077075	R-DME-2995410	https://reactome.org/PathwayBrowser/#/R-DME-2995410	Nuclear Envelope (NE) Reassembly	IEA	Drosophila melanogaster
-FBtr0077075	R-DME-68882	https://reactome.org/PathwayBrowser/#/R-DME-68882	Mitotic Anaphase	IEA	Drosophila melanogaster
-FBtr0077075	R-DME-68886	https://reactome.org/PathwayBrowser/#/R-DME-68886	M Phase	IEA	Drosophila melanogaster
-FBtr0077075	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
-FBtr0077075	R-DME-9615933	https://reactome.org/PathwayBrowser/#/R-DME-9615933	Postmitotic nuclear pore complex (NPC) reformation	IEA	Drosophila melanogaster
-FBtr0077076	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
-FBtr0077076	R-DME-2555396	https://reactome.org/PathwayBrowser/#/R-DME-2555396	Mitotic Metaphase and Anaphase	IEA	Drosophila melanogaster
-FBtr0077076	R-DME-2995410	https://reactome.org/PathwayBrowser/#/R-DME-2995410	Nuclear Envelope (NE) Reassembly	IEA	Drosophila melanogaster
-FBtr0077076	R-DME-68882	https://reactome.org/PathwayBrowser/#/R-DME-68882	Mitotic Anaphase	IEA	Drosophila melanogaster
-FBtr0077076	R-DME-68886	https://reactome.org/PathwayBrowser/#/R-DME-68886	M Phase	IEA	Drosophila melanogaster
-FBtr0077076	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
-FBtr0077076	R-DME-9615933	https://reactome.org/PathwayBrowser/#/R-DME-9615933	Postmitotic nuclear pore complex (NPC) reformation	IEA	Drosophila melanogaster
 FBtr0077189	R-DME-1168372	https://reactome.org/PathwayBrowser/#/R-DME-1168372	Downstream signaling events of B Cell Receptor (BCR)	IEA	Drosophila melanogaster
 FBtr0077189	R-DME-1169091	https://reactome.org/PathwayBrowser/#/R-DME-1169091	Activation of NF-kappaB in B cells	IEA	Drosophila melanogaster
 FBtr0077189	R-DME-1234174	https://reactome.org/PathwayBrowser/#/R-DME-1234174	Cellular response to hypoxia	IEA	Drosophila melanogaster
@@ -16805,6 +16507,16 @@ FBtr0078481	R-DME-9948299	https://reactome.org/PathwayBrowser/#/R-DME-9948299	Ri
 FBtr0078481	R-DME-9954709	https://reactome.org/PathwayBrowser/#/R-DME-9954709	Ribosome Quality Control (RQC) complex extracts and degrades nascent peptide	IEA	Drosophila melanogaster
 FBtr0078481	R-DME-9954714	https://reactome.org/PathwayBrowser/#/R-DME-9954714	PELO:HBS1L and ABCE1 dissociate a ribosome on a non-stop mRNA	IEA	Drosophila melanogaster
 FBtr0078481	R-DME-9954716	https://reactome.org/PathwayBrowser/#/R-DME-9954716	ZNF598 and the Ribosome-associated Quality Trigger (RQT) complex dissociate a ribosome stalled on a no-go mRNA	IEA	Drosophila melanogaster
+FBtr0078751	R-DME-4839726	https://reactome.org/PathwayBrowser/#/R-DME-4839726	Chromatin organization	IEA	Drosophila melanogaster
+FBtr0078751	R-DME-72163	https://reactome.org/PathwayBrowser/#/R-DME-72163	mRNA Splicing - Major Pathway	IEA	Drosophila melanogaster
+FBtr0078751	R-DME-72172	https://reactome.org/PathwayBrowser/#/R-DME-72172	mRNA Splicing	IEA	Drosophila melanogaster
+FBtr0078751	R-DME-72187	https://reactome.org/PathwayBrowser/#/R-DME-72187	mRNA 3'-end processing	IEA	Drosophila melanogaster
+FBtr0078751	R-DME-72203	https://reactome.org/PathwayBrowser/#/R-DME-72203	Processing of Capped Intron-Containing Pre-mRNA	IEA	Drosophila melanogaster
+FBtr0078751	R-DME-8953854	https://reactome.org/PathwayBrowser/#/R-DME-8953854	Metabolism of RNA	IEA	Drosophila melanogaster
+FBtr0078751	R-DME-9770562	https://reactome.org/PathwayBrowser/#/R-DME-9770562	mRNA Polyadenylation	IEA	Drosophila melanogaster
+FBtr0078751	R-DME-9932444	https://reactome.org/PathwayBrowser/#/R-DME-9932444	ATP-dependent chromatin remodelers	IEA	Drosophila melanogaster
+FBtr0078751	R-DME-9937848	https://reactome.org/PathwayBrowser/#/R-DME-9937848	CHD chromatin remodelers	IEA	Drosophila melanogaster
+FBtr0078751	R-DME-9943411	https://reactome.org/PathwayBrowser/#/R-DME-9943411	CHD1 and CHD2 subfamily	IEA	Drosophila melanogaster
 FBtr0078787	R-DME-112382	https://reactome.org/PathwayBrowser/#/R-DME-112382	Formation of RNA Pol II elongation complex 	IEA	Drosophila melanogaster
 FBtr0078787	R-DME-113418	https://reactome.org/PathwayBrowser/#/R-DME-113418	Formation of the Early Elongation Complex	IEA	Drosophila melanogaster
 FBtr0078787	R-DME-162582	https://reactome.org/PathwayBrowser/#/R-DME-162582	Signal Transduction	IEA	Drosophila melanogaster
@@ -16848,35 +16560,6 @@ FBtr0078787	R-DME-8953854	https://reactome.org/PathwayBrowser/#/R-DME-8953854	Me
 FBtr0078787	R-DME-9006931	https://reactome.org/PathwayBrowser/#/R-DME-9006931	Signaling by Nuclear Receptors	IEA	Drosophila melanogaster
 FBtr0078787	R-DME-9018519	https://reactome.org/PathwayBrowser/#/R-DME-9018519	Estrogen-dependent gene expression	IEA	Drosophila melanogaster
 FBtr0078787	R-DME-9770562	https://reactome.org/PathwayBrowser/#/R-DME-9770562	mRNA Polyadenylation	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-110312	https://reactome.org/PathwayBrowser/#/R-DME-110312	Translesion synthesis by REV1	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-110313	https://reactome.org/PathwayBrowser/#/R-DME-110313	Translesion synthesis by Y family DNA polymerases bypasses lesions on DNA template	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-110314	https://reactome.org/PathwayBrowser/#/R-DME-110314	Recognition of DNA damage by PCNA-containing replication complex	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-110320	https://reactome.org/PathwayBrowser/#/R-DME-110320	Translesion Synthesis by POLH	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-110373	https://reactome.org/PathwayBrowser/#/R-DME-110373	Resolution of AP sites via the multiple-nucleotide patch replacement pathway	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5651801	https://reactome.org/PathwayBrowser/#/R-DME-5651801	PCNA-Dependent Long Patch Base Excision Repair	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5655862	https://reactome.org/PathwayBrowser/#/R-DME-5655862	Translesion synthesis by POLK	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5656121	https://reactome.org/PathwayBrowser/#/R-DME-5656121	Translesion synthesis by POLI	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5656169	https://reactome.org/PathwayBrowser/#/R-DME-5656169	Termination of translesion DNA synthesis	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5696397	https://reactome.org/PathwayBrowser/#/R-DME-5696397	Gap-filling DNA repair synthesis and ligation in GG-NER	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5696398	https://reactome.org/PathwayBrowser/#/R-DME-5696398	Nucleotide Excision Repair	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5696399	https://reactome.org/PathwayBrowser/#/R-DME-5696399	Global Genome Nucleotide Excision Repair (GG-NER)	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-5696400	https://reactome.org/PathwayBrowser/#/R-DME-5696400	Dual Incision in GG-NER	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-6781827	https://reactome.org/PathwayBrowser/#/R-DME-6781827	Transcription-Coupled Nucleotide Excision Repair (TC-NER)	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-6782135	https://reactome.org/PathwayBrowser/#/R-DME-6782135	Dual incision in TC-NER	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-6782210	https://reactome.org/PathwayBrowser/#/R-DME-6782210	Gap-filling DNA repair synthesis and ligation in TC-NER	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-69091	https://reactome.org/PathwayBrowser/#/R-DME-69091	Polymerase switching	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-69109	https://reactome.org/PathwayBrowser/#/R-DME-69109	Leading Strand Synthesis	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-69186	https://reactome.org/PathwayBrowser/#/R-DME-69186	Lagging Strand Synthesis	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-69190	https://reactome.org/PathwayBrowser/#/R-DME-69190	DNA strand elongation	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-69239	https://reactome.org/PathwayBrowser/#/R-DME-69239	Synthesis of DNA	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-69242	https://reactome.org/PathwayBrowser/#/R-DME-69242	S Phase	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-69306	https://reactome.org/PathwayBrowser/#/R-DME-69306	DNA Replication	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-73884	https://reactome.org/PathwayBrowser/#/R-DME-73884	Base Excision Repair	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-73893	https://reactome.org/PathwayBrowser/#/R-DME-73893	DNA Damage Bypass	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-73894	https://reactome.org/PathwayBrowser/#/R-DME-73894	DNA Repair	IEA	Drosophila melanogaster
-FBtr0078837	R-DME-73933	https://reactome.org/PathwayBrowser/#/R-DME-73933	Resolution of Abasic Sites (AP sites)	IEA	Drosophila melanogaster
 FBtr0079053	R-DME-156827	https://reactome.org/PathwayBrowser/#/R-DME-156827	L13a-mediated translational silencing of Ceruloplasmin expression	IEA	Drosophila melanogaster
 FBtr0079053	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
 FBtr0079053	R-DME-72613	https://reactome.org/PathwayBrowser/#/R-DME-72613	Eukaryotic Translation Initiation	IEA	Drosophila melanogaster
@@ -17363,23 +17046,6 @@ FBtr0080180	R-DME-6804756	https://reactome.org/PathwayBrowser/#/R-DME-6804756	Re
 FBtr0080180	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
 FBtr0080180	R-DME-73857	https://reactome.org/PathwayBrowser/#/R-DME-73857	RNA Polymerase II Transcription	IEA	Drosophila melanogaster
 FBtr0080180	R-DME-74160	https://reactome.org/PathwayBrowser/#/R-DME-74160	Gene expression (Transcription)	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-176187	https://reactome.org/PathwayBrowser/#/R-DME-176187	Activation of ATR in response to replication stress	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-453279	https://reactome.org/PathwayBrowser/#/R-DME-453279	Mitotic G1 phase and G1/S transition	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-68616	https://reactome.org/PathwayBrowser/#/R-DME-68616	Assembly of the ORC complex at the origin of replication	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-68689	https://reactome.org/PathwayBrowser/#/R-DME-68689	CDC6 association with the ORC:origin complex	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-68867	https://reactome.org/PathwayBrowser/#/R-DME-68867	Assembly of the pre-replicative complex	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-68949	https://reactome.org/PathwayBrowser/#/R-DME-68949	Orc1 removal from chromatin	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-68962	https://reactome.org/PathwayBrowser/#/R-DME-68962	Activation of the pre-replicative complex	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-69002	https://reactome.org/PathwayBrowser/#/R-DME-69002	DNA Replication Pre-Initiation	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-69052	https://reactome.org/PathwayBrowser/#/R-DME-69052	Switching of origins to a post-replicative state	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-69206	https://reactome.org/PathwayBrowser/#/R-DME-69206	G1/S Transition	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-69239	https://reactome.org/PathwayBrowser/#/R-DME-69239	Synthesis of DNA	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-69242	https://reactome.org/PathwayBrowser/#/R-DME-69242	S Phase	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-69306	https://reactome.org/PathwayBrowser/#/R-DME-69306	DNA Replication	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-69481	https://reactome.org/PathwayBrowser/#/R-DME-69481	G2/M Checkpoints	IEA	Drosophila melanogaster
-FBtr0080543	R-DME-69620	https://reactome.org/PathwayBrowser/#/R-DME-69620	Cell Cycle Checkpoints	IEA	Drosophila melanogaster
 FBtr0080630	R-DME-5358508	https://reactome.org/PathwayBrowser/#/R-DME-5358508	Mismatch Repair	IEA	Drosophila melanogaster
 FBtr0080630	R-DME-5358565	https://reactome.org/PathwayBrowser/#/R-DME-5358565	Mismatch repair (MMR) directed by MSH2:MSH6 (MutSalpha)	IEA	Drosophila melanogaster
 FBtr0080630	R-DME-73894	https://reactome.org/PathwayBrowser/#/R-DME-73894	DNA Repair	IEA	Drosophila melanogaster
@@ -17779,6 +17445,19 @@ FBtr0083279	R-DME-72163	https://reactome.org/PathwayBrowser/#/R-DME-72163	mRNA S
 FBtr0083279	R-DME-72172	https://reactome.org/PathwayBrowser/#/R-DME-72172	mRNA Splicing	IEA	Drosophila melanogaster
 FBtr0083279	R-DME-72203	https://reactome.org/PathwayBrowser/#/R-DME-72203	Processing of Capped Intron-Containing Pre-mRNA	IEA	Drosophila melanogaster
 FBtr0083279	R-DME-8953854	https://reactome.org/PathwayBrowser/#/R-DME-8953854	Metabolism of RNA	IEA	Drosophila melanogaster
+FBtr0083292	R-DME-199991	https://reactome.org/PathwayBrowser/#/R-DME-199991	Membrane Trafficking	IEA	Drosophila melanogaster
+FBtr0083292	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
+FBtr0083292	R-DME-5653656	https://reactome.org/PathwayBrowser/#/R-DME-5653656	Vesicle-mediated transport	IEA	Drosophila melanogaster
+FBtr0083292	R-DME-5696394	https://reactome.org/PathwayBrowser/#/R-DME-5696394	DNA Damage Recognition in GG-NER	IEA	Drosophila melanogaster
+FBtr0083292	R-DME-5696398	https://reactome.org/PathwayBrowser/#/R-DME-5696398	Nucleotide Excision Repair	IEA	Drosophila melanogaster
+FBtr0083292	R-DME-5696399	https://reactome.org/PathwayBrowser/#/R-DME-5696399	Global Genome Nucleotide Excision Repair (GG-NER)	IEA	Drosophila melanogaster
+FBtr0083292	R-DME-597592	https://reactome.org/PathwayBrowser/#/R-DME-597592	Post-translational protein modification	IEA	Drosophila melanogaster
+FBtr0083292	R-DME-6781823	https://reactome.org/PathwayBrowser/#/R-DME-6781823	Formation of TC-NER Pre-Incision Complex	IEA	Drosophila melanogaster
+FBtr0083292	R-DME-6781827	https://reactome.org/PathwayBrowser/#/R-DME-6781827	Transcription-Coupled Nucleotide Excision Repair (TC-NER)	IEA	Drosophila melanogaster
+FBtr0083292	R-DME-73894	https://reactome.org/PathwayBrowser/#/R-DME-73894	DNA Repair	IEA	Drosophila melanogaster
+FBtr0083292	R-DME-8856825	https://reactome.org/PathwayBrowser/#/R-DME-8856825	Cargo recognition for clathrin-mediated endocytosis	IEA	Drosophila melanogaster
+FBtr0083292	R-DME-8856828	https://reactome.org/PathwayBrowser/#/R-DME-8856828	Clathrin-mediated endocytosis	IEA	Drosophila melanogaster
+FBtr0083292	R-DME-8951664	https://reactome.org/PathwayBrowser/#/R-DME-8951664	Neddylation	IEA	Drosophila melanogaster
 FBtr0083337	R-DME-390466	https://reactome.org/PathwayBrowser/#/R-DME-390466	Chaperonin-mediated protein folding	IEA	Drosophila melanogaster
 FBtr0083337	R-DME-390471	https://reactome.org/PathwayBrowser/#/R-DME-390471	Association of TriC/CCT with target proteins during biosynthesis	IEA	Drosophila melanogaster
 FBtr0083337	R-DME-391251	https://reactome.org/PathwayBrowser/#/R-DME-391251	Protein folding	IEA	Drosophila melanogaster
@@ -17809,106 +17488,6 @@ FBtr0083728	R-DME-1852241	https://reactome.org/PathwayBrowser/#/R-DME-1852241	Or
 FBtr0083728	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
 FBtr0083728	R-DME-8949613	https://reactome.org/PathwayBrowser/#/R-DME-8949613	Cristae formation	IEA	Drosophila melanogaster
 FBtr0083728	R-DME-9837999	https://reactome.org/PathwayBrowser/#/R-DME-9837999	Mitochondrial protein degradation	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-1266738	https://reactome.org/PathwayBrowser/#/R-DME-1266738	Developmental Biology	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-1538133	https://reactome.org/PathwayBrowser/#/R-DME-1538133	G0 and Early G1	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-174143	https://reactome.org/PathwayBrowser/#/R-DME-174143	APC/C-mediated degradation of cell cycle proteins	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-176187	https://reactome.org/PathwayBrowser/#/R-DME-176187	Activation of ATR in response to replication stress	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-176408	https://reactome.org/PathwayBrowser/#/R-DME-176408	Regulation of APC/C activators between G1/S and early anaphase	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-187577	https://reactome.org/PathwayBrowser/#/R-DME-187577	SCF(Skp2)-mediated degradation of p27/p21	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-212436	https://reactome.org/PathwayBrowser/#/R-DME-212436	Generic Transcription Pathway	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-2262752	https://reactome.org/PathwayBrowser/#/R-DME-2262752	Cellular responses to stress	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-2559582	https://reactome.org/PathwayBrowser/#/R-DME-2559582	Senescence-Associated Secretory Phenotype (SASP)	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-2559583	https://reactome.org/PathwayBrowser/#/R-DME-2559583	Cellular Senescence	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-2559586	https://reactome.org/PathwayBrowser/#/R-DME-2559586	DNA Damage/Telomere Stress Induced Senescence	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-3700989	https://reactome.org/PathwayBrowser/#/R-DME-3700989	Transcriptional Regulation by TP53	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-453274	https://reactome.org/PathwayBrowser/#/R-DME-453274	Mitotic G2-G2/M phases	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-453276	https://reactome.org/PathwayBrowser/#/R-DME-453276	Regulation of mitotic cell cycle	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-453279	https://reactome.org/PathwayBrowser/#/R-DME-453279	Mitotic G1 phase and G1/S transition	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-5633007	https://reactome.org/PathwayBrowser/#/R-DME-5633007	Regulation of TP53 Activity	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-5693532	https://reactome.org/PathwayBrowser/#/R-DME-5693532	DNA Double-Strand Break Repair	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-5693538	https://reactome.org/PathwayBrowser/#/R-DME-5693538	Homology Directed Repair	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-5693567	https://reactome.org/PathwayBrowser/#/R-DME-5693567	HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-5693607	https://reactome.org/PathwayBrowser/#/R-DME-5693607	Processing of DNA double-strand break ends	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-6791312	https://reactome.org/PathwayBrowser/#/R-DME-6791312	TP53 Regulates Transcription of Cell Cycle Genes	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-6804116	https://reactome.org/PathwayBrowser/#/R-DME-6804116	TP53 Regulates Transcription of Genes Involved in G1 Cell Cycle Arrest	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-6804756	https://reactome.org/PathwayBrowser/#/R-DME-6804756	Regulation of TP53 Activity through Phosphorylation	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-68911	https://reactome.org/PathwayBrowser/#/R-DME-68911	G2 Phase	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-68949	https://reactome.org/PathwayBrowser/#/R-DME-68949	Orc1 removal from chromatin	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-68962	https://reactome.org/PathwayBrowser/#/R-DME-68962	Activation of the pre-replicative complex	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69002	https://reactome.org/PathwayBrowser/#/R-DME-69002	DNA Replication Pre-Initiation	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69017	https://reactome.org/PathwayBrowser/#/R-DME-69017	CDK-mediated phosphorylation and removal of Cdc6	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69052	https://reactome.org/PathwayBrowser/#/R-DME-69052	Switching of origins to a post-replicative state	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69200	https://reactome.org/PathwayBrowser/#/R-DME-69200	Phosphorylation of proteins involved in G1/S transition by active Cyclin E:Cdk2 complexes	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69202	https://reactome.org/PathwayBrowser/#/R-DME-69202	Cyclin E associated events during G1/S transition 	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69206	https://reactome.org/PathwayBrowser/#/R-DME-69206	G1/S Transition	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69231	https://reactome.org/PathwayBrowser/#/R-DME-69231	Cyclin D associated events in G1	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69236	https://reactome.org/PathwayBrowser/#/R-DME-69236	G1 Phase	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69239	https://reactome.org/PathwayBrowser/#/R-DME-69239	Synthesis of DNA	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69242	https://reactome.org/PathwayBrowser/#/R-DME-69242	S Phase	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69306	https://reactome.org/PathwayBrowser/#/R-DME-69306	DNA Replication	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69481	https://reactome.org/PathwayBrowser/#/R-DME-69481	G2/M Checkpoints	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69563	https://reactome.org/PathwayBrowser/#/R-DME-69563	p53-Dependent G1 DNA Damage Response	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69580	https://reactome.org/PathwayBrowser/#/R-DME-69580	p53-Dependent G1/S DNA damage checkpoint	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69615	https://reactome.org/PathwayBrowser/#/R-DME-69615	G1/S DNA Damage Checkpoints	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69620	https://reactome.org/PathwayBrowser/#/R-DME-69620	Cell Cycle Checkpoints	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-69656	https://reactome.org/PathwayBrowser/#/R-DME-69656	Cyclin A:Cdk2-associated events at S phase entry	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-73857	https://reactome.org/PathwayBrowser/#/R-DME-73857	RNA Polymerase II Transcription	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-73894	https://reactome.org/PathwayBrowser/#/R-DME-73894	DNA Repair	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-74160	https://reactome.org/PathwayBrowser/#/R-DME-74160	Gene expression (Transcription)	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-8953897	https://reactome.org/PathwayBrowser/#/R-DME-8953897	Cellular responses to stimuli	IEA	Drosophila melanogaster
-FBtr0083921	R-DME-9616222	https://reactome.org/PathwayBrowser/#/R-DME-9616222	Transcriptional regulation of granulopoiesis	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-1266738	https://reactome.org/PathwayBrowser/#/R-DME-1266738	Developmental Biology	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-1538133	https://reactome.org/PathwayBrowser/#/R-DME-1538133	G0 and Early G1	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-174143	https://reactome.org/PathwayBrowser/#/R-DME-174143	APC/C-mediated degradation of cell cycle proteins	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-176187	https://reactome.org/PathwayBrowser/#/R-DME-176187	Activation of ATR in response to replication stress	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-176408	https://reactome.org/PathwayBrowser/#/R-DME-176408	Regulation of APC/C activators between G1/S and early anaphase	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-187577	https://reactome.org/PathwayBrowser/#/R-DME-187577	SCF(Skp2)-mediated degradation of p27/p21	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-212436	https://reactome.org/PathwayBrowser/#/R-DME-212436	Generic Transcription Pathway	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-2262752	https://reactome.org/PathwayBrowser/#/R-DME-2262752	Cellular responses to stress	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-2559582	https://reactome.org/PathwayBrowser/#/R-DME-2559582	Senescence-Associated Secretory Phenotype (SASP)	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-2559583	https://reactome.org/PathwayBrowser/#/R-DME-2559583	Cellular Senescence	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-2559586	https://reactome.org/PathwayBrowser/#/R-DME-2559586	DNA Damage/Telomere Stress Induced Senescence	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-3700989	https://reactome.org/PathwayBrowser/#/R-DME-3700989	Transcriptional Regulation by TP53	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-453274	https://reactome.org/PathwayBrowser/#/R-DME-453274	Mitotic G2-G2/M phases	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-453276	https://reactome.org/PathwayBrowser/#/R-DME-453276	Regulation of mitotic cell cycle	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-453279	https://reactome.org/PathwayBrowser/#/R-DME-453279	Mitotic G1 phase and G1/S transition	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-5633007	https://reactome.org/PathwayBrowser/#/R-DME-5633007	Regulation of TP53 Activity	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-5693532	https://reactome.org/PathwayBrowser/#/R-DME-5693532	DNA Double-Strand Break Repair	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-5693538	https://reactome.org/PathwayBrowser/#/R-DME-5693538	Homology Directed Repair	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-5693567	https://reactome.org/PathwayBrowser/#/R-DME-5693567	HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-5693607	https://reactome.org/PathwayBrowser/#/R-DME-5693607	Processing of DNA double-strand break ends	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-6791312	https://reactome.org/PathwayBrowser/#/R-DME-6791312	TP53 Regulates Transcription of Cell Cycle Genes	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-6804116	https://reactome.org/PathwayBrowser/#/R-DME-6804116	TP53 Regulates Transcription of Genes Involved in G1 Cell Cycle Arrest	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-6804756	https://reactome.org/PathwayBrowser/#/R-DME-6804756	Regulation of TP53 Activity through Phosphorylation	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-68911	https://reactome.org/PathwayBrowser/#/R-DME-68911	G2 Phase	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-68949	https://reactome.org/PathwayBrowser/#/R-DME-68949	Orc1 removal from chromatin	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-68962	https://reactome.org/PathwayBrowser/#/R-DME-68962	Activation of the pre-replicative complex	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69002	https://reactome.org/PathwayBrowser/#/R-DME-69002	DNA Replication Pre-Initiation	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69017	https://reactome.org/PathwayBrowser/#/R-DME-69017	CDK-mediated phosphorylation and removal of Cdc6	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69052	https://reactome.org/PathwayBrowser/#/R-DME-69052	Switching of origins to a post-replicative state	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69200	https://reactome.org/PathwayBrowser/#/R-DME-69200	Phosphorylation of proteins involved in G1/S transition by active Cyclin E:Cdk2 complexes	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69202	https://reactome.org/PathwayBrowser/#/R-DME-69202	Cyclin E associated events during G1/S transition 	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69206	https://reactome.org/PathwayBrowser/#/R-DME-69206	G1/S Transition	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69231	https://reactome.org/PathwayBrowser/#/R-DME-69231	Cyclin D associated events in G1	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69236	https://reactome.org/PathwayBrowser/#/R-DME-69236	G1 Phase	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69239	https://reactome.org/PathwayBrowser/#/R-DME-69239	Synthesis of DNA	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69242	https://reactome.org/PathwayBrowser/#/R-DME-69242	S Phase	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69306	https://reactome.org/PathwayBrowser/#/R-DME-69306	DNA Replication	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69481	https://reactome.org/PathwayBrowser/#/R-DME-69481	G2/M Checkpoints	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69563	https://reactome.org/PathwayBrowser/#/R-DME-69563	p53-Dependent G1 DNA Damage Response	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69580	https://reactome.org/PathwayBrowser/#/R-DME-69580	p53-Dependent G1/S DNA damage checkpoint	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69615	https://reactome.org/PathwayBrowser/#/R-DME-69615	G1/S DNA Damage Checkpoints	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69620	https://reactome.org/PathwayBrowser/#/R-DME-69620	Cell Cycle Checkpoints	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-69656	https://reactome.org/PathwayBrowser/#/R-DME-69656	Cyclin A:Cdk2-associated events at S phase entry	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-73857	https://reactome.org/PathwayBrowser/#/R-DME-73857	RNA Polymerase II Transcription	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-73894	https://reactome.org/PathwayBrowser/#/R-DME-73894	DNA Repair	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-74160	https://reactome.org/PathwayBrowser/#/R-DME-74160	Gene expression (Transcription)	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-8953897	https://reactome.org/PathwayBrowser/#/R-DME-8953897	Cellular responses to stimuli	IEA	Drosophila melanogaster
-FBtr0083922	R-DME-9616222	https://reactome.org/PathwayBrowser/#/R-DME-9616222	Transcriptional regulation of granulopoiesis	IEA	Drosophila melanogaster
 FBtr0083964	R-DME-156827	https://reactome.org/PathwayBrowser/#/R-DME-156827	L13a-mediated translational silencing of Ceruloplasmin expression	IEA	Drosophila melanogaster
 FBtr0083964	R-DME-1799339	https://reactome.org/PathwayBrowser/#/R-DME-1799339	SRP-dependent cotranslational protein targeting to membrane	IEA	Drosophila melanogaster
 FBtr0083964	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
@@ -18471,17 +18050,6 @@ FBtr0087511	R-DME-73772	https://reactome.org/PathwayBrowser/#/R-DME-73772	RNA Po
 FBtr0087511	R-DME-73854	https://reactome.org/PathwayBrowser/#/R-DME-73854	RNA Polymerase I Promoter Clearance	IEA	Drosophila melanogaster
 FBtr0087511	R-DME-73864	https://reactome.org/PathwayBrowser/#/R-DME-73864	RNA Polymerase I Transcription	IEA	Drosophila melanogaster
 FBtr0087511	R-DME-74160	https://reactome.org/PathwayBrowser/#/R-DME-74160	Gene expression (Transcription)	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-1428517	https://reactome.org/PathwayBrowser/#/R-DME-1428517	Aerobic respiration and respiratory electron transport	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-2262752	https://reactome.org/PathwayBrowser/#/R-DME-2262752	Cellular responses to stress	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-3371453	https://reactome.org/PathwayBrowser/#/R-DME-3371453	Regulation of HSF1-mediated heat shock response	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-3371556	https://reactome.org/PathwayBrowser/#/R-DME-3371556	Cellular response to heat stress	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-611105	https://reactome.org/PathwayBrowser/#/R-DME-611105	Respiratory electron transport	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-6799198	https://reactome.org/PathwayBrowser/#/R-DME-6799198	Complex I biogenesis	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-8953897	https://reactome.org/PathwayBrowser/#/R-DME-8953897	Cellular responses to stimuli	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-9837999	https://reactome.org/PathwayBrowser/#/R-DME-9837999	Mitochondrial protein degradation	IEA	Drosophila melanogaster
-FBtr0087568	R-DME-9865881	https://reactome.org/PathwayBrowser/#/R-DME-9865881	Complex III assembly	IEA	Drosophila melanogaster
 FBtr0087976	R-DME-163841	https://reactome.org/PathwayBrowser/#/R-DME-163841	Gamma carboxylation, hypusinylation, hydroxylation, and arylsulfatase activation	IEA	Drosophila melanogaster
 FBtr0087976	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
 FBtr0087976	R-DME-597592	https://reactome.org/PathwayBrowser/#/R-DME-597592	Post-translational protein modification	IEA	Drosophila melanogaster
@@ -19009,6 +18577,16 @@ FBtr0100663	R-DME-9933946	https://reactome.org/PathwayBrowser/#/R-DME-9933946	Fo
 FBtr0100663	R-DME-9933947	https://reactome.org/PathwayBrowser/#/R-DME-9933947	Formation of the non-canonical BAF (ncBAF) complex	IEA	Drosophila melanogaster
 FBtr0100663	R-DME-9934037	https://reactome.org/PathwayBrowser/#/R-DME-9934037	Formation of neuronal progenitor and neuronal BAF (npBAF and nBAF)	IEA	Drosophila melanogaster
 FBtr0100663	R-DME-9958825	https://reactome.org/PathwayBrowser/#/R-DME-9958825	Activation of STAT3 by cadherin engagement	IEA	Drosophila melanogaster
+FBtr0111118	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
+FBtr0111118	R-DME-2470946	https://reactome.org/PathwayBrowser/#/R-DME-2470946	Cohesin Loading onto Chromatin	IEA	Drosophila melanogaster
+FBtr0111118	R-DME-68884	https://reactome.org/PathwayBrowser/#/R-DME-68884	Mitotic Telophase/Cytokinesis	IEA	Drosophila melanogaster
+FBtr0111118	R-DME-68886	https://reactome.org/PathwayBrowser/#/R-DME-68886	M Phase	IEA	Drosophila melanogaster
+FBtr0111118	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
+FBtr0111119	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
+FBtr0111119	R-DME-2470946	https://reactome.org/PathwayBrowser/#/R-DME-2470946	Cohesin Loading onto Chromatin	IEA	Drosophila melanogaster
+FBtr0111119	R-DME-68884	https://reactome.org/PathwayBrowser/#/R-DME-68884	Mitotic Telophase/Cytokinesis	IEA	Drosophila melanogaster
+FBtr0111119	R-DME-68886	https://reactome.org/PathwayBrowser/#/R-DME-68886	M Phase	IEA	Drosophila melanogaster
+FBtr0111119	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
 FBtr0114543	R-DME-113501	https://reactome.org/PathwayBrowser/#/R-DME-113501	Inhibition of replication initiation of damaged DNA by RB1/E2F1	IEA	Drosophila melanogaster
 FBtr0114543	R-DME-113510	https://reactome.org/PathwayBrowser/#/R-DME-113510	E2F mediated regulation of DNA replication	IEA	Drosophila melanogaster
 FBtr0114543	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
@@ -19114,56 +18692,6 @@ FBtr0300380	R-DME-69601	https://reactome.org/PathwayBrowser/#/R-DME-69601	Ubiqui
 FBtr0300380	R-DME-69613	https://reactome.org/PathwayBrowser/#/R-DME-69613	p53-Independent G1/S DNA Damage Checkpoint	IEA	Drosophila melanogaster
 FBtr0300380	R-DME-69615	https://reactome.org/PathwayBrowser/#/R-DME-69615	G1/S DNA Damage Checkpoints	IEA	Drosophila melanogaster
 FBtr0300380	R-DME-69620	https://reactome.org/PathwayBrowser/#/R-DME-69620	Cell Cycle Checkpoints	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-1266738	https://reactome.org/PathwayBrowser/#/R-DME-1266738	Developmental Biology	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-1538133	https://reactome.org/PathwayBrowser/#/R-DME-1538133	G0 and Early G1	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-1640170	https://reactome.org/PathwayBrowser/#/R-DME-1640170	Cell Cycle	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-174143	https://reactome.org/PathwayBrowser/#/R-DME-174143	APC/C-mediated degradation of cell cycle proteins	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-176187	https://reactome.org/PathwayBrowser/#/R-DME-176187	Activation of ATR in response to replication stress	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-176408	https://reactome.org/PathwayBrowser/#/R-DME-176408	Regulation of APC/C activators between G1/S and early anaphase	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-187577	https://reactome.org/PathwayBrowser/#/R-DME-187577	SCF(Skp2)-mediated degradation of p27/p21	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-212436	https://reactome.org/PathwayBrowser/#/R-DME-212436	Generic Transcription Pathway	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-2262752	https://reactome.org/PathwayBrowser/#/R-DME-2262752	Cellular responses to stress	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-2559582	https://reactome.org/PathwayBrowser/#/R-DME-2559582	Senescence-Associated Secretory Phenotype (SASP)	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-2559583	https://reactome.org/PathwayBrowser/#/R-DME-2559583	Cellular Senescence	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-2559586	https://reactome.org/PathwayBrowser/#/R-DME-2559586	DNA Damage/Telomere Stress Induced Senescence	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-3700989	https://reactome.org/PathwayBrowser/#/R-DME-3700989	Transcriptional Regulation by TP53	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-453274	https://reactome.org/PathwayBrowser/#/R-DME-453274	Mitotic G2-G2/M phases	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-453276	https://reactome.org/PathwayBrowser/#/R-DME-453276	Regulation of mitotic cell cycle	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-453279	https://reactome.org/PathwayBrowser/#/R-DME-453279	Mitotic G1 phase and G1/S transition	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-5633007	https://reactome.org/PathwayBrowser/#/R-DME-5633007	Regulation of TP53 Activity	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-5693532	https://reactome.org/PathwayBrowser/#/R-DME-5693532	DNA Double-Strand Break Repair	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-5693538	https://reactome.org/PathwayBrowser/#/R-DME-5693538	Homology Directed Repair	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-5693567	https://reactome.org/PathwayBrowser/#/R-DME-5693567	HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA)	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-5693607	https://reactome.org/PathwayBrowser/#/R-DME-5693607	Processing of DNA double-strand break ends	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-6791312	https://reactome.org/PathwayBrowser/#/R-DME-6791312	TP53 Regulates Transcription of Cell Cycle Genes	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-6804116	https://reactome.org/PathwayBrowser/#/R-DME-6804116	TP53 Regulates Transcription of Genes Involved in G1 Cell Cycle Arrest	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-6804756	https://reactome.org/PathwayBrowser/#/R-DME-6804756	Regulation of TP53 Activity through Phosphorylation	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-68911	https://reactome.org/PathwayBrowser/#/R-DME-68911	G2 Phase	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-68949	https://reactome.org/PathwayBrowser/#/R-DME-68949	Orc1 removal from chromatin	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-68962	https://reactome.org/PathwayBrowser/#/R-DME-68962	Activation of the pre-replicative complex	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69002	https://reactome.org/PathwayBrowser/#/R-DME-69002	DNA Replication Pre-Initiation	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69017	https://reactome.org/PathwayBrowser/#/R-DME-69017	CDK-mediated phosphorylation and removal of Cdc6	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69052	https://reactome.org/PathwayBrowser/#/R-DME-69052	Switching of origins to a post-replicative state	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69200	https://reactome.org/PathwayBrowser/#/R-DME-69200	Phosphorylation of proteins involved in G1/S transition by active Cyclin E:Cdk2 complexes	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69202	https://reactome.org/PathwayBrowser/#/R-DME-69202	Cyclin E associated events during G1/S transition 	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69206	https://reactome.org/PathwayBrowser/#/R-DME-69206	G1/S Transition	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69231	https://reactome.org/PathwayBrowser/#/R-DME-69231	Cyclin D associated events in G1	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69236	https://reactome.org/PathwayBrowser/#/R-DME-69236	G1 Phase	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69239	https://reactome.org/PathwayBrowser/#/R-DME-69239	Synthesis of DNA	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69242	https://reactome.org/PathwayBrowser/#/R-DME-69242	S Phase	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69278	https://reactome.org/PathwayBrowser/#/R-DME-69278	Cell Cycle, Mitotic	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69306	https://reactome.org/PathwayBrowser/#/R-DME-69306	DNA Replication	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69481	https://reactome.org/PathwayBrowser/#/R-DME-69481	G2/M Checkpoints	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69563	https://reactome.org/PathwayBrowser/#/R-DME-69563	p53-Dependent G1 DNA Damage Response	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69580	https://reactome.org/PathwayBrowser/#/R-DME-69580	p53-Dependent G1/S DNA damage checkpoint	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69615	https://reactome.org/PathwayBrowser/#/R-DME-69615	G1/S DNA Damage Checkpoints	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69620	https://reactome.org/PathwayBrowser/#/R-DME-69620	Cell Cycle Checkpoints	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-69656	https://reactome.org/PathwayBrowser/#/R-DME-69656	Cyclin A:Cdk2-associated events at S phase entry	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-73857	https://reactome.org/PathwayBrowser/#/R-DME-73857	RNA Polymerase II Transcription	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-73894	https://reactome.org/PathwayBrowser/#/R-DME-73894	DNA Repair	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-74160	https://reactome.org/PathwayBrowser/#/R-DME-74160	Gene expression (Transcription)	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-8953897	https://reactome.org/PathwayBrowser/#/R-DME-8953897	Cellular responses to stimuli	IEA	Drosophila melanogaster
-FBtr0300447	R-DME-9616222	https://reactome.org/PathwayBrowser/#/R-DME-9616222	Transcriptional regulation of granulopoiesis	IEA	Drosophila melanogaster
 FBtr0300828	R-DME-156827	https://reactome.org/PathwayBrowser/#/R-DME-156827	L13a-mediated translational silencing of Ceruloplasmin expression	IEA	Drosophila melanogaster
 FBtr0300828	R-DME-1799339	https://reactome.org/PathwayBrowser/#/R-DME-1799339	SRP-dependent cotranslational protein targeting to membrane	IEA	Drosophila melanogaster
 FBtr0300828	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
@@ -20377,17 +19905,6 @@ FBtr0339614	R-DME-70350	https://reactome.org/PathwayBrowser/#/R-DME-70350	Fructo
 FBtr0339614	R-DME-71387	https://reactome.org/PathwayBrowser/#/R-DME-71387	Metabolism of carbohydrates and carbohydrate derivatives	IEA	Drosophila melanogaster
 FBtr0339614	R-DME-76002	https://reactome.org/PathwayBrowser/#/R-DME-76002	Platelet activation, signaling and aggregation	IEA	Drosophila melanogaster
 FBtr0339614	R-DME-76005	https://reactome.org/PathwayBrowser/#/R-DME-76005	Response to elevated platelet cytosolic Ca2+	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-1428517	https://reactome.org/PathwayBrowser/#/R-DME-1428517	Aerobic respiration and respiratory electron transport	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-1430728	https://reactome.org/PathwayBrowser/#/R-DME-1430728	Metabolism	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-2262752	https://reactome.org/PathwayBrowser/#/R-DME-2262752	Cellular responses to stress	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-3371453	https://reactome.org/PathwayBrowser/#/R-DME-3371453	Regulation of HSF1-mediated heat shock response	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-3371556	https://reactome.org/PathwayBrowser/#/R-DME-3371556	Cellular response to heat stress	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-611105	https://reactome.org/PathwayBrowser/#/R-DME-611105	Respiratory electron transport	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-6799198	https://reactome.org/PathwayBrowser/#/R-DME-6799198	Complex I biogenesis	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-8953897	https://reactome.org/PathwayBrowser/#/R-DME-8953897	Cellular responses to stimuli	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-9837999	https://reactome.org/PathwayBrowser/#/R-DME-9837999	Mitochondrial protein degradation	IEA	Drosophila melanogaster
-FBtr0339969	R-DME-9865881	https://reactome.org/PathwayBrowser/#/R-DME-9865881	Complex III assembly	IEA	Drosophila melanogaster
 FBtr0340149	R-DME-156827	https://reactome.org/PathwayBrowser/#/R-DME-156827	L13a-mediated translational silencing of Ceruloplasmin expression	IEA	Drosophila melanogaster
 FBtr0340149	R-DME-1799339	https://reactome.org/PathwayBrowser/#/R-DME-1799339	SRP-dependent cotranslational protein targeting to membrane	IEA	Drosophila melanogaster
 FBtr0340149	R-DME-392499	https://reactome.org/PathwayBrowser/#/R-DME-392499	Metabolism of proteins	IEA	Drosophila melanogaster

@@ -36,11 +36,14 @@ class Adapter:
             'dbxref_prefix': 'FLYBASE',
             'reactome_prefix': 'R-DME',
             'ncbi_gene_info_url': "https://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Invertebrates/Drosophila_melanogaster.gene_info.gz",
-            'features_data_url': "https://s3ftp.flybase.org/genomes/Drosophila_melanogaster/current/gtf/dmel-all-r6.67.gtf.gz",
+            # Pinned to the release folder, like the FlyBase links in the dmel data source
+            # config: releases/current/ only holds the newest release, so a versioned
+            # file name disappears from it at the next FlyBase release.
+            'features_data_url': "https://s3ftp.flybase.org/releases/FB2026_03/dmel_r6.69/gtf/dmel-all-r6.69.gtf.gz",
             'entrez_ensembl_cache_directory': 'aux_files/dmel/entrez_ensembl',
             'ensembl_uniprot_cache_directory': 'aux_files/dmel/ensembl_uniprot',
             'ensembl_uniprot_organism': 'DROME_7227',
-            'update_interval_hours': 4320,
+            'update_interval_hours': 2880,   # 120 days
             'eva_source_url': (
                 "https://ftp.ebi.ac.uk/pub/databases/eva/rs_releases/release_9"
                 "/by_species/drosophila_melanogaster/Release_6_plus_ISO1_MT/"
@@ -53,7 +56,7 @@ class Adapter:
             'dbxref_prefix': 'Ensembl',
             'reactome_prefix': 'R-HSA',
             'ncbi_gene_info_url': "https://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz",
-            'features_data_url': "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_49/gencode.v49.chr_patch_hapl_scaff.annotation.gtf.gz",
+            'features_data_url': "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_50/gencode.v50.chr_patch_hapl_scaff.annotation.gtf.gz",
             'entrez_ensembl_cache_directory': 'aux_files/hsa/entrez_ensembl',
             'ensembl_uniprot_cache_directory': 'aux_files/hsa/ensembl_uniprot',
             'ensembl_uniprot_organism': 'HUMAN_9606',

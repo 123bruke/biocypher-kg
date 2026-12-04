@@ -1,11 +1,10 @@
 R-HSA-5619084	ABC transporter disorders	Homo sapiens
 R-HSA-1369062	ABC transporters in lipid homeostasis	Homo sapiens
-R-HSA-382556	ABC-family protein mediated transport	Homo sapiens
+R-HSA-382556	ABC-family proteins mediated transport	Homo sapiens
 R-HSA-198323	AKT phosphorylates targets in the cytosol	Homo sapiens
 R-HSA-198693	AKT phosphorylates targets in the nucleus	Homo sapiens
 R-HSA-211163	AKT-mediated inactivation of FOXO1A	Homo sapiens
 R-HSA-9700645	ALK mutants bind TKIs	Homo sapiens
-R-HSA-9931269	AMPK-induced ERAD and lysosome mediated degradation of PD-L1(CD274)	Homo sapiens
 R-HSA-179409	APC-Cdc20 mediated degradation of Nek2A	Homo sapiens
 R-HSA-174143	APC/C-mediated degradation of cell cycle proteins	Homo sapiens
 R-HSA-174048	APC/C:Cdc20 mediated degradation of Cyclin B	Homo sapiens
@@ -20,7 +19,6 @@ R-HSA-380994	ATF4 activates genes in response to endoplasmic reticulum  stress	H
 R-HSA-381183	ATF6 (ATF6-alpha) activates chaperone genes	Homo sapiens
 R-HSA-381033	ATF6 (ATF6-alpha) activates chaperones	Homo sapiens
 R-HSA-8874177	ATF6B (ATF6-beta) activates chaperones	Homo sapiens
-R-HSA-9932444	ATP-dependent chromatin remodelers	Homo sapiens
 R-HSA-450408	AUF1 (hnRNP D0) binds and destabilizes mRNA	Homo sapiens
 R-HSA-8854518	AURKA Activation by TPX2	Homo sapiens
 R-HSA-2161522	Abacavir ADME	Homo sapiens
@@ -32,7 +30,6 @@ R-HSA-167242	Abortive elongation of HIV-1 transcript in the absence of Tat	Homo 
 R-HSA-264642	Acetylcholine Neurotransmitter Release Cycle	Homo sapiens
 R-HSA-181431	Acetylcholine binding and downstream events	Homo sapiens
 R-HSA-9667769	Acetylcholine inhibits contraction of outer hair cells	Homo sapiens
-R-HSA-9638737	Action of antimicrobials and antimicrobial resistance	Homo sapiens
 R-HSA-2122948	Activated NOTCH1 Transmits Signal to the Nucleus	Homo sapiens
 R-HSA-5625886	Activated PKN1 stimulates transcription of AR (androgen receptor) regulated genes KLK2 and KLK3	Homo sapiens
 R-HSA-2033519	Activated point mutants of FGFR2	Homo sapiens
@@ -40,7 +37,7 @@ R-HSA-9619483	Activation of AMPK downstream of NMDARs	Homo sapiens
 R-HSA-176814	Activation of APC/C and APC/C:Cdc20 mediated degradation of mitotic proteins	Homo sapiens
 R-HSA-176187	Activation of ATR in response to replication stress	Homo sapiens
 R-HSA-5619507	Activation of HOX genes during differentiation	Homo sapiens
-R-HSA-936964	Activation of IRF3, IRF7 mediated by TBK1, IKKε (IKBKE)	Homo sapiens
+R-HSA-936964	Activation of IRF3, IRF7 mediated by TBK1, IKBKE	Homo sapiens
 R-HSA-1592389	Activation of Matrix Metalloproteinases	Homo sapiens
 R-HSA-1169091	Activation of NF-kappaB in B cells	Homo sapiens
 R-HSA-2980767	Activation of NIMA Kinases NEK9, NEK6, NEK7	Homo sapiens
@@ -50,7 +47,6 @@ R-HSA-428540	Activation of RAC1	Homo sapiens
 R-HSA-9619229	Activation of RAC1 downstream of NMDARs	Homo sapiens
 R-HSA-1169092	Activation of RAS in B cells	Homo sapiens
 R-HSA-5635838	Activation of SMO	Homo sapiens
-R-HSA-9958825	Activation of STAT3 by cadherin engagement	Homo sapiens
 R-HSA-5617472	Activation of anterior HOX genes in hindbrain development during early embryogenesis	Homo sapiens
 R-HSA-2426168	Activation of gene expression by SREBF (SREBP)	Homo sapiens
 R-HSA-451326	Activation of kainate receptors upon glutamate binding	Homo sapiens
@@ -59,16 +55,14 @@ R-HSA-72662	Activation of the mRNA upon binding of the cap-binding complex and e
 R-HSA-68962	Activation of the pre-replicative complex	Homo sapiens
 R-HSA-1280218	Adaptive Immune System	Homo sapiens
 R-HSA-418990	Adherens junctions interactions	Homo sapiens
-R-HSA-9843745	Adipogenesis	Homo sapiens
 R-HSA-879415	Advanced glycosylation endproduct receptor signaling	Homo sapiens
-R-HSA-1428517	Aerobic respiration and respiratory electron transport	Homo sapiens
-R-HSA-9938027	Affinity selection of immunoglobulins	Homo sapiens
 R-HSA-5423646	Aflatoxin activation and detoxification	Homo sapiens
 R-HSA-9646399	Aggrephagy	Homo sapiens
 R-HSA-351143	Agmatine biosynthesis	Homo sapiens
 R-HSA-8964540	Alanine metabolism	Homo sapiens
 R-HSA-9730737	Alkylating DNA damage induced by chemotherapeutic drugs	Homo sapiens
 R-HSA-9645460	Alpha-protein kinase 1 signaling pathway	Homo sapiens
+R-HSA-9006821	Alternative Lengthening of Telomeres (ALT)	Homo sapiens
 R-HSA-140179	Amine Oxidase reactions	Homo sapiens
 R-HSA-9639288	Amino acids regulate mTORC1	Homo sapiens
 R-HSA-141444	Amplification  of signal from unattached  kinetochores via a MAD2  inhibitory signal	Homo sapiens
@@ -78,25 +72,25 @@ R-HSA-5620912	Anchoring of the basal body to the plasma membrane	Homo sapiens
 R-HSA-983170	Antigen Presentation: Folding, assembly and peptide loading of class I MHC	Homo sapiens
 R-HSA-983695	Antigen activates B Cell Receptor (BCR) leading to generation of second messengers	Homo sapiens
 R-HSA-1236975	Antigen processing-Cross presentation	Homo sapiens
-R-HSA-9912633	Antigen processing: Ub, ATP-independent proteasomal degradation	Homo sapiens
 R-HSA-983168	Antigen processing: Ubiquitination & Proteasome degradation	Homo sapiens
 R-HSA-9639775	Antimicrobial action and antimicrobial resistance in Mtb	Homo sapiens
-R-HSA-1169410	Antimicrobial mechanism of IFN-stimulated genes	Homo sapiens
 R-HSA-6803157	Antimicrobial peptides	Homo sapiens
+R-HSA-1169410	Antiviral mechanism by IFN-stimulated genes	Homo sapiens
 R-HSA-109581	Apoptosis	Homo sapiens
+R-HSA-140342	Apoptosis induced DNA fragmentation	Homo sapiens
+R-HSA-351906	Apoptotic cleavage of cell adhesion  proteins	Homo sapiens
+R-HSA-111465	Apoptotic cleavage of cellular proteins	Homo sapiens
 R-HSA-75153	Apoptotic execution phase	Homo sapiens
 R-HSA-445717	Aquaporin-mediated transport	Homo sapiens
+R-HSA-2142753	Arachidonic acid metabolism	Homo sapiens
 R-HSA-8937144	Aryl hydrocarbon receptor signalling	Homo sapiens
 R-HSA-446203	Asparagine N-linked glycosylation	Homo sapiens
 R-HSA-8963693	Aspartate and asparagine metabolism	Homo sapiens
 R-HSA-9749641	Aspirin ADME	Homo sapiens
 R-HSA-175474	Assembly Of The HIV Virion	Homo sapiens
-R-HSA-9918476	Assembly and Release of Dengue Virus Virions	Homo sapiens
 R-HSA-9609736	Assembly and cell surface presentation of NMDA receptors	Homo sapiens
 R-HSA-9820962	Assembly and release of respiratory syncytial virus (RSV) virions	Homo sapiens
 R-HSA-8963889	Assembly of active LPL and LIPC lipase complexes	Homo sapiens
-R-HSA-9975921	Assembly of the 9+0 primary cilium	Homo sapiens
-R-HSA-9975924	Assembly of the 9+2 motile cilia	Homo sapiens
 R-HSA-68616	Assembly of the ORC complex at the origin of replication	Homo sapiens
 R-HSA-68867	Assembly of the pre-replicative complex	Homo sapiens
 R-HSA-390471	Association of TriC/CCT with target proteins during biosynthesis	Homo sapiens
@@ -112,7 +106,7 @@ R-HSA-422475	Axon guidance	Homo sapiens
 R-HSA-9748787	Azathioprine ADME	Homo sapiens
 R-HSA-5250924	B-WICH complex positively regulates rRNA expression	Homo sapiens
 R-HSA-5620922	BBSome-mediated cargo-targeting to cilium	Homo sapiens
-R-HSA-1368108	BMAL1:CLOCK,NPAS2 activates circadian expression	Homo sapiens
+R-HSA-1368108	BMAL1:CLOCK,NPAS2 activates circadian gene expression	Homo sapiens
 R-HSA-9824439	Bacterial Infection Pathways	Homo sapiens
 R-HSA-73884	Base Excision Repair	Homo sapiens
 R-HSA-73929	Base-Excision Repair, AP Site Formation	Homo sapiens
@@ -122,13 +116,13 @@ R-HSA-196299	Beta-catenin phosphorylation cascade	Homo sapiens
 R-HSA-194068	Bile acid and bile salt metabolism	Homo sapiens
 R-HSA-2173782	Binding and Uptake of Ligands by Scavenger Receptors	Homo sapiens
 R-HSA-4411364	Binding of TCF/LEF:CTNNB1 to target gene promoters	Homo sapiens
-R-HSA-9931953	Biofilm formation	Homo sapiens
 R-HSA-211859	Biological oxidations	Homo sapiens
 R-HSA-9018678	Biosynthesis of specialized proresolving mediators (SPMs)	Homo sapiens
 R-HSA-446193	Biosynthesis of the N-glycan precursor (dolichol lipid-linked oligosaccharide, LLO) and transfer to a nascent protein	Homo sapiens
 R-HSA-9636467	Blockage of phagosome acidification	Homo sapiens
 R-HSA-9033658	Blood group systems biosynthesis	Homo sapiens
 R-HSA-70895	Branched-chain amino acid catabolism	Homo sapiens
+R-HSA-352238	Breakdown of the nuclear lamina	Homo sapiens
 R-HSA-162588	Budding and maturation of HIV virion	Homo sapiens
 R-HSA-450385	Butyrate Response Factor 1 (BRF1) binds and destabilizes mRNA	Homo sapiens
 R-HSA-8851680	Butyrophilin (BTN) family interactions	Homo sapiens
@@ -139,10 +133,6 @@ R-HSA-5690714	CD22 mediated BCR regulation	Homo sapiens
 R-HSA-9013148	CDC42 GTPase cycle	Homo sapiens
 R-HSA-68689	CDC6 association with the ORC:origin complex	Homo sapiens
 R-HSA-69017	CDK-mediated phosphorylation and removal of Cdc6	Homo sapiens
-R-HSA-9937848	CHD chromatin remodelers	Homo sapiens
-R-HSA-9943411	CHD1 and CHD2 subfamily	Homo sapiens
-R-HSA-9943965	CHD3, CHD4, CHD5 subfamily	Homo sapiens
-R-HSA-9943962	CHD6, CHD7, CHD8, CHD9 subfamily	Homo sapiens
 R-HSA-447041	CHL1 interactions	Homo sapiens
 R-HSA-5607763	CLEC7A (Dectin-1) induces NFAT activation	Homo sapiens
 R-HSA-5607764	CLEC7A (Dectin-1) signaling	Homo sapiens
@@ -157,7 +147,6 @@ R-HSA-442720	CREB1 phosphorylation through the activation of Adenylate Cyclase	H
 R-HSA-442729	CREB1 phosphorylation through the activation of CaMKII/CaMKK/CaMKIV cascasde	Homo sapiens
 R-HSA-8874211	CREB3 factors activate genes	Homo sapiens
 R-HSA-399956	CRMPs in Sema3A signaling	Homo sapiens
-R-HSA-1296052	Ca2+ activated K+ channels	Homo sapiens
 R-HSA-4086398	Ca2+ pathway	Homo sapiens
 R-HSA-2025928	Calcineurin activates NFAT	Homo sapiens
 R-HSA-901042	Calnexin/calreticulin cycle	Homo sapiens
@@ -168,8 +157,10 @@ R-HSA-9733709	Cardiogenesis	Homo sapiens
 R-HSA-5694530	Cargo concentration in the ER	Homo sapiens
 R-HSA-8856825	Cargo recognition for clathrin-mediated endocytosis	Homo sapiens
 R-HSA-5620920	Cargo trafficking to the periciliary membrane	Homo sapiens
+R-HSA-200425	Carnitine metabolism	Homo sapiens
 R-HSA-71262	Carnitine synthesis	Homo sapiens
 R-HSA-5357769	Caspase activation via extrinsic apoptotic signalling pathway	Homo sapiens
+R-HSA-264870	Caspase-mediated cleavage of cytoskeletal proteins	Homo sapiens
 R-HSA-174184	Cdc20:Phospho-APC/C mediated degradation of Cyclin A	Homo sapiens
 R-HSA-1640170	Cell Cycle	Homo sapiens
 R-HSA-69620	Cell Cycle Checkpoints	Homo sapiens
@@ -182,17 +173,16 @@ R-HSA-1500931	Cell-Cell communication	Homo sapiens
 R-HSA-421270	Cell-cell junction organization	Homo sapiens
 R-HSA-446353	Cell-extracellular matrix interactions	Homo sapiens
 R-HSA-2559583	Cellular Senescence	Homo sapiens
+R-HSA-189200	Cellular hexose transport	Homo sapiens
 R-HSA-9711123	Cellular response to chemical stress	Homo sapiens
 R-HSA-3371556	Cellular response to heat stress	Homo sapiens
 R-HSA-1234174	Cellular response to hypoxia	Homo sapiens
 R-HSA-9840373	Cellular response to mitochondrial stress	Homo sapiens
 R-HSA-9711097	Cellular response to starvation	Homo sapiens
-R-HSA-9855142	Cellular responses to mechanical stimuli	Homo sapiens
 R-HSA-8953897	Cellular responses to stimuli	Homo sapiens
 R-HSA-2262752	Cellular responses to stress	Homo sapiens
 R-HSA-380287	Centrosome maturation	Homo sapiens
 R-HSA-193681	Ceramide signalling	Homo sapiens
-R-HSA-9940465	ChAHP complex assembly	Homo sapiens
 R-HSA-9613829	Chaperone Mediated Autophagy	Homo sapiens
 R-HSA-390466	Chaperonin-mediated protein folding	Homo sapiens
 R-HSA-75035	Chk1/Chk2(Cds1) mediated inactivation of Cyclin B:Cdk1 complex	Homo sapiens
@@ -207,23 +197,17 @@ R-HSA-8964026	Chylomicron clearance	Homo sapiens
 R-HSA-8963901	Chylomicron remodeling	Homo sapiens
 R-HSA-5617833	Cilium Assembly	Homo sapiens
 R-HSA-9793528	Ciprofloxacin ADME	Homo sapiens
-R-HSA-9909396	Circadian clock	Homo sapiens
-R-HSA-71403	Citric acid cycle (TCA cycle)	Homo sapiens
+R-HSA-400253	Circadian Clock	Homo sapiens
 R-HSA-983169	Class I MHC mediated antigen processing & presentation	Homo sapiens
 R-HSA-9603798	Class I peroxisomal membrane protein import	Homo sapiens
 R-HSA-8856828	Clathrin-mediated endocytosis	Homo sapiens
 R-HSA-110331	Cleavage of the damaged purine	Homo sapiens
 R-HSA-110329	Cleavage of the damaged pyrimidine 	Homo sapiens
-R-HSA-9927353	Co-inhibition by BTLA	Homo sapiens
-R-HSA-389513	Co-inhibition by CTLA4	Homo sapiens
-R-HSA-389948	Co-inhibition by PD-1	Homo sapiens
-R-HSA-389356	Co-stimulation by CD28	Homo sapiens
-R-HSA-9927354	Co-stimulation by ICOS	Homo sapiens
-R-HSA-9769740	Coagulation pathway	Homo sapiens
 R-HSA-2470946	Cohesin Loading onto Chromatin	Homo sapiens
 R-HSA-1442490	Collagen degradation	Homo sapiens
 R-HSA-1474290	Collagen formation	Homo sapiens
 R-HSA-166658	Complement cascade	Homo sapiens
+R-HSA-6799198	Complex I biogenesis	Homo sapiens
 R-HSA-2514853	Condensation of Prometaphase Chromosomes	Homo sapiens
 R-HSA-2299718	Condensation of Prophase Chromosomes	Homo sapiens
 R-HSA-5637810	Constitutive Signaling by EGFRvIII	Homo sapiens
@@ -235,6 +219,7 @@ R-HSA-9634285	Constitutive Signaling by Overexpressed ERBB2	Homo sapiens
 R-HSA-176407	Conversion from APC/C:Cdc20 to APC/C:Cdh1 in late anaphase	Homo sapiens
 R-HSA-6814122	Cooperation of PDCL (PhLP1) and TRiC/CCT in G-protein beta folding	Homo sapiens
 R-HSA-389958	Cooperation of Prefoldin and TriC/CCT  in actin and tubulin folding	Homo sapiens
+R-HSA-388841	Costimulation by the CD28 family	Homo sapiens
 R-HSA-71288	Creatine metabolism	Homo sapiens
 R-HSA-8949613	Cristae formation	Homo sapiens
 R-HSA-1236973	Cross-presentation of particulate exogenous antigens (phagosomes)	Homo sapiens
@@ -295,6 +280,9 @@ R-HSA-5619073	Defective GCK causes maturity-onset diabetes of the young 2 (MODY2
 R-HSA-9704331	Defective HDR through Homologous Recombination Repair (HRR) due to PALB2 loss of BRCA1 binding function	Homo sapiens
 R-HSA-9704646	Defective HDR through Homologous Recombination Repair (HRR) due to PALB2 loss of BRCA2/RAD51/RAD51C binding function	Homo sapiens
 R-HSA-5619056	Defective HK1 causes hexokinase deficiency (HK deficiency)	Homo sapiens
+R-HSA-9670621	Defective Inhibition of DNA Recombination at Telomere	Homo sapiens
+R-HSA-9670615	Defective Inhibition of DNA Recombination at Telomere Due to ATRX Mutations	Homo sapiens
+R-HSA-9670613	Defective Inhibition of DNA Recombination at Telomere Due to DAXX Mutations	Homo sapiens
 R-HSA-9734009	Defective Intrinsic Pathway for Apoptosis	Homo sapiens
 R-HSA-9645722	Defective Intrinsic Pathway for Apoptosis Due to p14ARF Loss of Function	Homo sapiens
 R-HSA-5619042	Defective RHAG causes regulator type Rh-null hemolytic anemia (RHN)	Homo sapiens
@@ -328,7 +316,8 @@ R-HSA-5619061	Defective SLC33A1 causes spastic paraplegia 42 (SPG42)	Homo sapien
 R-HSA-5619040	Defective SLC34A1 causes hypophosphatemic nephrolithiasis/osteoporosis 1 (NPHLOP1)	Homo sapiens
 R-HSA-5619045	Defective SLC34A2 causes pulmonary alveolar microlithiasis (PALM)	Homo sapiens
 R-HSA-5619097	Defective SLC34A3 causes Hereditary hypophosphatemic rickets with hypercalciuria (HHRH)	Homo sapiens
-R-HSA-5663020	Defective SLC35A1 in sialic acid metabolism causes congenital disorder of glycosylation 2F (CDG2F)	Homo sapiens
+R-HSA-5619037	Defective SLC35A1 causes congenital disorder of glycosylation 2F (CDG2F)	Homo sapiens
+R-HSA-5663020	Defective SLC35A1 causes congenital disorder of glycosylation 2F (CDG2F)	Homo sapiens
 R-HSA-5619072	Defective SLC35A2 causes congenital disorder of glycosylation 2M (CDG2M)	Homo sapiens
 R-HSA-5619083	Defective SLC35A3 causes arthrogryposis, mental retardation, and seizures (AMRS)	Homo sapiens
 R-HSA-5619078	Defective SLC35C1 causes congenital disorder of glycosylation 2C (CDG2C)	Homo sapiens
@@ -342,45 +331,38 @@ R-HSA-5619054	Defective SLC4A4 causes renal tubular acidosis, proximal, with ocu
 R-HSA-5656364	Defective SLC5A1 causes congenital glucose/galactose malabsorption (GGM)	Homo sapiens
 R-HSA-5658208	Defective SLC5A2 causes renal glucosuria (GLYS1)	Homo sapiens
 R-HSA-5619096	Defective SLC5A5 causes thyroid dyshormonogenesis 1 (TDH1)	Homo sapiens
-R-HSA-5619114	Defective SLC5A7 in the neurotransmitter release cycle causes distal hereditary motor neuronopathy 7A (HMN7A)	Homo sapiens
+R-HSA-5658471	Defective SLC5A7 causes distal hereditary motor neuronopathy 7A (HMN7A)	Homo sapiens
+R-HSA-5619114	Defective SLC5A7 causes distal hereditary motor neuronopathy 7A (HMN7A)	Homo sapiens
+R-HSA-5659729	Defective SLC6A18 may confer susceptibility to iminoglycinuria and/or hyperglycinuria	Homo sapiens
+R-HSA-5619079	Defective SLC6A18 may confer susceptibility to iminoglycinuria and/or hyperglycinuria	Homo sapiens
+R-HSA-5659735	Defective SLC6A19 causes Hartnup disorder (HND)	Homo sapiens
+R-HSA-5619044	Defective SLC6A19 causes Hartnup disorder (HND)	Homo sapiens
 R-HSA-5619109	Defective SLC6A2 causes orthostatic intolerance (OI)	Homo sapiens
+R-HSA-5619081	Defective SLC6A3 causes Parkinsonism-dystonia infantile (PKDYS)	Homo sapiens
+R-HSA-5660724	Defective SLC6A3 causes Parkinsonism-dystonia infantile (PKDYS)	Homo sapiens
 R-HSA-5619089	Defective SLC6A5 causes hyperekplexia 3 (HKPX3)	Homo sapiens
+R-HSA-5660862	Defective SLC7A7 causes lysinuric protein intolerance (LPI)	Homo sapiens
+R-HSA-5660883	Defective SLC7A9 causes cystinuria (CSNU)	Homo sapiens
 R-HSA-5619092	Defective SLC9A6 causes  X-linked, syndromic mental retardation,, Christianson type (MRXSCH)	Homo sapiens
 R-HSA-5619052	Defective SLC9A9 causes autism 16 (AUTS16)	Homo sapiens
 R-HSA-5619110	Defective SLCO1B1 causes hyperbilirubinemia, Rotor type (HBLRR)	Homo sapiens
 R-HSA-5619058	Defective SLCO1B3 causes hyperbilirubinemia, Rotor type (HBLRR)	Homo sapiens
 R-HSA-5619095	Defective SLCO2A1 causes primary, autosomal recessive hypertrophic osteoarthropathy 2 (PHOAR2)	Homo sapiens
 R-HSA-5619107	Defective TPR may confer susceptibility towards thyroid papillary carcinoma (TPC)	Homo sapiens
-R-HSA-5660862	Defective amino acid transport by SLC7A7 causes lysinuric protein intolerance (LPI)	Homo sapiens
-R-HSA-5660883	Defective amino acid transport by SLC7A9 causes cystinuria (CSNU)	Homo sapiens
 R-HSA-9661069	Defective binding of RB1 mutants to E2F1,(E2F2, E2F3)	Homo sapiens
 R-HSA-9701192	Defective homologous recombination repair (HRR) due to BRCA1 loss of function	Homo sapiens
 R-HSA-9701190	Defective homologous recombination repair (HRR) due to BRCA2 loss of function	Homo sapiens
 R-HSA-9701193	Defective homologous recombination repair (HRR) due to PALB2 loss of function	Homo sapiens
-R-HSA-5619081	Defective neurotransmitter clearance by SLC6A3 causes Parkinsonism-dystonia infantile (PKDYS)	Homo sapiens
 R-HSA-9710421	Defective pyroptosis	Homo sapiens
 R-HSA-9661070	Defective translocation of RB1 mutants to the nucleus	Homo sapiens
-R-HSA-5619037	Defective transport by SLC35A1 causes congenital disorder of glycosylation 2F (CDG2F)	Homo sapiens
-R-HSA-5658471	Defective transport by SLC5A7 causes distal hereditary motor neuronopathy 7A (HMN7A)	Homo sapiens
-R-HSA-5659735	Defective transport of amino acids by SLC6A19 causes Hartnup disorder (HND)	Homo sapiens
-R-HSA-5619044	Defective transport of neurotransmitters by SLC6A19 causes Hartnup disorder (HND)	Homo sapiens
-R-HSA-5660724	Defective transport of neurotransmitters by SLC6A3 causes Parkinsonism-dystonia infantile (PKDYS)	Homo sapiens
 R-HSA-3296482	Defects in vitamin and cofactor metabolism	Homo sapiens
 R-HSA-4641257	Degradation of AXIN	Homo sapiens
-R-HSA-9766229	Degradation of CDH1	Homo sapiens
-R-HSA-9932298	Degradation of CRY and PER proteins	Homo sapiens
 R-HSA-4641258	Degradation of DVL	Homo sapiens
 R-HSA-916853	Degradation of GABA	Homo sapiens
 R-HSA-5610780	Degradation of GLI1 by the proteasome	Homo sapiens
 R-HSA-5610783	Degradation of GLI2 by the proteasome	Homo sapiens
 R-HSA-195253	Degradation of beta-catenin by the destruction complex	Homo sapiens
 R-HSA-1474228	Degradation of the extracellular matrix	Homo sapiens
-R-HSA-9918485	Dengue Virus Attachment and Entry	Homo sapiens
-R-HSA-9918487	Dengue Virus Genome Translation and Replication	Homo sapiens
-R-HSA-9839923	Dengue Virus Infection	Homo sapiens
-R-HSA-9918481	Dengue Virus-Host Interactions	Homo sapiens
-R-HSA-9920588	Dengue virus activates/modulates innate and adaptive immune responses	Homo sapiens
-R-HSA-9920951	Dengue virus modulates apoptosis	Homo sapiens
 R-HSA-4419969	Depolymerization of the Nuclear Lamina	Homo sapiens
 R-HSA-606279	Deposition of new CENPA-containing nucleosomes at the centromere	Homo sapiens
 R-HSA-73927	Depurination	Homo sapiens
@@ -389,33 +371,16 @@ R-HSA-8862803	Deregulated CDK5 triggers multiple neurodegenerative pathways in A
 R-HSA-3299685	Detoxification of Reactive Oxygen Species	Homo sapiens
 R-HSA-5688426	Deubiquitination	Homo sapiens
 R-HSA-1266738	Developmental Biology	Homo sapiens
-R-HSA-9734767	Developmental Cell Lineages	Homo sapiens
-R-HSA-9820448	Developmental Cell Lineages of the Exocrine Pancreas	Homo sapiens
-R-HSA-9734779	Developmental Cell Lineages of the Integumentary System	Homo sapiens
-R-HSA-9927426	Developmental Lineage of Mammary Gland Alveolar Cells	Homo sapiens
-R-HSA-9927418	Developmental Lineage of Mammary Gland Luminal Epithelial Cells	Homo sapiens
-R-HSA-9927432	Developmental Lineage of Mammary Gland Myoepithelial Cells	Homo sapiens
-R-HSA-9938206	Developmental Lineage of Mammary Stem Cells	Homo sapiens
-R-HSA-9937080	Developmental Lineage of Multipotent Pancreatic Progenitor Cells	Homo sapiens
-R-HSA-9925561	Developmental Lineage of Pancreatic Acinar Cells	Homo sapiens
-R-HSA-9925563	Developmental Lineage of Pancreatic Ductal Cells	Homo sapiens
-R-HSA-9981148	Developmental Lineage of Pancreatic Endocrine Mid Progenitor Cells	Homo sapiens
-R-HSA-9924644	Developmental Lineages of the Mammary Gland	Homo sapiens
-R-HSA-9968734	Differentiation of Circulating Monocytes	Homo sapiens
-R-HSA-9725554	Differentiation of Keratinocytes in Interfollicular Epidermis in Mammalian Skin	Homo sapiens
-R-HSA-9945266	Differentiation of T cells	Homo sapiens
-R-HSA-9942503	Differentiation of naive CD4+ T cells to T helper 1 cells (Th1 cells)	Homo sapiens
-R-HSA-9976102	Differentiation of naive CD4+ T cells to T helper 2 cells (Th2 cells)	Homo sapiens
 R-HSA-4641262	Disassembly of the destruction complex and recruitment of AXIN to the membrane	Homo sapiens
 R-HSA-1643685	Disease	Homo sapiens
 R-HSA-5687613	Diseases associated with surfactant metabolism	Homo sapiens
+R-HSA-5602358	Diseases associated with the TLR signaling cascade	Homo sapiens
 R-HSA-9605308	Diseases of Base Excision Repair	Homo sapiens
 R-HSA-9675136	Diseases of DNA Double-Strand Break Repair	Homo sapiens
 R-HSA-9675135	Diseases of DNA repair	Homo sapiens
 R-HSA-5260271	Diseases of Immune System	Homo sapiens
 R-HSA-5423599	Diseases of Mismatch Repair (MMR)	Homo sapiens
 R-HSA-9673013	Diseases of Telomere Maintenance	Homo sapiens
-R-HSA-9865118	Diseases of branched-chain amino acid catabolism	Homo sapiens
 R-HSA-5663084	Diseases of carbohydrate metabolism	Homo sapiens
 R-HSA-9675132	Diseases of cellular response to stress	Homo sapiens
 R-HSA-3781865	Diseases of glycosylation	Homo sapiens
@@ -427,7 +392,6 @@ R-HSA-9735804	Diseases of nucleotide metabolism	Homo sapiens
 R-HSA-9645723	Diseases of programmed cell death	Homo sapiens
 R-HSA-5663202	Diseases of signal transduction by growth factor receptors and second messengers	Homo sapiens
 R-HSA-9675143	Diseases of the neuronal system	Homo sapiens
-R-HSA-9955698	Diseases of the urea cycle	Homo sapiens
 R-HSA-114516	Disinhibition of SNARE formation	Homo sapiens
 R-HSA-9675151	Disorders of Developmental Biology	Homo sapiens
 R-HSA-9697154	Disorders of Nervous System Development	Homo sapiens
@@ -483,13 +447,9 @@ R-HSA-1566948	Elastic fibre formation	Homo sapiens
 R-HSA-917729	Endosomal Sorting Complex Required For Transport (ESCRT)	Homo sapiens
 R-HSA-1236977	Endosomal/Vacuolar pathway	Homo sapiens
 R-HSA-380972	Energy dependent regulation of mTOR by LKB1-AMPK	Homo sapiens
-R-HSA-9956593	Enterobacterial factors antagonize host defense 	Homo sapiens
 R-HSA-168275	Entry of Influenza Virion into Host Cell via Endocytosis	Homo sapiens
 R-HSA-3928664	Ephrin signaling	Homo sapiens
-R-HSA-9917777	Epigenetic regulation by WDR5-containing histone modifying complexes	Homo sapiens
-R-HSA-9851695	Epigenetic regulation of adipogenesis genes by MLL3 and MLL4 complexes	Homo sapiens
 R-HSA-212165	Epigenetic regulation of gene expression	Homo sapiens
-R-HSA-9818564	Epigenetic regulation of gene expression by MLL3 and MLL4 complexes	Homo sapiens
 R-HSA-9758919	Epithelial-Mesenchymal Transition (EMT) during gastrulation	Homo sapiens
 R-HSA-9637679	Escape of Mtb from the phagocyte	Homo sapiens
 R-HSA-5657562	Essential fructosuria	Homo sapiens
@@ -504,8 +464,6 @@ R-HSA-72613	Eukaryotic Translation Initiation	Homo sapiens
 R-HSA-72764	Eukaryotic Translation Termination	Homo sapiens
 R-HSA-9833109	Evasion by RSV of host interferon responses	Homo sapiens
 R-HSA-168274	Export of Viral Ribonucleoproteins from Nucleus	Homo sapiens
-R-HSA-9931509	Expression of BMAL (ARNTL), CLOCK, and NPAS2	Homo sapiens
-R-HSA-9911233	Expression of NOTCH2NL genes	Homo sapiens
 R-HSA-180786	Extension of Telomeres	Homo sapiens
 R-HSA-9009391	Extra-nuclear estrogen signaling	Homo sapiens
 R-HSA-1474244	Extracellular matrix organization	Homo sapiens
@@ -533,17 +491,18 @@ R-HSA-9614085	FOXO-mediated transcription	Homo sapiens
 R-HSA-9617828	FOXO-mediated transcription of cell cycle genes	Homo sapiens
 R-HSA-9614657	FOXO-mediated transcription of cell death genes	Homo sapiens
 R-HSA-9615017	FOXO-mediated transcription of oxidative stress, metabolic and neuronal genes	Homo sapiens
-R-HSA-9970672	FXIIa activates plasma kallikrein-kinin system	Homo sapiens
 R-HSA-983231	Factors involved in megakaryocyte development and platelet production	Homo sapiens
 R-HSA-6783310	Fanconi Anemia Pathway	Homo sapiens
 R-HSA-75157	FasL/ CD95L signaling	Homo sapiens
 R-HSA-8978868	Fatty acid metabolism	Homo sapiens
+R-HSA-75105	Fatty acyl-CoA biosynthesis	Homo sapiens
 R-HSA-2454202	Fc epsilon receptor (FCERI) signaling	Homo sapiens
 R-HSA-2029480	Fcgamma receptor (FCGR) dependent phagocytosis	Homo sapiens
 R-HSA-1187000	Fertilization	Homo sapiens
 R-HSA-1566977	Fibronectin matrix formation	Homo sapiens
 R-HSA-390450	Folding of actin by CCT/TriC	Homo sapiens
 R-HSA-163210	Formation of ATP by chemiosmotic coupling	Homo sapiens
+R-HSA-140877	Formation of Fibrin Clot (Clotting Cascade)	Homo sapiens
 R-HSA-167152	Formation of HIV elongation complex in the absence of HIV Tat	Homo sapiens
 R-HSA-167200	Formation of HIV-1 elongation complex containing HIV-1 Tat	Homo sapiens
 R-HSA-5696395	Formation of Incision Complex in GG-NER	Homo sapiens
@@ -557,18 +516,12 @@ R-HSA-9796292	Formation of axial mesoderm	Homo sapiens
 R-HSA-9823730	Formation of definitive endoderm	Homo sapiens
 R-HSA-9761174	Formation of intermediate mesoderm	Homo sapiens
 R-HSA-9758920	Formation of lateral plate mesoderm	Homo sapiens
-R-HSA-9934037	Formation of neuronal progenitor and neuronal BAF (npBAF and nBAF)	Homo sapiens
 R-HSA-9793380	Formation of paraxial mesoderm	Homo sapiens
 R-HSA-2408499	Formation of selenosugars for excretion	Homo sapiens
 R-HSA-113418	Formation of the Early Elongation Complex	Homo sapiens
 R-HSA-167158	Formation of the HIV-1 Early Elongation Complex	Homo sapiens
 R-HSA-9823739	Formation of the anterior neural plate	Homo sapiens
 R-HSA-201722	Formation of the beta-catenin:TCF transactivating complex	Homo sapiens
-R-HSA-9933937	Formation of the canonical BAF (cBAF) complex	Homo sapiens
-R-HSA-9913351	Formation of the dystrophin-glycoprotein complex (DGC)	Homo sapiens
-R-HSA-9933946	Formation of the embryonic stem cell BAF (esBAF) complex	Homo sapiens
-R-HSA-9933947	Formation of the non-canonical BAF (ncBAF) complex	Homo sapiens
-R-HSA-9933939	Formation of the polybromo-BAF (pBAF) complex	Homo sapiens
 R-HSA-9832991	Formation of the posterior neural plate	Homo sapiens
 R-HSA-72695	Formation of the ternary complex, and subsequently, the 43S complex	Homo sapiens
 R-HSA-389960	Formation of tubulin folding intermediates by CCT/TriC	Homo sapiens
@@ -589,7 +542,6 @@ R-HSA-180292	GAB1 signalosome	Homo sapiens
 R-HSA-977443	GABA receptor activation	Homo sapiens
 R-HSA-888568	GABA synthesis	Homo sapiens
 R-HSA-888590	GABA synthesis, release, reuptake and degradation	Homo sapiens
-R-HSA-9953170	GBP-mediated host defense	Homo sapiens
 R-HSA-5635851	GLI proteins bind promoters of Hh responsive genes to promote transcription	Homo sapiens
 R-HSA-5610785	GLI3 is processed to GLI3R by the proteasome	Homo sapiens
 R-HSA-430116	GP1b-IX-V activation signalling	Homo sapiens
@@ -598,7 +550,6 @@ R-HSA-179812	GRB2 events in EGFR signaling	Homo sapiens
 R-HSA-1963640	GRB2 events in ERBB2 signaling	Homo sapiens
 R-HSA-1306955	GRB7 events in ERBB2 signaling	Homo sapiens
 R-HSA-9762114	GSK3B and BTRC:CUL1-mediated-degradation of NFE2L2	Homo sapiens
-R-HSA-9929356	GSK3B-mediated proteasomal degradation of PD-L1(CD274)	Homo sapiens
 R-HSA-72706	GTP hydrolysis and joining of the 60S ribosomal subunit	Homo sapiens
 R-HSA-70370	Galactose catabolism	Homo sapiens
 R-HSA-163841	Gamma carboxylation, hypusinylation, hydroxylation, and arylsulfatase activation	Homo sapiens
@@ -622,6 +573,7 @@ R-HSA-70326	Glucose metabolism	Homo sapiens
 R-HSA-210500	Glutamate Neurotransmitter Release Cycle	Homo sapiens
 R-HSA-8964539	Glutamate and glutamine metabolism	Homo sapiens
 R-HSA-399721	Glutamate binding, activation of AMPA receptors and synaptic plasticity	Homo sapiens
+R-HSA-6783984	Glycine degradation	Homo sapiens
 R-HSA-70221	Glycogen breakdown (glycogenolysis)	Homo sapiens
 R-HSA-8982491	Glycogen metabolism	Homo sapiens
 R-HSA-3858516	Glycogen storage disease type 0 (liver GYS2)	Homo sapiens
@@ -635,7 +587,6 @@ R-HSA-3229121	Glycogen storage diseases	Homo sapiens
 R-HSA-3322077	Glycogen synthesis	Homo sapiens
 R-HSA-70171	Glycolysis	Homo sapiens
 R-HSA-1630316	Glycosaminoglycan metabolism	Homo sapiens
-R-HSA-1971475	Glycosaminoglycan-protein linkage region biosynthesis	Homo sapiens
 R-HSA-9845576	Glycosphingolipid transport	Homo sapiens
 R-HSA-389661	Glyoxylate metabolism and glycine degradation	Homo sapiens
 R-HSA-432722	Golgi Associated Vesicle Biogenesis	Homo sapiens
@@ -646,7 +597,6 @@ R-HSA-3214847	HATs acetylate histones	Homo sapiens
 R-HSA-9609690	HCMV Early Events	Homo sapiens
 R-HSA-9609646	HCMV Infection	Homo sapiens
 R-HSA-9610379	HCMV Late Events	Homo sapiens
-R-HSA-1296061	HCN channels	Homo sapiens
 R-HSA-3214815	HDACs deacetylate histones	Homo sapiens
 R-HSA-8964011	HDL clearance	Homo sapiens
 R-HSA-8964058	HDL remodeling	Homo sapiens
@@ -678,27 +628,24 @@ R-HSA-5693579	Homologous DNA Pairing and Strand Exchange	Homo sapiens
 R-HSA-5693538	Homology Directed Repair	Homo sapiens
 R-HSA-162909	Host Interactions of HIV factors	Homo sapiens
 R-HSA-450520	HuR (ELAVL1) binds and stabilizes mRNA	Homo sapiens
-R-HSA-2160916	Hyaluronan degradation	Homo sapiens
+R-HSA-2142850	Hyaluronan biosynthesis and export	Homo sapiens
 R-HSA-2142845	Hyaluronan metabolism	Homo sapiens
+R-HSA-2160916	Hyaluronan uptake and degradation	Homo sapiens
 R-HSA-204626	Hypusine synthesis from eIF5A-lysine	Homo sapiens
-R-HSA-9684482	IFIT antiviral response	Homo sapiens
 R-HSA-9732724	IFNG signaling activates MAPKs	Homo sapiens
+R-HSA-5602636	IKBKB deficiency causes SCID	Homo sapiens
+R-HSA-5603027	IKBKG deficiency causes anhidrotic ectodermal dysplasia with immunodeficiency (EDA-ID) (via TLR)	Homo sapiens
 R-HSA-937041	IKK complex recruitment mediated by RIP1	Homo sapiens
-R-HSA-1855196	IP3 and IP4 transport between cytosol and nucleus	Homo sapiens
-R-HSA-1855229	IP6 and IP7 transport between cytosol and nucleus	Homo sapiens
-R-HSA-1855215	IPs transport between ER lumen and cytosol	Homo sapiens
-R-HSA-1855156	IPs transport between ER lumen and nucleus	Homo sapiens
-R-HSA-1855184	IPs transport between cytosol and ER lumen	Homo sapiens
-R-HSA-1855192	IPs transport between nucleus and ER lumen	Homo sapiens
-R-HSA-1855170	IPs transport between nucleus and cytosol	Homo sapiens
 R-HSA-937039	IRAK1 recruits IKK complex	Homo sapiens
 R-HSA-975144	IRAK1 recruits IKK complex upon TLR7/8 or 9 stimulation	Homo sapiens
 R-HSA-937042	IRAK2 mediated activation of TAK1 complex	Homo sapiens
 R-HSA-975163	IRAK2 mediated activation of TAK1 complex upon TLR7/8 or 9 stimulation	Homo sapiens
+R-HSA-5603041	IRAK4 deficiency (TLR2/4)	Homo sapiens
+R-HSA-5603037	IRAK4 deficiency (TLR5)	Homo sapiens
 R-HSA-381070	IRE1alpha activates chaperones	Homo sapiens
 R-HSA-1169408	ISG15 antiviral mechanism	Homo sapiens
+R-HSA-5603029	IkBA variant leads to EDA-ID	Homo sapiens
 R-HSA-168256	Immune System	Homo sapiens
-R-HSA-9938026	Immunoglobulin maturation	Homo sapiens
 R-HSA-198933	Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell	Homo sapiens
 R-HSA-9709603	Impaired BRCA2 binding to PALB2	Homo sapiens
 R-HSA-9709570	Impaired BRCA2 binding to RAD51	Homo sapiens
@@ -708,7 +655,6 @@ R-HSA-428543	Inactivation of CDC42 and RAC1	Homo sapiens
 R-HSA-9705462	Inactivation of CSF3 (G-CSF) signaling	Homo sapiens
 R-HSA-400508	Incretin synthesis, secretion, and inactivation	Homo sapiens
 R-HSA-9733458	Induction of Cell-Cell Fusion	Homo sapiens
-R-HSA-9640148	Infection with Enterobacteria	Homo sapiens
 R-HSA-9635486	Infection with Mycobacterium tuberculosis	Homo sapiens
 R-HSA-5663205	Infectious disease	Homo sapiens
 R-HSA-622312	Inflammasomes	Homo sapiens
@@ -719,7 +665,7 @@ R-HSA-9670095	Inhibition of DNA recombination at telomere	Homo sapiens
 R-HSA-168315	Inhibition of Host mRNA Processing and RNA Silencing	Homo sapiens
 R-HSA-168305	Inhibition of Interferon Synthesis	Homo sapiens
 R-HSA-169131	Inhibition of PKR	Homo sapiens
-R-HSA-165181	Inhibition of TSC complex formation by AKT (PKB)	Homo sapiens
+R-HSA-165181	Inhibition of TSC complex formation by PKB	Homo sapiens
 R-HSA-9635644	Inhibition of membrane repair	Homo sapiens
 R-HSA-9636249	Inhibition of nitric oxide production	Homo sapiens
 R-HSA-113501	Inhibition of replication initiation of damaged DNA by RB1/E2F1	Homo sapiens
@@ -737,11 +683,9 @@ R-HSA-216083	Integrin cell surface interactions	Homo sapiens
 R-HSA-354192	Integrin signaling	Homo sapiens
 R-HSA-445095	Interaction between L1 and Ankyrins	Homo sapiens
 R-HSA-8854521	Interaction between PHLDA1 and AURKA	Homo sapiens
-R-HSA-9940951	Interaction of NuRD complexes with transcription factors	Homo sapiens
 R-HSA-177243	Interactions of Rev with host cellular proteins	Homo sapiens
 R-HSA-176034	Interactions of Tat with host cellular proteins	Homo sapiens
 R-HSA-176033	Interactions of Vpr with host cellular proteins	Homo sapiens
-R-HSA-880009	Interconversion of 2-oxoglutarate and 2-hydroxyglutarate	Homo sapiens
 R-HSA-499943	Interconversion of nucleotide di- and triphosphates	Homo sapiens
 R-HSA-351200	Interconversion of polyamines	Homo sapiens
 R-HSA-913531	Interferon Signaling	Homo sapiens
@@ -778,9 +722,7 @@ R-HSA-9006925	Intracellular signaling by second messengers	Homo sapiens
 R-HSA-5620924	Intraflagellar transport	Homo sapiens
 R-HSA-109606	Intrinsic Pathway for Apoptosis	Homo sapiens
 R-HSA-8941237	Invadopodia formation	Homo sapiens
-R-HSA-1296065	Inwardly rectifying K+ channels	Homo sapiens
 R-HSA-983712	Ion channel transport	Homo sapiens
-R-HSA-5578775	Ion homeostasis	Homo sapiens
 R-HSA-936837	Ion transport by P-type ATPases	Homo sapiens
 R-HSA-917937	Iron uptake and transport	Homo sapiens
 R-HSA-450321	JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1	Homo sapiens
@@ -816,7 +758,6 @@ R-HSA-9613354	Lipophagy	Homo sapiens
 R-HSA-8876384	Listeria monocytogenes entry into host cells	Homo sapiens
 R-HSA-446343	Localization of the PINCH-ILK-PARVIN complex to focal adhesions	Homo sapiens
 R-HSA-9620244	Long-term potentiation	Homo sapiens
-R-HSA-9944971	Loss of Function of KMT2D in Kabuki Syndrome	Homo sapiens
 R-HSA-9723907	Loss of Function of TP53 in Cancer	Homo sapiens
 R-HSA-9022534	Loss of MECP2 binding ability to 5hmC-DNA	Homo sapiens
 R-HSA-9022538	Loss of MECP2 binding ability to 5mC-DNA	Homo sapiens
@@ -851,15 +792,11 @@ R-HSA-8875791	MET activates STAT3	Homo sapiens
 R-HSA-8875878	MET promotes cell motility	Homo sapiens
 R-HSA-8875656	MET receptor recycling	Homo sapiens
 R-HSA-2132295	MHC class II antigen presentation	Homo sapiens
-R-HSA-9856651	MITF-M-dependent gene expression	Homo sapiens
-R-HSA-9730414	MITF-M-regulated melanocyte development	Homo sapiens
-R-HSA-9841922	MLL4 and MLL3 complexes regulate expression of PPARG target genes in adipogenesis and hepatic steatosis	Homo sapiens
 R-HSA-165159	MTOR signalling	Homo sapiens
 R-HSA-1632852	Macroautophagy	Homo sapiens
 R-HSA-6791226	Major pathway of rRNA processing in the nucleolus and cytosol	Homo sapiens
 R-HSA-9636667	Manipulation of host energy metabolism	Homo sapiens
 R-HSA-9816359	Maternal to zygotic transition (MZT)	Homo sapiens
-R-HSA-9918432	Maturation of DENV proteins	Homo sapiens
 R-HSA-9828806	Maturation of hRSV A proteins	Homo sapiens
 R-HSA-9683610	Maturation of nucleoprotein	Homo sapiens
 R-HSA-9694631	Maturation of nucleoprotein	Homo sapiens
@@ -883,7 +820,7 @@ R-HSA-2022377	Metabolism of Angiotensinogen to Angiotensins	Homo sapiens
 R-HSA-8953854	Metabolism of RNA	Homo sapiens
 R-HSA-209776	Metabolism of amine-derived hormones	Homo sapiens
 R-HSA-71291	Metabolism of amino acids and derivatives	Homo sapiens
-R-HSA-71387	Metabolism of carbohydrates and carbohydrate derivatives	Homo sapiens
+R-HSA-71387	Metabolism of carbohydrates	Homo sapiens
 R-HSA-8978934	Metabolism of cofactors	Homo sapiens
 R-HSA-6806667	Metabolism of fat-soluble vitamins	Homo sapiens
 R-HSA-2408550	Metabolism of ingested H2SeO4 and H2SeO3 into H2Se	Homo sapiens
@@ -900,7 +837,6 @@ R-HSA-196071	Metabolism of steroid hormones	Homo sapiens
 R-HSA-8957322	Metabolism of steroids	Homo sapiens
 R-HSA-196854	Metabolism of vitamins and cofactors	Homo sapiens
 R-HSA-196849	Metabolism of water-soluble vitamins and cofactors	Homo sapiens
-R-HSA-9638482	Metal ion assimilation from the host	Homo sapiens
 R-HSA-5689901	Metalloprotease DUBs	Homo sapiens
 R-HSA-2408552	Methylation of MeSeH for excretion	Homo sapiens
 R-HSA-203927	MicroRNA (miRNA) biogenesis	Homo sapiens
@@ -911,20 +847,18 @@ R-HSA-5358508	Mismatch Repair	Homo sapiens
 R-HSA-5358606	Mismatch repair (MMR) directed by MSH2:MSH3 (MutSbeta)	Homo sapiens
 R-HSA-5358565	Mismatch repair (MMR) directed by MSH2:MSH6 (MutSalpha)	Homo sapiens
 R-HSA-1369007	Mitochondrial ABC transporters	Homo sapiens
+R-HSA-77289	Mitochondrial Fatty Acid Beta-Oxidation	Homo sapiens
 R-HSA-9836573	Mitochondrial RNA degradation	Homo sapiens
 R-HSA-166187	Mitochondrial Uncoupling	Homo sapiens
 R-HSA-1592230	Mitochondrial biogenesis	Homo sapiens
 R-HSA-8949215	Mitochondrial calcium ion transport	Homo sapiens
 R-HSA-1362409	Mitochondrial iron-sulfur cluster biogenesis	Homo sapiens
-R-HSA-9937008	Mitochondrial mRNA modification	Homo sapiens
 R-HSA-9837999	Mitochondrial protein degradation	Homo sapiens
 R-HSA-1268020	Mitochondrial protein import	Homo sapiens
-R-HSA-9937383	Mitochondrial ribosome-associated quality control	Homo sapiens
 R-HSA-5368287	Mitochondrial translation	Homo sapiens
 R-HSA-5389840	Mitochondrial translation elongation	Homo sapiens
 R-HSA-5368286	Mitochondrial translation initiation	Homo sapiens
 R-HSA-5419276	Mitochondrial translation termination	Homo sapiens
-R-HSA-9841251	Mitochondrial unfolded protein response (UPRmt)	Homo sapiens
 R-HSA-5205647	Mitophagy	Homo sapiens
 R-HSA-68882	Mitotic Anaphase	Homo sapiens
 R-HSA-453279	Mitotic G1 phase and G1/S transition	Homo sapiens
@@ -936,10 +870,11 @@ R-HSA-68875	Mitotic Prophase	Homo sapiens
 R-HSA-69618	Mitotic Spindle Checkpoint	Homo sapiens
 R-HSA-68884	Mitotic Telophase/Cytokinesis	Homo sapiens
 R-HSA-9637628	Modulation by Mtb of host immune system	Homo sapiens
-R-HSA-9909505	Modulation of host responses by IFN-stimulated genes	Homo sapiens
 R-HSA-2206281	Mucopolysaccharidoses	Homo sapiens
 R-HSA-397014	Muscle contraction	Homo sapiens
 R-HSA-975871	MyD88 cascade initiated on plasma membrane	Homo sapiens
+R-HSA-5602498	MyD88 deficiency (TLR2/4)	Homo sapiens
+R-HSA-5602680	MyD88 deficiency (TLR5)	Homo sapiens
 R-HSA-975155	MyD88 dependent cascade initiated on endosome	Homo sapiens
 R-HSA-166166	MyD88-independent TLR4 cascade 	Homo sapiens
 R-HSA-166058	MyD88:MAL(TIRAP) cascade initiated on plasma membrane	Homo sapiens
@@ -975,6 +910,7 @@ R-HSA-9013508	NOTCH3 Intracellular Domain Regulates Transcription	Homo sapiens
 R-HSA-9013700	NOTCH4 Activation and Transmission of Signal to the Nucleus	Homo sapiens
 R-HSA-9013695	NOTCH4 Intracellular Domain Regulates Transcription	Homo sapiens
 R-HSA-9768919	NPAS4 regulates expression of target genes	Homo sapiens
+R-HSA-1368071	NR1D1 (REV-ERBA) represses gene expression	Homo sapiens
 R-HSA-9632974	NR1H2 & NR1H3 regulate gene expression linked to gluconeogenesis 	Homo sapiens
 R-HSA-9029558	NR1H2 & NR1H3 regulate gene expression linked to lipogenesis	Homo sapiens
 R-HSA-9031528	NR1H2 & NR1H3 regulate gene expression linked to triglyceride lipolysis in adipose	Homo sapiens
@@ -987,8 +923,6 @@ R-HSA-205043	NRIF signals cell death from the nucleus	Homo sapiens
 R-HSA-168276	NS1 Mediated Effects on Host Pathways	Homo sapiens
 R-HSA-420597	Nectin/Necl  trans heterodimerization	Homo sapiens
 R-HSA-8951664	Neddylation	Homo sapiens
-R-HSA-9764725	Negative Regulation of CDH1 Gene Transcription	Homo sapiens
-R-HSA-9974237	Negative Regulation of DNA Double Strand Break Response	Homo sapiens
 R-HSA-5250941	Negative epigenetic regulation of rRNA expression	Homo sapiens
 R-HSA-5674499	Negative feedback regulation of MAPK pathway	Homo sapiens
 R-HSA-5654726	Negative regulation of FGFR1 signaling	Homo sapiens
@@ -1011,7 +945,7 @@ R-HSA-373752	Netrin-1 signaling	Homo sapiens
 R-HSA-8863678	Neurodegenerative Diseases	Homo sapiens
 R-HSA-447043	Neurofascin interactions	Homo sapiens
 R-HSA-112316	Neuronal System	Homo sapiens
-R-HSA-194306	Neuropilin interactions with VEGF and VEGFR	Homo sapiens
+R-HSA-194306	Neurophilin interactions with VEGF and VEGFR	Homo sapiens
 R-HSA-168799	Neurotoxicity of clostridium toxins	Homo sapiens
 R-HSA-112311	Neurotransmitter clearance	Homo sapiens
 R-HSA-112314	Neurotransmitter receptors and postsynaptic signal transmission	Homo sapiens
@@ -1019,7 +953,6 @@ R-HSA-112310	Neurotransmitter release cycle	Homo sapiens
 R-HSA-112313	Neurotransmitter uptake and metabolism In glial cells	Homo sapiens
 R-HSA-6798695	Neutrophil degranulation	Homo sapiens
 R-HSA-427413	NoRC negatively regulates rRNA expression	Homo sapiens
-R-HSA-9686114	Non-canonical inflammasome activation	Homo sapiens
 R-HSA-3000171	Non-integrin membrane-ECM interactions	Homo sapiens
 R-HSA-9017802	Noncanonical activation of NOTCH3	Homo sapiens
 R-HSA-5693571	Nonhomologous End-Joining (NHEJ)	Homo sapiens
@@ -1029,11 +962,9 @@ R-HSA-927802	Nonsense-Mediated Decay (NMD)	Homo sapiens
 R-HSA-181430	Norepinephrine Neurotransmitter Release Cycle	Homo sapiens
 R-HSA-350054	Notch-HLH transcription pathway	Homo sapiens
 R-HSA-447038	NrCAM interactions	Homo sapiens
-R-HSA-9937850	NuRD complex assembly	Homo sapiens
 R-HSA-2995410	Nuclear Envelope (NE) Reassembly	Homo sapiens
 R-HSA-2980766	Nuclear Envelope Breakdown	Homo sapiens
 R-HSA-3301854	Nuclear Pore Complex (NPC) Disassembly	Homo sapiens
-R-HSA-9930044	Nuclear RNA decay	Homo sapiens
 R-HSA-383280	Nuclear Receptor transcription pathway	Homo sapiens
 R-HSA-9759194	Nuclear events mediated by NFE2L2	Homo sapiens
 R-HSA-9725371	Nuclear events stimulated by ALK signaling in cancer	Homo sapiens
@@ -1061,15 +992,11 @@ R-HSA-2559580	Oxidative Stress Induced Senescence	Homo sapiens
 R-HSA-1234176	Oxygen-dependent proline hydroxylation of Hypoxia-inducible Factor Alpha	Homo sapiens
 R-HSA-5651801	PCNA-Dependent Long Patch Base Excision Repair	Homo sapiens
 R-HSA-4086400	PCP/CE pathway	Homo sapiens
-R-HSA-9931295	PD-L1(CD274) glycosylation and translocation to plasma membrane	Homo sapiens
-R-HSA-9861559	PDH complex synthesizes acetyl-CoA from PYR	Homo sapiens
 R-HSA-210990	PECAM1 interactions	Homo sapiens
-R-HSA-9954714	PELO:HBS1L and ABCE1 dissociate a ribosome on a non-stop mRNA	Homo sapiens
 R-HSA-381042	PERK regulates gene expression	Homo sapiens
 R-HSA-1963642	PI3K events in ERBB2 signaling	Homo sapiens
 R-HSA-1250342	PI3K events in ERBB4 signaling	Homo sapiens
 R-HSA-2219528	PI3K/AKT Signaling in Cancer	Homo sapiens
-R-HSA-6811555	PI5P Regulates TP53 Acetylation	Homo sapiens
 R-HSA-5205685	PINK1-PRKN Mediated Mitophagy	Homo sapiens
 R-HSA-1257604	PIP3 activates AKT signaling	Homo sapiens
 R-HSA-5601884	PIWI-interacting RNA (piRNA) biogenesis	Homo sapiens
@@ -1100,28 +1027,20 @@ R-HSA-6791465	Pentose phosphate pathway disease	Homo sapiens
 R-HSA-156902	Peptide chain elongation	Homo sapiens
 R-HSA-209952	Peptide hormone biosynthesis	Homo sapiens
 R-HSA-2980736	Peptide hormone metabolism	Homo sapiens
+R-HSA-390918	Peroxisomal lipid metabolism	Homo sapiens
 R-HSA-9033241	Peroxisomal protein import	Homo sapiens
 R-HSA-9005895	Pervasive developmental disorders	Homo sapiens
 R-HSA-9664873	Pexophagy	Homo sapiens
-R-HSA-5576892	Phase 0 - rapid depolarisation	Homo sapiens
-R-HSA-5576894	Phase 1 - inactivation of fast Na+ channels	Homo sapiens
-R-HSA-5576893	Phase 2 - plateau phase	Homo sapiens
-R-HSA-5576890	Phase 3 - rapid repolarisation	Homo sapiens
-R-HSA-5576886	Phase 4 - resting membrane potential	Homo sapiens
 R-HSA-211945	Phase I - Functionalization of compounds	Homo sapiens
 R-HSA-156580	Phase II - Conjugation of compounds	Homo sapiens
 R-HSA-8963691	Phenylalanine and tyrosine metabolism	Homo sapiens
 R-HSA-2160456	Phenylketonuria	Homo sapiens
 R-HSA-1483257	Phospholipid metabolism	Homo sapiens
-R-HSA-9931510	Phosphorylated BMAL1:CLOCK (ARNTL:CLOCK) activates expression of core clock genes	Homo sapiens
-R-HSA-9931529	Phosphorylation and nuclear translocation of BMAL1 (ARNTL) and CLOCK	Homo sapiens
-R-HSA-9931530	Phosphorylation and nuclear translocation of the CRY:PER:kinase complex	Homo sapiens
 R-HSA-202427	Phosphorylation of CD3 and TCR zeta chains	Homo sapiens
-R-HSA-9931512	Phosphorylation of CLOCK, acetylation of BMAL1 (ARNTL) at target gene promoters	Homo sapiens
 R-HSA-176417	Phosphorylation of Emi1	Homo sapiens
 R-HSA-69200	Phosphorylation of proteins involved in G1/S transition by active Cyclin E:Cdk2 complexes	Homo sapiens
+R-HSA-170145	Phosphorylation of proteins involved in the G2/M transition by Cyclin A:Cdc2 complexes	Homo sapiens
 R-HSA-176412	Phosphorylation of the APC/C	Homo sapiens
-R-HSA-5578768	Physiological factors	Homo sapiens
 R-HSA-8963898	Plasma lipoprotein assembly	Homo sapiens
 R-HSA-174824	Plasma lipoprotein assembly, remodeling, and clearance	Homo sapiens
 R-HSA-8964043	Plasma lipoprotein clearance	Homo sapiens
@@ -1134,7 +1053,6 @@ R-HSA-418346	Platelet homeostasis	Homo sapiens
 R-HSA-156711	Polo-like kinase mediated events	Homo sapiens
 R-HSA-69091	Polymerase switching	Homo sapiens
 R-HSA-174411	Polymerase switching on the C-strand of the telomere	Homo sapiens
-R-HSA-9764790	Positive Regulation of CDH1 Gene Transcription	Homo sapiens
 R-HSA-5250913	Positive epigenetic regulation of rRNA expression	Homo sapiens
 R-HSA-438064	Post NMDA receptor activation events	Homo sapiens
 R-HSA-389977	Post-chaperonin tubulin folding pathway	Homo sapiens
@@ -1158,16 +1076,15 @@ R-HSA-3215018	Processing and activation of SUMO	Homo sapiens
 R-HSA-72203	Processing of Capped Intron-Containing Pre-mRNA	Homo sapiens
 R-HSA-75067	Processing of Capped Intronless Pre-mRNA	Homo sapiens
 R-HSA-5693607	Processing of DNA double-strand break ends	Homo sapiens
-R-HSA-9979719	Processing of antigen in germinal center B cells	Homo sapiens
+R-HSA-8949664	Processing of SMDT1	Homo sapiens
 R-HSA-174414	Processive synthesis on the C-strand of the telomere	Homo sapiens
 R-HSA-69183	Processive synthesis on the lagging strand	Homo sapiens
 R-HSA-5357801	Programmed Cell Death	Homo sapiens
 R-HSA-1170546	Prolactin receptor signaling	Homo sapiens
 R-HSA-70688	Proline catabolism	Homo sapiens
-R-HSA-9907900	Proteasome assembly	Homo sapiens
+R-HSA-71032	Propionyl-CoA catabolism	Homo sapiens
 R-HSA-391251	Protein folding	Homo sapiens
 R-HSA-9629569	Protein hydroxylation	Homo sapiens
-R-HSA-9857492	Protein lipoylation	Homo sapiens
 R-HSA-9609507	Protein localization	Homo sapiens
 R-HSA-8876725	Protein methylation	Homo sapiens
 R-HSA-5676934	Protein repair	Homo sapiens
@@ -1178,7 +1095,7 @@ R-HSA-9660826	Purinergic signaling in leishmaniasis infection	Homo sapiens
 R-HSA-500753	Pyrimidine biosynthesis	Homo sapiens
 R-HSA-71737	Pyrophosphate hydrolysis	Homo sapiens
 R-HSA-5620971	Pyroptosis	Homo sapiens
-R-HSA-70268	Pyruvate metabolism	Homo sapiens
+R-HSA-71406	Pyruvate metabolism and Citric Acid (TCA) cycle	Homo sapiens
 R-HSA-8873719	RAB geranylgeranylation	Homo sapiens
 R-HSA-9013149	RAC1 GTPase cycle	Homo sapiens
 R-HSA-9013404	RAC2 GTPase cycle	Homo sapiens
@@ -1222,6 +1139,7 @@ R-HSA-5213460	RIPK1-mediated regulated necrosis	Homo sapiens
 R-HSA-3214858	RMTs methylate histone arginines	Homo sapiens
 R-HSA-77075	RNA Pol II CTD phosphorylation and interaction with CE	Homo sapiens
 R-HSA-167160	RNA Pol II CTD phosphorylation and interaction with CE during HIV infection	Homo sapiens
+R-HSA-73854	RNA Polymerase I Promoter Clearance	Homo sapiens
 R-HSA-73772	RNA Polymerase I Promoter Escape	Homo sapiens
 R-HSA-73728	RNA Polymerase I Promoter Opening	Homo sapiens
 R-HSA-73864	RNA Polymerase I Transcription	Homo sapiens
@@ -1249,7 +1167,7 @@ R-HSA-9696273	RND1 GTPase cycle	Homo sapiens
 R-HSA-9696270	RND2 GTPase cycle	Homo sapiens
 R-HSA-9696264	RND3 GTPase cycle	Homo sapiens
 R-HSA-9010642	ROBO receptors bind AKAP5	Homo sapiens
-R-HSA-9933387	RORA,B,C and NR1D1 (REV-ERBA) regulate gene expression	Homo sapiens
+R-HSA-1368082	RORA activates gene expression	Homo sapiens
 R-HSA-1222556	ROS and RNS production in phagocytes	Homo sapiens
 R-HSA-9833110	RSV-host interactions	Homo sapiens
 R-HSA-8877330	RUNX1 and FOXP3 control the development of regulatory T lymphocytes (Tregs)	Homo sapiens
@@ -1264,8 +1182,10 @@ R-HSA-8939242	RUNX1 regulates transcription of genes involved in differentiation
 R-HSA-8939246	RUNX1 regulates transcription of genes involved in differentiation of myeloid cells	Homo sapiens
 R-HSA-8939247	RUNX1 regulates transcription of genes involved in interleukin signaling	Homo sapiens
 R-HSA-8941326	RUNX2 regulates bone development	Homo sapiens
+R-HSA-8941284	RUNX2 regulates chondrocyte maturation	Homo sapiens
 R-HSA-8941332	RUNX2 regulates genes involved in cell migration	Homo sapiens
 R-HSA-8941333	RUNX2 regulates genes involved in differentiation of myeloid cells	Homo sapiens
+R-HSA-8940973	RUNX2 regulates osteoblast differentiation	Homo sapiens
 R-HSA-8949275	RUNX3 Regulates Immune Response and Cell Migration	Homo sapiens
 R-HSA-8952158	RUNX3 regulates BCL2L11 (BIM) transcription	Homo sapiens
 R-HSA-8941855	RUNX3 regulates CDKN1A transcription	Homo sapiens
@@ -1292,22 +1212,14 @@ R-HSA-3248023	Regulation by TREX1	Homo sapiens
 R-HSA-176408	Regulation of APC/C activators between G1/S and early anaphase	Homo sapiens
 R-HSA-169911	Regulation of Apoptosis	Homo sapiens
 R-HSA-9708530	Regulation of BACH1 activity	Homo sapiens
-R-HSA-9764265	Regulation of CDH1 Expression and Function	Homo sapiens
-R-HSA-9764561	Regulation of CDH1 Function	Homo sapiens
-R-HSA-9764560	Regulation of CDH1 Gene Transcription	Homo sapiens
-R-HSA-9764562	Regulation of CDH1 mRNA translation by microRNAs	Homo sapiens
-R-HSA-9768727	Regulation of CDH1 posttranslational processing and trafficking to plasma membrane	Homo sapiens
 R-HSA-9759475	Regulation of CDH11 Expression and Function	Homo sapiens
 R-HSA-9762292	Regulation of CDH11 function	Homo sapiens
 R-HSA-9762293	Regulation of CDH11 gene transcription	Homo sapiens
 R-HSA-9759811	Regulation of CDH11 mRNA translation by microRNAs	Homo sapiens
 R-HSA-9764302	Regulation of CDH19 Expression and Function	Homo sapiens
-R-HSA-9764274	Regulation of Expression and Function of Type I Classical Cadherins	Homo sapiens
 R-HSA-9764260	Regulation of Expression and Function of Type II Classical Cadherins	Homo sapiens
 R-HSA-9617629	Regulation of FOXO transcriptional activity by acetylation	Homo sapiens
-R-HSA-9855719	Regulation of FXIIa and plasma kallikrein activity	Homo sapiens
 R-HSA-4641263	Regulation of FZD by ubiquitination	Homo sapiens
-R-HSA-9968551	Regulation of GBP-mediated host defense	Homo sapiens
 R-HSA-170822	Regulation of Glucokinase by Glucokinase Regulatory Protein	Homo sapiens
 R-HSA-9707587	Regulation of HMOX1 expression and activity	Homo sapiens
 R-HSA-3371453	Regulation of HSF1-mediated heat shock response	Homo sapiens
@@ -1316,22 +1228,10 @@ R-HSA-912694	Regulation of IFNA/IFNB signaling	Homo sapiens
 R-HSA-877312	Regulation of IFNG signaling	Homo sapiens
 R-HSA-381426	Regulation of Insulin-like Growth Factor (IGF) transport and uptake by Insulin-like Growth Factor Binding Proteins (IGFBPs)	Homo sapiens
 R-HSA-9022692	Regulation of MECP2 expression and activity	Homo sapiens
-R-HSA-9854909	Regulation of MITF-M dependent genes involved in invasion	Homo sapiens
-R-HSA-9854907	Regulation of MITF-M dependent genes involved in metabolism	Homo sapiens
-R-HSA-9825895	Regulation of MITF-M-dependent genes involved in DNA replication, damage repair and senescence	Homo sapiens
-R-HSA-9824594	Regulation of MITF-M-dependent genes involved in apoptosis	Homo sapiens
-R-HSA-9825892	Regulation of MITF-M-dependent genes involved in cell cycle and proliferation	Homo sapiens
-R-HSA-9926550	Regulation of MITF-M-dependent genes involved in extracellular matrix, focal adhesion and epithelial-to-mesenchymal transition	Homo sapiens
-R-HSA-9857377	Regulation of MITF-M-dependent genes involved in lysosome biogenesis and autophagy	Homo sapiens
-R-HSA-9824585	Regulation of MITF-M-dependent genes involved in pigmentation	Homo sapiens
 R-HSA-9758274	Regulation of NF-kappa B signaling	Homo sapiens
 R-HSA-9818749	Regulation of NFE2L2 gene expression	Homo sapiens
 R-HSA-9768759	Regulation of NPAS4 gene expression	Homo sapiens
 R-HSA-211728	Regulation of PAK-2p34 activity by PS-GAP/RHG10	Homo sapiens
-R-HSA-9909615	Regulation of PD-L1(CD274) Post-translational modification	Homo sapiens
-R-HSA-9909648	Regulation of PD-L1(CD274) expression	Homo sapiens
-R-HSA-9909649	Regulation of PD-L1(CD274) transcription	Homo sapiens
-R-HSA-9909620	Regulation of PD-L1(CD274) translation	Homo sapiens
 R-HSA-2565942	Regulation of PLK1 Activity at G2/M Transition	Homo sapiens
 R-HSA-8943724	Regulation of PTEN gene transcription	Homo sapiens
 R-HSA-8948747	Regulation of PTEN localization	Homo sapiens
@@ -1341,9 +1241,6 @@ R-HSA-5658442	Regulation of RAS by GAPs	Homo sapiens
 R-HSA-8934593	Regulation of RUNX1 Expression and Activity	Homo sapiens
 R-HSA-8939902	Regulation of RUNX2 expression and activity	Homo sapiens
 R-HSA-8941858	Regulation of RUNX3 expression and activity	Homo sapiens
-R-HSA-388841	Regulation of T cell activation by CD28 family	Homo sapiens
-R-HSA-9824878	Regulation of TBK1, IKKε (IKBKE)-mediated activation of IRF3, IRF7 	Homo sapiens
-R-HSA-9828211	Regulation of TBK1, IKKε-mediated activation of IRF3, IRF7 upon TLR3 ligation	Homo sapiens
 R-HSA-5686938	Regulation of TLR by endogenous ligand	Homo sapiens
 R-HSA-5357905	Regulation of TNFR1 signaling	Homo sapiens
 R-HSA-5633007	Regulation of TP53 Activity	Homo sapiens
@@ -1361,10 +1258,6 @@ R-HSA-1655829	Regulation of cholesterol biosynthesis by SREBP (SREBF)	Homo sapie
 R-HSA-428542	Regulation of commissural axon pathfinding by SLIT and ROBO	Homo sapiens
 R-HSA-8985801	Regulation of cortical dendrite branching	Homo sapiens
 R-HSA-446388	Regulation of cytoskeletal remodeling and cell spreading by IPP complex components	Homo sapiens
-R-HSA-9842860	Regulation of endogenous retroelements	Homo sapiens
-R-HSA-9843940	Regulation of endogenous retroelements by KRAB-ZFP proteins	Homo sapiens
-R-HSA-9845323	Regulation of endogenous retroelements by Piwi-interacting RNAs (piRNAs)	Homo sapiens
-R-HSA-9843970	Regulation of endogenous retroelements by the Human Silencing Hub (HUSH) complex	Homo sapiens
 R-HSA-9010553	Regulation of expression of SLITs and ROBOs	Homo sapiens
 R-HSA-191650	Regulation of gap junction activity	Homo sapiens
 R-HSA-1234158	Regulation of gene expression by Hypoxia-inducible Factor	Homo sapiens
@@ -1380,8 +1273,6 @@ R-HSA-450531	Regulation of mRNA stability by proteins that bind AU-rich elements
 R-HSA-453276	Regulation of mitotic cell cycle	Homo sapiens
 R-HSA-5675482	Regulation of necroptotic cell death	Homo sapiens
 R-HSA-350562	Regulation of ornithine decarboxylase (ODC)	Homo sapiens
-R-HSA-204174	Regulation of pyruvate dehydrogenase (PDH) complex	Homo sapiens
-R-HSA-9861718	Regulation of pyruvate metabolism	Homo sapiens
 R-HSA-912631	Regulation of signaling by CBL	Homo sapiens
 R-HSA-5362798	Release of Hh-Np from the secreting cell	Homo sapiens
 R-HSA-69166	Removal of the Flap Intermediate	Homo sapiens
@@ -1408,6 +1299,7 @@ R-HSA-5693554	Resolution of D-loop Structures through Synthesis-Dependent Strand
 R-HSA-2500257	Resolution of Sister Chromatid Cohesion	Homo sapiens
 R-HSA-9820952	Respiratory Syncytial Virus Infection Pathway	Homo sapiens
 R-HSA-611105	Respiratory electron transport	Homo sapiens
+R-HSA-163200	Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.	Homo sapiens
 R-HSA-9820960	Respiratory syncytial virus (RSV) attachment and entry	Homo sapiens
 R-HSA-9820965	Respiratory syncytial virus (RSV) genome replication, transcription and translation	Homo sapiens
 R-HSA-9834752	Respiratory syncytial virus genome replication	Homo sapiens
@@ -1423,8 +1315,6 @@ R-HSA-165054	Rev-mediated nuclear export of HIV RNA	Homo sapiens
 R-HSA-1475029	Reversible hydration of carbon dioxide	Homo sapiens
 R-HSA-9755088	Ribavirin ADME	Homo sapiens
 R-HSA-72702	Ribosomal scanning and start codon recognition	Homo sapiens
-R-HSA-9954709	Ribosome Quality Control (RQC) complex extracts and degrades nascent peptide	Homo sapiens
-R-HSA-9948299	Ribosome-associated quality control	Homo sapiens
 R-HSA-428890	Role of ABL in ROBO-SLIT signaling	Homo sapiens
 R-HSA-2730905	Role of LAT2/NTAL/LAB on calcium mobilization	Homo sapiens
 R-HSA-2029485	Role of phospholipids in phagocytosis	Homo sapiens
@@ -1456,16 +1346,16 @@ R-HSA-1250347	SHC1 events in ERBB4 signaling	Homo sapiens
 R-HSA-427359	SIRT1 negatively regulates rRNA expression	Homo sapiens
 R-HSA-5619102	SLC transporter disorders	Homo sapiens
 R-HSA-425407	SLC-mediated transmembrane transport	Homo sapiens
-R-HSA-9860276	SLC15A4:TASL-dependent IRF5 activation	Homo sapiens
 R-HSA-8985586	SLIT2:ROBO1 increases RHOA activity	Homo sapiens
 R-HSA-2173796	SMAD2/SMAD3:SMAD4 heterotrimer regulates transcription	Homo sapiens
-R-HSA-9929491	SPOP-mediated proteasomal degradation of PD-L1(CD274)	Homo sapiens
-R-HSA-9958810	SRC activates STAT3 in a quantitative manner, through Cadherin-11 (CDH11), RAC1 and gp130 (IL6ST)	Homo sapiens
 R-HSA-1799339	SRP-dependent cotranslational protein targeting to membrane	Homo sapiens
 R-HSA-9701898	STAT3 nuclear events downstream of ALK signaling	Homo sapiens
 R-HSA-9645135	STAT5 Activation	Homo sapiens
 R-HSA-1834941	STING mediated induction of host immune responses	Homo sapiens
 R-HSA-3108232	SUMO E3 ligases SUMOylate target proteins	Homo sapiens
+R-HSA-3065676	SUMO is conjugated to E1 (UBA2:SAE1)	Homo sapiens
+R-HSA-3065679	SUMO is proteolytically processed	Homo sapiens
+R-HSA-3065678	SUMO is transferred from E1 to E2 (UBE2I, UBC9)	Homo sapiens
 R-HSA-2990846	SUMOylation	Homo sapiens
 R-HSA-3108214	SUMOylation of DNA damage response and repair proteins	Homo sapiens
 R-HSA-4655427	SUMOylation of DNA methylation proteins	Homo sapiens
@@ -1479,19 +1369,19 @@ R-HSA-9793242	SUMOylation of nuclear envelope proteins	Homo sapiens
 R-HSA-3899300	SUMOylation of transcription cofactors	Homo sapiens
 R-HSA-3232118	SUMOylation of transcription factors	Homo sapiens
 R-HSA-3232142	SUMOylation of ubiquitinylation proteins	Homo sapiens
-R-HSA-9932451	SWI/SNF chromatin remodelers	Homo sapiens
 R-HSA-3000480	Scavenging by Class A Receptors	Homo sapiens
 R-HSA-3000471	Scavenging by Class B Receptors	Homo sapiens
 R-HSA-3000484	Scavenging by Class F Receptors	Homo sapiens
 R-HSA-3000497	Scavenging by Class H Receptors	Homo sapiens
 R-HSA-2168880	Scavenging of heme from plasma	Homo sapiens
 R-HSA-9668328	Sealing of the nuclear envelope (NE) by ESCRT-III	Homo sapiens
-R-HSA-9760173	Secretion of toxins	Homo sapiens
 R-HSA-9663891	Selective autophagy	Homo sapiens
 R-HSA-2408522	Selenoamino acid metabolism	Homo sapiens
 R-HSA-2408557	Selenocysteine synthesis	Homo sapiens
 R-HSA-399954	Sema3A PAK dependent Axon repulsion	Homo sapiens
 R-HSA-400685	Sema4D in semaphorin signaling	Homo sapiens
+R-HSA-416572	Sema4D induced cell migration and growth-cone collapse	Homo sapiens
+R-HSA-416550	Sema4D mediated inhibition of cell attachment and migration	Homo sapiens
 R-HSA-373755	Semaphorin interactions	Homo sapiens
 R-HSA-2559582	Senescence-Associated Secretory Phenotype (SASP)	Homo sapiens
 R-HSA-5693548	Sensing of DNA Double Strand Breaks	Homo sapiens
@@ -1501,7 +1391,7 @@ R-HSA-9659379	Sensory processing of sound	Homo sapiens
 R-HSA-9662360	Sensory processing of sound by inner hair cells of the cochlea	Homo sapiens
 R-HSA-9662361	Sensory processing of sound by outer hair cells of the cochlea	Homo sapiens
 R-HSA-2467813	Separation of Sister Chromatids	Homo sapiens
-R-HSA-977347	Serine metabolism	Homo sapiens
+R-HSA-977347	Serine biosynthesis	Homo sapiens
 R-HSA-181429	Serotonin Neurotransmitter Release Cycle	Homo sapiens
 R-HSA-3282872	Severe congenital neutropenia type 4 (G6PC3)	Homo sapiens
 R-HSA-162582	Signal Transduction	Homo sapiens
@@ -1547,8 +1437,6 @@ R-HSA-2028269	Signaling by Hippo	Homo sapiens
 R-HSA-74752	Signaling by Insulin receptor	Homo sapiens
 R-HSA-449147	Signaling by Interleukins	Homo sapiens
 R-HSA-9669938	Signaling by KIT in disease	Homo sapiens
-R-HSA-9842663	Signaling by LTK	Homo sapiens
-R-HSA-9842640	Signaling by LTK in cancer	Homo sapiens
 R-HSA-2586552	Signaling by Leptin	Homo sapiens
 R-HSA-5637815	Signaling by Ligand-Responsive EGFR Variants in Cancer	Homo sapiens
 R-HSA-9652169	Signaling by MAP2K mutants	Homo sapiens
@@ -1585,7 +1473,6 @@ R-HSA-1433557	Signaling by SCF-KIT	Homo sapiens
 R-HSA-170834	Signaling by TGF-beta Receptor Complex	Homo sapiens
 R-HSA-3304351	Signaling by TGF-beta Receptor Complex in Cancer	Homo sapiens
 R-HSA-9006936	Signaling by TGFB family members	Homo sapiens
-R-HSA-9839373	Signaling by TGFBR3	Homo sapiens
 R-HSA-2404192	Signaling by Type 1 Insulin-like Growth Factor 1 Receptor (IGF1R)	Homo sapiens
 R-HSA-194138	Signaling by VEGF	Homo sapiens
 R-HSA-195721	Signaling by WNT	Homo sapiens
@@ -1596,17 +1483,14 @@ R-HSA-983705	Signaling by the B Cell Receptor (BCR)	Homo sapiens
 R-HSA-9649948	Signaling downstream of RAS mutants	Homo sapiens
 R-HSA-426486	Small interfering RNA (siRNA) biogenesis	Homo sapiens
 R-HSA-445355	Smooth Muscle Contraction	Homo sapiens
-R-HSA-9938024	Somatic hypermutation of immunoglobulin genes	Homo sapiens
-R-HSA-9968297	Somatic hypermutation of immunoglobulin genes by error-prone base excision repair (BER)	Homo sapiens
-R-HSA-9968295	Somatic hypermutation of immunoglobulin genes by error-prone mismatch repair (MMR)	Homo sapiens
 R-HSA-9824272	Somitogenesis	Homo sapiens
 R-HSA-9827857	Specification of primordial germ cells	Homo sapiens
 R-HSA-9834899	Specification of the neural plate border	Homo sapiens
 R-HSA-428157	Sphingolipid metabolism	Homo sapiens
 R-HSA-1295596	Spry regulation of FGF signaling	Homo sapiens
 R-HSA-69541	Stabilization of p53	Homo sapiens
+R-HSA-211736	Stimulation of the cell death response by PAK-2p34	Homo sapiens
 R-HSA-2672351	Stimuli-sensing channels	Homo sapiens
-R-HSA-9913635	Strand-asynchronous mitochondrial DNA replication	Homo sapiens
 R-HSA-390522	Striated Muscle Contraction	Homo sapiens
 R-HSA-1614635	Sulfur amino acid metabolism	Homo sapiens
 R-HSA-9635465	Suppression of apoptosis	Homo sapiens
@@ -1614,17 +1498,11 @@ R-HSA-9636569	Suppression of autophagy	Homo sapiens
 R-HSA-9637687	Suppression of phagosomal maturation	Homo sapiens
 R-HSA-5683826	Surfactant metabolism	Homo sapiens
 R-HSA-69052	Switching of origins to a post-replicative state	Homo sapiens
-R-HSA-3000170	Syndecan interactions	Homo sapiens
 R-HSA-174495	Synthesis And Processing Of GAG, GAGPOL Polyproteins	Homo sapiens
 R-HSA-171286	Synthesis and processing of ENV and VPU	Homo sapiens
 R-HSA-69239	Synthesis of DNA	Homo sapiens
-R-HSA-1855183	Synthesis of IP2, IP, and Ins in the cytosol	Homo sapiens
-R-HSA-1855204	Synthesis of IP3 and IP4 in the cytosol	Homo sapiens
-R-HSA-1855231	Synthesis of IPs in the ER lumen	Homo sapiens
-R-HSA-1855191	Synthesis of IPs in the nucleus	Homo sapiens
 R-HSA-8866652	Synthesis of active ubiquitin: roles of E1 and E2 enzymes	Homo sapiens
 R-HSA-5358493	Synthesis of diphthamide-EEF2	Homo sapiens
-R-HSA-1855167	Synthesis of pyrophosphates in the cytosol	Homo sapiens
 R-HSA-6782861	Synthesis of wybutosine at G37 of tRNA(Phe)	Homo sapiens
 R-HSA-422085	Synthesis, secretion, and deacylation of Ghrelin	Homo sapiens
 R-HSA-381771	Synthesis, secretion, and inactivation of Glucagon-like Peptide-1 (GLP-1)	Homo sapiens
@@ -1639,9 +1517,11 @@ R-HSA-8866906	TFAP2 (AP-2) family regulates transcription of other transcription
 R-HSA-8869496	TFAP2A acts as a transcriptional repressor during retinoic acid induced cell differentiation	Homo sapiens
 R-HSA-2173789	TGF-beta receptor signaling activates SMADs	Homo sapiens
 R-HSA-2173791	TGF-beta receptor signaling in EMT (epithelial to mesenchymal transition)	Homo sapiens
+R-HSA-5602566	TICAM1 deficiency - HSE	Homo sapiens
 R-HSA-168927	TICAM1, RIP1-mediated IKK complex recruitment	Homo sapiens
 R-HSA-9014325	TICAM1,TRAF6-dependent induction of TAK1 complex	Homo sapiens
 R-HSA-9013973	TICAM1-dependent activation of IRF3/IRF7	Homo sapiens
+R-HSA-5602410	TLR3 deficiency - HSE	Homo sapiens
 R-HSA-9013957	TLR3-mediated TICAM1-dependent programmed cell death	Homo sapiens
 R-HSA-5676594	TNF receptor superfamily (TNFSF) members mediating non-canonical NF-kB pathway	Homo sapiens
 R-HSA-75893	TNF signaling	Homo sapiens
@@ -1661,6 +1541,7 @@ R-HSA-6804116	TP53 Regulates Transcription of Genes Involved in G1 Cell Cycle Ar
 R-HSA-6804114	TP53 Regulates Transcription of Genes Involved in G2 Cell Cycle Arrest	Homo sapiens
 R-HSA-6804115	TP53 regulates transcription of additional cell cycle genes whose exact role in the p53 pathway remain uncertain	Homo sapiens
 R-HSA-6803205	TP53 regulates transcription of several additional cell death genes whose specific roles in p53-dependent apoptosis remain uncertain	Homo sapiens
+R-HSA-5602571	TRAF3 deficiency - HSE	Homo sapiens
 R-HSA-918233	TRAF3-dependent IRF activation pathway	Homo sapiens
 R-HSA-933541	TRAF6 mediated IRF7 activation	Homo sapiens
 R-HSA-975110	TRAF6 mediated IRF7 activation in TLR7/8 or 9 signaling	Homo sapiens
@@ -1668,11 +1549,10 @@ R-HSA-933542	TRAF6 mediated NF-kB activation	Homo sapiens
 R-HSA-975138	TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation	Homo sapiens
 R-HSA-937072	TRAF6-mediated induction of TAK1 complex within TLR4 complex	Homo sapiens
 R-HSA-75158	TRAIL  signaling	Homo sapiens
-R-HSA-937061	TRIF (TICAM1)-mediated TLR4 signaling 	Homo sapiens
+R-HSA-937061	TRIF(TICAM1)-mediated TLR4 signaling 	Homo sapiens
 R-HSA-2562578	TRIF-mediated programmed cell death	Homo sapiens
 R-HSA-3295583	TRP channels	Homo sapiens
 R-HSA-9033500	TYSND1 cleaves peroxisomal proteins	Homo sapiens
-R-HSA-1296346	Tandem pore domain potassium channels	Homo sapiens
 R-HSA-167243	Tat-mediated HIV elongation arrest and recovery	Homo sapiens
 R-HSA-167246	Tat-mediated elongation of the HIV-1 transcript	Homo sapiens
 R-HSA-174417	Telomere C-strand (Lagging Strand) Synthesis	Homo sapiens
@@ -1682,11 +1562,11 @@ R-HSA-157579	Telomere Maintenance	Homo sapiens
 R-HSA-5656169	Termination of translesion DNA synthesis	Homo sapiens
 R-HSA-1474151	Tetrahydrobiopterin (BH4) synthesis, recycling, salvage and regulation	Homo sapiens
 R-HSA-844615	The AIM2 inflammasome	Homo sapiens
-R-HSA-9931521	The CRY:PER:kinase complex represses transactivation by the BMAL:CLOCK (ARNTL:CLOCK) complex	Homo sapiens
 R-HSA-844623	The IPAF inflammasome	Homo sapiens
 R-HSA-844455	The NLRP1 inflammasome	Homo sapiens
 R-HSA-844456	The NLRP3 inflammasome	Homo sapiens
 R-HSA-1663150	The activation of arylsulfatases	Homo sapiens
+R-HSA-1428517	The citric acid (TCA) cycle and respiratory electron transport	Homo sapiens
 R-HSA-8852276	The role of GTSE1 in G2/M progression after G2 checkpoint	Homo sapiens
 R-HSA-164952	The role of Nef in HIV-1 replication and disease pathogenesis	Homo sapiens
 R-HSA-8849175	Threonine catabolism	Homo sapiens
@@ -1720,14 +1600,11 @@ R-HSA-8853884	Transcriptional Regulation by VENTX	Homo sapiens
 R-HSA-2151201	Transcriptional activation of mitochondrial biogenesis	Homo sapiens
 R-HSA-69560	Transcriptional activation of p53 responsive genes  	Homo sapiens
 R-HSA-2173793	Transcriptional activity of SMAD2/SMAD3:SMAD4 heterotrimer	Homo sapiens
-R-HSA-9856649	Transcriptional and post-translational regulation of MITF-M expression and activity	Homo sapiens
 R-HSA-8878171	Transcriptional regulation by RUNX1	Homo sapiens
 R-HSA-8878166	Transcriptional regulation by RUNX2	Homo sapiens
 R-HSA-8878159	Transcriptional regulation by RUNX3	Homo sapiens
 R-HSA-5578749	Transcriptional regulation by small RNAs	Homo sapiens
 R-HSA-8864260	Transcriptional regulation by the AP-2 (TFAP2) family of transcription factors	Homo sapiens
-R-HSA-9843743	Transcriptional regulation of brown and beige adipocyte differentiation	Homo sapiens
-R-HSA-9844594	Transcriptional regulation of brown and beige adipocyte differentiation by EBF2	Homo sapiens
 R-HSA-9616222	Transcriptional regulation of granulopoiesis	Homo sapiens
 R-HSA-452723	Transcriptional regulation of pluripotent stem cells	Homo sapiens
 R-HSA-9690406	Transcriptional regulation of testis differentiation	Homo sapiens
@@ -1751,17 +1628,24 @@ R-HSA-1445148	Translocation of SLC2A4 (GLUT4) to the plasma membrane	Homo sapien
 R-HSA-202430	Translocation of ZAP-70 to Immunological synapse	Homo sapiens
 R-HSA-112315	Transmission across Chemical Synapses	Homo sapiens
 R-HSA-112307	Transmission across Electrical Synapses 	Homo sapiens
-R-HSA-174362	Transport and metabolism of PAPS	Homo sapiens
+R-HSA-174362	Transport and synthesis of PAPS	Homo sapiens
 R-HSA-72202	Transport of Mature Transcript to Cytoplasm	Homo sapiens
 R-HSA-159231	Transport of Mature mRNA Derived from an Intronless Transcript	Homo sapiens
 R-HSA-159236	Transport of Mature mRNA derived from an Intron-Containing Transcript	Homo sapiens
 R-HSA-159234	Transport of Mature mRNAs Derived from Intronless Transcripts	Homo sapiens
 R-HSA-168271	Transport of Ribonucleoproteins into the Host Nucleus	Homo sapiens
+R-HSA-425366	Transport of bile salts and organic acids, metal ions and amine compounds	Homo sapiens
 R-HSA-190827	Transport of connexins along the secretory pathway	Homo sapiens
 R-HSA-190872	Transport of connexons to the plasma membrane	Homo sapiens
+R-HSA-804914	Transport of fatty acids	Homo sapiens
+R-HSA-425393	Transport of inorganic cations/anions and amino acids/oligopeptides	Homo sapiens
+R-HSA-83936	Transport of nucleosides and free purine and pyrimidine bases across the plasma membrane	Homo sapiens
+R-HSA-727802	Transport of nucleotide sugars	Homo sapiens
+R-HSA-879518	Transport of organic anions	Homo sapiens
 R-HSA-382551	Transport of small molecules	Homo sapiens
 R-HSA-159230	Transport of the SLBP Dependant Mature mRNA	Homo sapiens
 R-HSA-159227	Transport of the SLBP independent Mature mRNA	Homo sapiens
+R-HSA-425397	Transport of vitamins, nucleosides, and related molecules	Homo sapiens
 R-HSA-948021	Transport to the Golgi and subsequent modification	Homo sapiens
 R-HSA-75109	Triglyceride biosynthesis	Homo sapiens
 R-HSA-163560	Triglyceride catabolism	Homo sapiens
@@ -1770,9 +1654,10 @@ R-HSA-450513	Tristetraprolin (TTP, ZFP36) binds and destabilizes mRNA	Homo sapie
 R-HSA-71240	Tryptophan catabolism	Homo sapiens
 R-HSA-446107	Type I hemidesmosome assembly	Homo sapiens
 R-HSA-5689603	UCH proteinases	Homo sapiens
+R-HSA-5602415	UNC93B1 deficiency - HSE	Homo sapiens
 R-HSA-5689880	Ub-specific processing proteases	Homo sapiens
 R-HSA-2142789	Ubiquinol biosynthesis	Homo sapiens
-R-HSA-69601	Ubiquitin-Mediated Degradation of Phosphorylated Cdc25A	Homo sapiens
+R-HSA-69601	Ubiquitin Mediated Degradation of Phosphorylated Cdc25A	Homo sapiens
 R-HSA-75815	Ubiquitin-dependent degradation of Cyclin D	Homo sapiens
 R-HSA-438066	Unblocking of NMDA receptors, glutamate binding and activation	Homo sapiens
 R-HSA-381119	Unfolded Protein Response (UPR)	Homo sapiens
@@ -1788,21 +1673,19 @@ R-HSA-5218920	VEGFR2 mediated vascular permeability	Homo sapiens
 R-HSA-8964046	VLDL clearance	Homo sapiens
 R-HSA-8866427	VLDLR internalisation and degradation	Homo sapiens
 R-HSA-5619094	Variant SLC6A14 may confer susceptibility towards obesity	Homo sapiens
-R-HSA-5660686	Variant SLC6A20 affecting amino acid transport contributes towards hyperglycinuria (HG) and iminoglycinuria (IG)	Homo sapiens
-R-HSA-5619101	Variant SLC6A20 affecting neurotransmitter transport contributes towards hyperglycinuria (HG) and iminoglycinuria (IG)	Homo sapiens
+R-HSA-5619101	Variant SLC6A20 contributes towards hyperglycinuria (HG) and iminoglycinuria (IG)	Homo sapiens
+R-HSA-5660686	Variant SLC6A20 contributes towards hyperglycinuria (HG) and iminoglycinuria (IG)	Homo sapiens
 R-HSA-5653656	Vesicle-mediated transport	Homo sapiens
 R-HSA-180585	Vif-mediated degradation of APOBEC3G	Homo sapiens
 R-HSA-9824446	Viral Infection Pathways	Homo sapiens
 R-HSA-168325	Viral Messenger RNA Synthesis	Homo sapiens
 R-HSA-168330	Viral RNP Complexes in the Host Cell Nucleus	Homo sapiens
 R-HSA-192823	Viral mRNA Translation	Homo sapiens
-R-HSA-9690722	Viral strategies to evade IFIT action	Homo sapiens
 R-HSA-9694322	Virion Assembly and Release	Homo sapiens
 R-HSA-9679509	Virion Assembly and Release	Homo sapiens
 R-HSA-168268	Virus Assembly and Release	Homo sapiens
 R-HSA-2187338	Visual phototransduction	Homo sapiens
 R-HSA-196791	Vitamin D (calciferol) metabolism	Homo sapiens
-R-HSA-1296072	Voltage gated Potassium channels	Homo sapiens
 R-HSA-180897	Vpr-mediated induction of apoptosis by mitochondrial outer membrane permeabilization	Homo sapiens
 R-HSA-180910	Vpr-mediated nuclear import of PICs	Homo sapiens
 R-HSA-180534	Vpu mediated degradation of CD4	Homo sapiens
@@ -1816,24 +1699,26 @@ R-HSA-381038	XBP1(S) activates chaperone genes	Homo sapiens
 R-HSA-2032785	YAP1- and WWTR1 (TAZ)-stimulated gene expression	Homo sapiens
 R-HSA-9820865	Z-decay: degradation of maternal mRNAs by zygotically expressed factors	Homo sapiens
 R-HSA-1606322	ZBP1(DAI) mediated induction of type I IFNs	Homo sapiens
-R-HSA-9954716	ZNF598 and the Ribosome-associated Quality Trigger (RQT) complex dissociate a ribosome stalled on a no-go mRNA	Homo sapiens
 R-HSA-9819196	Zygotic genome activation (ZGA)	Homo sapiens
 R-HSA-450302	activated TAK1 mediates p38 MAPK activation	Homo sapiens
+R-HSA-2046104	alpha-linolenic (omega3) and linoleic (omega6) acid metabolism	Homo sapiens
 R-HSA-192869	cRNA Synthesis	Homo sapiens
 R-HSA-203615	eNOS activation	Homo sapiens
 R-HSA-72187	mRNA 3'-end processing	Homo sapiens
 R-HSA-72086	mRNA Capping	Homo sapiens
 R-HSA-75072	mRNA Editing	Homo sapiens
-R-HSA-9770562	mRNA Polyadenylation	Homo sapiens
 R-HSA-72172	mRNA Splicing	Homo sapiens
 R-HSA-72163	mRNA Splicing - Major Pathway	Homo sapiens
 R-HSA-72165	mRNA Splicing - Minor Pathway	Homo sapiens
 R-HSA-429958	mRNA decay by 3' to 5' exoribonuclease	Homo sapiens
 R-HSA-430039	mRNA decay by 5' to 3' exoribonuclease	Homo sapiens
 R-HSA-166208	mTORC1-mediated signalling	Homo sapiens
+R-HSA-77286	mitochondrial fatty acid beta-oxidation of saturated fatty acids	Homo sapiens
+R-HSA-77288	mitochondrial fatty acid beta-oxidation of unsaturated fatty acids	Homo sapiens
 R-HSA-69563	p53-Dependent G1 DNA Damage Response	Homo sapiens
 R-HSA-69580	p53-Dependent G1/S DNA damage checkpoint	Homo sapiens
-R-HSA-69613	p53-Independent G1/S DNA Damage Checkpoint	Homo sapiens
+R-HSA-69610	p53-Independent DNA Damage Response	Homo sapiens
+R-HSA-69613	p53-Independent G1/S DNA damage checkpoint	Homo sapiens
 R-HSA-193704	p75 NTR receptor-mediated signalling	Homo sapiens
 R-HSA-193670	p75NTR negatively regulates cell cycle via SC1	Homo sapiens
 R-HSA-209543	p75NTR recruits signalling complexes	Homo sapiens

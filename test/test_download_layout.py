@@ -2,6 +2,7 @@
 import io
 import tarfile
 from pathlib import Path
+from urllib.parse import urlparse
 
 import yaml
 
@@ -100,7 +101,7 @@ def test_hsa_downloads_land_where_the_adapters_read_them(tmp_path):
 
 def test_dmel_flybase_files_stay_where_the_adapters_read_them(tmp_path):
     planned = _planned("dmel", tmp_path)
-    assert "flybase/fbal_to_fbgn_fb_2026_02.tsv.gz" in planned        # dmel_allele & co.
+    assert "flybase/fbal_to_fbgn_fb_2026_03.tsv.gz" in planned        # dmel_allele & co.
     assert "eva/7227_GCA_000001215.4_current_ids.vcf.gz" in planned  # eva_snp
 
 
@@ -140,7 +141,8 @@ def test_versioned_ensembl_files_come_from_their_release_folder():
     for sp in SPECIES:
         for key in ("ensembl", "gencode"):
             for u in _urls(sp, key):
-                if ("ensembl.org" in u or "ensemblgenomes" in u) and ".gtf" in u:
+                host = urlparse(u).hostname or ""
+                if (host == "ensembl.org" or host.endswith((".ensembl.org", ".ensemblgenomes.org"))) and ".gtf" in u:
                     assert "/current/" not in u, (sp, u)
 
 

@@ -14,7 +14,6 @@ R-DME-8874177	ATF6B (ATF6-beta) activates chaperones	Drosophila melanogaster
 R-DME-9932444	ATP-dependent chromatin remodelers	Drosophila melanogaster
 R-DME-450408	AUF1 (hnRNP D0) binds and destabilizes mRNA	Drosophila melanogaster
 R-DME-2161522	Abacavir ADME	Drosophila melanogaster
-R-DME-181431	Acetylcholine binding and downstream events	Drosophila melanogaster
 R-DME-2122948	Activated NOTCH1 Transmits Signal to the Nucleus	Drosophila melanogaster
 R-DME-5625886	Activated PKN1 stimulates transcription of AR (androgen receptor) regulated genes KLK2 and KLK3	Drosophila melanogaster
 R-DME-214862	Activated PLL kinase is autophosphorylated in the TL receptor 'signalling complex'	Drosophila melanogaster
@@ -22,11 +21,9 @@ R-DME-176814	Activation of APC/C and APC/C:Cdc20 mediated degradation of mitotic
 R-DME-176187	Activation of ATR in response to replication stress	Drosophila melanogaster
 R-DME-216119	Activation of CI	Drosophila melanogaster
 R-DME-1169091	Activation of NF-kappaB in B cells	Drosophila melanogaster
-R-DME-442755	Activation of NMDA receptors and postsynaptic events	Drosophila melanogaster
 R-DME-5635838	Activation of SMO	Drosophila melanogaster
 R-DME-216217	Activation of SMO	Drosophila melanogaster
 R-DME-9958825	Activation of STAT3 by cadherin engagement	Drosophila melanogaster
-R-DME-451326	Activation of kainate receptors upon glutamate binding	Drosophila melanogaster
 R-DME-209447	Activation of the IkappaB kinase complex, KEY:IRD5 dimer:KEY	Drosophila melanogaster
 R-DME-72662	Activation of the mRNA upon binding of the cap-binding complex and eIFs, and subsequent binding to 43S	Drosophila melanogaster
 R-DME-68962	Activation of the pre-replicative complex	Drosophila melanogaster
@@ -49,11 +46,11 @@ R-DME-1169410	Antimicrobial mechanism of IFN-stimulated genes	Drosophila melanog
 R-DME-6803157	Antimicrobial peptides	Drosophila melanogaster
 R-DME-109581	Apoptosis	Drosophila melanogaster
 R-DME-445717	Aquaporin-mediated transport	Drosophila melanogaster
+R-DME-2142753	Arachidonate metabolism	Drosophila melanogaster
 R-DME-8937144	Aryl hydrocarbon receptor signalling	Drosophila melanogaster
 R-DME-446203	Asparagine N-linked glycosylation	Drosophila melanogaster
 R-DME-8963693	Aspartate and asparagine metabolism	Drosophila melanogaster
 R-DME-9749641	Aspirin ADME	Drosophila melanogaster
-R-DME-9609736	Assembly and cell surface presentation of NMDA receptors	Drosophila melanogaster
 R-DME-209472	Assembly of receptor complex	Drosophila melanogaster
 R-DME-209413	Assembly of the 'destruction complex'	Drosophila melanogaster
 R-DME-209338	Assembly of the 'signalling complexes'	Drosophila melanogaster
@@ -102,6 +99,7 @@ R-DME-901042	Calnexin/calreticulin cycle	Drosophila melanogaster
 R-DME-72737	Cap-dependent Translation Initiation	Drosophila melanogaster
 R-DME-5694530	Cargo concentration in the ER	Drosophila melanogaster
 R-DME-8856825	Cargo recognition for clathrin-mediated endocytosis	Drosophila melanogaster
+R-DME-200425	Carnitine shuttle	Drosophila melanogaster
 R-DME-71262	Carnitine synthesis	Drosophila melanogaster
 R-DME-209465	Catalytic processing of the nuclear factor, REL	Drosophila melanogaster
 R-DME-174184	Cdc20:Phospho-APC/C mediated degradation of Cyclin A	Drosophila melanogaster
@@ -270,6 +268,7 @@ R-DME-9970672	FXIIa activates plasma kallikrein-kinin system	Drosophila melanoga
 R-DME-983231	Factors involved in megakaryocyte development and platelet production	Drosophila melanogaster
 R-DME-6783310	Fanconi Anemia Pathway	Drosophila melanogaster
 R-DME-8978868	Fatty acid metabolism	Drosophila melanogaster
+R-DME-75105	Fatty acyl-CoA biosynthesis	Drosophila melanogaster
 R-DME-2454202	Fc epsilon receptor (FCERI) signaling	Drosophila melanogaster
 R-DME-2029480	Fcgamma receptor (FCGR) dependent phagocytosis	Drosophila melanogaster
 R-DME-209471	Formation and transport of the N-HH ligand	Drosophila melanogaster
@@ -307,7 +306,6 @@ R-DME-69473	G2/M DNA damage checkpoint	Drosophila melanogaster
 R-DME-69478	G2/M DNA replication checkpoint	Drosophila melanogaster
 R-DME-69275	G2/M Transition	Drosophila melanogaster
 R-DME-180292	GAB1 signalosome	Drosophila melanogaster
-R-DME-977443	GABA receptor activation	Drosophila melanogaster
 R-DME-5610785	GLI3 is processed to GLI3R by the proteasome	Drosophila melanogaster
 R-DME-430116	GP1b-IX-V activation signalling	Drosophila melanogaster
 R-DME-114604	GPVI-mediated activation cascade	Drosophila melanogaster
@@ -332,7 +330,6 @@ R-DME-163359	Glucagon signaling in metabolic regulation	Drosophila melanogaster
 R-DME-70263	Gluconeogenesis	Drosophila melanogaster
 R-DME-70326	Glucose metabolism	Drosophila melanogaster
 R-DME-8964539	Glutamate and glutamine metabolism	Drosophila melanogaster
-R-DME-399721	Glutamate binding, activation of AMPA receptors and synaptic plasticity	Drosophila melanogaster
 R-DME-1483206	Glycerophospholipid biosynthesis	Drosophila melanogaster
 R-DME-6814848	Glycerophospholipid catabolism	Drosophila melanogaster
 R-DME-6783984	Glycine degradation	Drosophila melanogaster
@@ -447,6 +444,7 @@ R-DME-110056	MAPK3 (ERK1) activation	Drosophila melanogaster
 R-DME-5687128	MAPK6/MAPK4 signaling	Drosophila melanogaster
 R-DME-2465910	MASTL Facilitates Mitotic Progression	Drosophila melanogaster
 R-DME-2132295	MHC class II antigen presentation	Drosophila melanogaster
+R-DME-9856651	MITF-M-dependent gene expression	Drosophila melanogaster
 R-DME-9730414	MITF-M-regulated melanocyte development	Drosophila melanogaster
 R-DME-9841922	MLL4 and MLL3 complexes regulate expression of PPARG target genes in adipogenesis and hepatic steatosis	Drosophila melanogaster
 R-DME-165159	MTOR signalling	Drosophila melanogaster
@@ -462,8 +460,6 @@ R-DME-71291	Metabolism of amino acids and derivatives	Drosophila melanogaster
 R-DME-71387	Metabolism of carbohydrates and carbohydrate derivatives	Drosophila melanogaster
 R-DME-8978934	Metabolism of cofactors	Drosophila melanogaster
 R-DME-6806667	Metabolism of fat-soluble vitamins	Drosophila melanogaster
-R-DME-5263617	Metabolism of ingested MeSeO2H into MeSeH	Drosophila melanogaster
-R-DME-2408508	Metabolism of ingested SeMet, Sec, MeSec into H2Se	Drosophila melanogaster
 R-DME-556833	Metabolism of lipids	Drosophila melanogaster
 R-DME-202131	Metabolism of nitric oxide: NOS3 activation and regulation	Drosophila melanogaster
 R-DME-15869	Metabolism of nucleotides	Drosophila melanogaster
@@ -484,6 +480,7 @@ R-DME-5358508	Mismatch Repair	Drosophila melanogaster
 R-DME-5358606	Mismatch repair (MMR) directed by MSH2:MSH3 (MutSbeta)	Drosophila melanogaster
 R-DME-5358565	Mismatch repair (MMR) directed by MSH2:MSH6 (MutSalpha)	Drosophila melanogaster
 R-DME-1369007	Mitochondrial ABC transporters	Drosophila melanogaster
+R-DME-77289	Mitochondrial Fatty Acid Beta-Oxidation	Drosophila melanogaster
 R-DME-166187	Mitochondrial Uncoupling	Drosophila melanogaster
 R-DME-1592230	Mitochondrial biogenesis	Drosophila melanogaster
 R-DME-8949215	Mitochondrial calcium ion transport	Drosophila melanogaster
@@ -602,6 +599,7 @@ R-DME-9753281	Paracetamol ADME	Drosophila melanogaster
 R-DME-71336	Pentose phosphate pathway	Drosophila melanogaster
 R-DME-156902	Peptide chain elongation	Drosophila melanogaster
 R-DME-2980736	Peptide hormone metabolism	Drosophila melanogaster
+R-DME-390918	Peroxisomal lipid metabolism	Drosophila melanogaster
 R-DME-9033241	Peroxisomal protein import	Drosophila melanogaster
 R-DME-9664873	Pexophagy	Drosophila melanogaster
 R-DME-211945	Phase I - Functionalization of compounds	Drosophila melanogaster
@@ -628,7 +626,6 @@ R-DME-418346	Platelet homeostasis	Drosophila melanogaster
 R-DME-156711	Polo-like kinase mediated events	Drosophila melanogaster
 R-DME-69091	Polymerase switching	Drosophila melanogaster
 R-DME-174411	Polymerase switching on the C-strand of the telomere	Drosophila melanogaster
-R-DME-438064	Post NMDA receptor activation events	Drosophila melanogaster
 R-DME-426496	Post-transcriptional silencing by small RNAs	Drosophila melanogaster
 R-DME-163125	Post-translational modification: synthesis of GPI-anchored proteins	Drosophila melanogaster
 R-DME-597592	Post-translational protein modification	Drosophila melanogaster
@@ -743,6 +740,7 @@ R-DME-9764260	Regulation of Expression and Function of Type II Classical Cadheri
 R-DME-170822	Regulation of Glucokinase by Glucokinase Regulatory Protein	Drosophila melanogaster
 R-DME-3371453	Regulation of HSF1-mediated heat shock response	Drosophila melanogaster
 R-DME-9759476	Regulation of Homotypic Cell-Cell Adhesion	Drosophila melanogaster
+R-DME-877312	Regulation of IFNG signaling	Drosophila melanogaster
 R-DME-381426	Regulation of Insulin-like Growth Factor (IGF) transport and uptake by Insulin-like Growth Factor Binding Proteins (IGFBPs)	Drosophila melanogaster
 R-DME-9758274	Regulation of NF-kappa B signaling	Drosophila melanogaster
 R-DME-9909615	Regulation of PD-L1(CD274) Post-translational modification	Drosophila melanogaster
@@ -841,7 +839,6 @@ R-DME-9932451	SWI/SNF chromatin remodelers	Drosophila melanogaster
 R-DME-9668328	Sealing of the nuclear envelope (NE) by ESCRT-III	Drosophila melanogaster
 R-DME-9663891	Selective autophagy	Drosophila melanogaster
 R-DME-2408522	Selenoamino acid metabolism	Drosophila melanogaster
-R-DME-2408557	Selenocysteine synthesis	Drosophila melanogaster
 R-DME-399954	Sema3A PAK dependent Axon repulsion	Drosophila melanogaster
 R-DME-400685	Sema4D in semaphorin signaling	Drosophila melanogaster
 R-DME-373755	Semaphorin interactions	Drosophila melanogaster
@@ -911,6 +908,7 @@ R-DME-1660499	Synthesis of PIPs at the plasma membrane	Drosophila melanogaster
 R-DME-8847453	Synthesis of PIPs in the nucleus	Drosophila melanogaster
 R-DME-8866652	Synthesis of active ubiquitin: roles of E1 and E2 enzymes	Drosophila melanogaster
 R-DME-5358493	Synthesis of diphthamide-EEF2	Drosophila melanogaster
+R-DME-75876	Synthesis of very long-chain fatty acyl-CoAs	Drosophila melanogaster
 R-DME-445989	TAK1-dependent IKK and NF-kappa-B activation  	Drosophila melanogaster
 R-DME-201681	TCF dependent signaling in response to WNT	Drosophila melanogaster
 R-DME-202403	TCR signaling	Drosophila melanogaster
@@ -962,6 +960,7 @@ R-DME-2173793	Transcriptional activity of SMAD2/SMAD3:SMAD4 heterotrimer	Drosoph
 R-DME-209394	Transcriptional activtion and repression of REL-68 target genes	Drosophila melanogaster
 R-DME-209425	Transcriptional activtion by AP-1 transcription factor	Drosophila melanogaster
 R-DME-209400	Transcriptional activtion by phosphorylated DL/DIF dimer	Drosophila melanogaster
+R-DME-9856649	Transcriptional and post-translational regulation of MITF-M expression and activity	Drosophila melanogaster
 R-DME-8878171	Transcriptional regulation by RUNX1	Drosophila melanogaster
 R-DME-8878166	Transcriptional regulation by RUNX2	Drosophila melanogaster
 R-DME-8878159	Transcriptional regulation by RUNX3	Drosophila melanogaster
@@ -996,7 +995,6 @@ R-DME-69601	Ubiquitin-Mediated Degradation of Phosphorylated Cdc25A	Drosophila m
 R-DME-75815	Ubiquitin-dependent degradation of Cyclin D	Drosophila melanogaster
 R-DME-209461	Ubiquitination and degradation of phosphorylated ARM	Drosophila melanogaster
 R-DME-209360	Ubiquitination and proteolysis of phosphorylated CI	Drosophila melanogaster
-R-DME-438066	Unblocking of NMDA receptors, glutamate binding and activation	Drosophila melanogaster
 R-DME-381119	Unfolded Protein Response (UPR)	Drosophila melanogaster
 R-DME-176974	Unwinding of DNA	Drosophila melanogaster
 R-DME-70635	Urea cycle	Drosophila melanogaster
@@ -1018,6 +1016,7 @@ R-DME-2032785	YAP1- and WWTR1 (TAZ)-stimulated gene expression	Drosophila melano
 R-DME-1606322	ZBP1(DAI) mediated induction of type I IFNs	Drosophila melanogaster
 R-DME-9954716	ZNF598 and the Ribosome-associated Quality Trigger (RQT) complex dissociate a ribosome stalled on a no-go mRNA	Drosophila melanogaster
 R-DME-450302	activated TAK1 mediates p38 MAPK activation	Drosophila melanogaster
+R-DME-2046104	alpha-linolenic (omega3) and linoleic (omega6) acid metabolism	Drosophila melanogaster
 R-DME-72187	mRNA 3'-end processing	Drosophila melanogaster
 R-DME-72086	mRNA Capping	Drosophila melanogaster
 R-DME-75072	mRNA Editing	Drosophila melanogaster
