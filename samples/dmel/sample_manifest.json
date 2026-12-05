@@ -228,6 +228,12 @@
     "jaspar_motif": {
       "real_rows": 5,
       "synthetic": false
+    },
+    "motif_diff": {
+      "real_rows": 0,
+      "synthetic": true,
+      "synthetic_rows": 3,
+      "synthetic_file": "samples/dmel/motif_diff/_mono_probNorm_average.diff"
     }
   }
 }

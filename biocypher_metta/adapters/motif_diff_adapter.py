@@ -25,7 +25,9 @@ class MotifDiffAdapter(Adapter):
       of each motif. There is no confidence letter, so the larger |score| per gene wins.
 
     Defaults reproduce the human KG ids (variant 'DBSNP:<rs>', gene 'ENSEMBL:<id>'). For dmel use
-    variant_prefix='', uppercase_variant=True, gene_prefix='' (variant 'RS123', gene 'FBgn...').
+    variant_prefix='EVA:', uppercase_variant=False, gene_prefix='' so edges reference the EVAAdapter
+    node ids exactly (variant 'EVA:rs123', gene 'FBgn...'). The legacy variant_prefix='' +
+    uppercase_variant=True produced 'RS123', which does not match EVAAdapter's 'EVA:rs123'.
 
     heterodimer ('all' or 'skip', map mode only): a motif with several partners (n_partners > 1,
     e.g. EcR::usp) yields one edge per gene, or is dropped.

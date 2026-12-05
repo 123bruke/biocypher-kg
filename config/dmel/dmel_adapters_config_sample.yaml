@@ -1524,8 +1524,8 @@ motif_diff_tf_snp:                  # snp -> motif (TF gene) edges, MotifDiff ou
       label: tf_snp
       taxon_id: 7227
       threshold: 0.001
-      variant_prefix: ""            # snp ids are 'RS<digits>' in the dmel KG (no DBSNP: prefix)
-      uppercase_variant: true
+      variant_prefix: "EVA:"        # must match EVAAdapter node ids ('EVA:<rsid>', lowercase e.g. EVA:rs123)
+      uppercase_variant: false
       gene_prefix: ""               # gene ids are bare 'FBgn...'
   outdir: MotifDiff
   nodes: False

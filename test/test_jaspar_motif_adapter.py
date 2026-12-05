@@ -607,3 +607,148 @@ def test_biocypher_metta_writer_integration(tmp_path, test_files):
     assert "FBGN0000210" in content
     assert "FBGN0000546" in content
     assert "FBGN0003964" in content
+
+# ---------------------------------------------------------------------------
+# 9. Mapping Status Category Handling (full v4 dataset categories)
+# ---------------------------------------------------------------------------
+
+def _write_status_fixture(tmp_path, statuses):
+    """Build a minimal MEME + mapping fixture for a list of (matrix_id, status)."""
+    meme_lines = ["MEME version 4", "", "ALPHABET= ACGT", ""]
+    map_lines = [
+        "motif_name_in_diff_header\tmatrix_id\tsymbol\tuniprot_ids\tfbgns\tn_partners\tstatus"
+    ]
+    for idx, (matrix_id, status) in enumerate(statuses, start=1):
+        fbgn = f"FBgn{idx:07d}"
+        meme_lines += [
+            f"MOTIF {matrix_id} tf{idx}",
+            "letter-probability matrix: alength= 4 w= 1 nsites= 10 E= 0",
+            " 0.25 0.25 0.25 0.25",
+            "",
+        ]
+        map_lines.append(
+            f"{matrix_id} tf{idx}\t{matrix_id}\ttf{idx}\tP0000{idx}\t{fbgn}\t1\t{status}"
+        )
+    meme_file = tmp_path / "status.meme"
+    map_file = tmp_path / "status_map.tsv"
+    meme_file.write_text("\n".join(meme_lines), encoding="utf-8")
+    map_file.write_text("\n".join(map_lines) + "\n", encoding="utf-8")
+    return meme_file, map_file
+
+
+def test_real_mapping_status_categories_are_accepted(tmp_path):
+    """The authoritative v4 statuses must all produce motif nodes (regression for
+    the former status == 'ok' filter, which silently dropped the whole full set)."""
+    statuses = [
+        ("MA0001.1", "agree"),
+        ("MA0002.1", "acc_only"),
+        ("MA0003.1", "curated"),
+        ("MA0004.1", "symbol_sibling"),
+    ]
+    meme_file, map_file = _write_status_fixture(tmp_path, statuses)
+    adapter = JasparMotifAdapter(filepath=str(meme_file), motif_map_path=str(map_file))
+    nodes = list(adapter.get_nodes())
+    assert len(nodes) == 4
+    assert {n[0] for n in nodes} == {
+        "FBgn0000001", "FBgn0000002", "FBgn0000003", "FBgn0000004"
+    }
+    assert adapter.status_counts == {
+        "agree": 1, "acc_only": 1, "curated": 1, "symbol_sibling": 1
+    }
+
+
+def test_negative_mapping_statuses_are_skipped(tmp_path):
+    """Explicit negative statuses must never emit nodes, even if FBgns leak in."""
+    statuses = [
+        ("MA0001.1", "unmapped"),
+        ("MA0002.1", "no_gene"),
+        ("MA0003.1", "rejected"),
+        ("MA0004.1", "failed"),
+    ]
+    meme_file, map_file = _write_status_fixture(tmp_path, statuses)
+    adapter = JasparMotifAdapter(filepath=str(meme_file), motif_map_path=str(map_file))
+    assert list(adapter.get_nodes()) == []
+
+
+def test_unknown_status_with_fbgn_is_not_silently_dropped(tmp_path, caplog):
+    """An unrecognised but non-empty status with a valid FBgn must be kept."""
+    meme_file, map_file = _write_status_fixture(tmp_path, [("MA0001.1", "needs_review")])
+    adapter = JasparMotifAdapter(filepath=str(meme_file), motif_map_path=str(map_file))
+    nodes = list(adapter.get_nodes())
+    assert len(nodes) == 1
+    assert nodes[0][0] == "FBgn0000001"
+
+
+# ---------------------------------------------------------------------------
+# 10. Background Frequency Parsing & PWM reproducibility
+# ---------------------------------------------------------------------------
+
+def test_multiline_background_frequencies_are_parsed(tmp_path):
+    """Background frequencies wrapped over several lines must be fully parsed."""
+    meme = tmp_path / "bg.meme"
+    meme.write_text(
+        "MEME version 4\n\nALPHABET= ACGT\n\n"
+        "Background letter frequencies (from uniform background):\n"
+        "A 0.10000 C 0.20000\n"
+        "G 0.30000 T 0.40000\n\n"
+        "MOTIF MA0001.1 tf\n"
+        "letter-probability matrix: alength= 4 w= 1 nsites= 10 E= 0\n"
+        " 0.100000 0.200000 0.300000 0.400000\n",
+        encoding="utf-8",
+    )
+    m = tmp_path / "bg_map.tsv"
+    m.write_text(
+        "motif_name_in_diff_header\tmatrix_id\tsymbol\tuniprot_ids\tfbgns\tn_partners\tstatus\n"
+        "MA0001.1 tf\tMA0001.1\ttf\tP00001\tFBgn0000001\t1\tagree\n",
+        encoding="utf-8",
+    )
+    adapter = JasparMotifAdapter(filepath=str(meme), motif_map_path=str(m))
+    parsed = adapter.parse_meme_file()
+    assert parsed["MA0001.1"]["background"] == {
+        "A": 0.1, "C": 0.2, "G": 0.3, "T": 0.4
+    }
+    # Every PWM entry of this matrix is exactly 0 (P == background).
+    for pwm_key in ("pwm_A", "pwm_C", "pwm_G", "pwm_T"):
+        assert parsed["MA0001.1"]["pwm"][pwm_key][0] == pytest.approx(0.0, abs=1e-12)
+    # Raw PPM is preserved for auditing.
+    assert parsed["MA0001.1"]["ppm"]["T"] == [pytest.approx(0.4)]
+
+
+# ---------------------------------------------------------------------------
+# 11. Downstream MotifDiff / TF-SNP compatibility
+# ---------------------------------------------------------------------------
+
+def test_motifdiff_tf_snp_targets_resolve_to_motif_nodes(tmp_path, test_files):
+    """Every gene targeted by a tf_snp edge must have a matching motif node id."""
+    from biocypher_metta.adapters.motif_diff_adapter import MotifDiffAdapter
+
+    meme_file, map_file = test_files
+    jaspar = JasparMotifAdapter(filepath=str(meme_file), motif_map_path=str(map_file))
+    node_ids = {n[0].upper() for n in jaspar.get_nodes()}
+
+    diff = tmp_path / "dmel.diff"
+    diff.write_text(
+        "variant\tMA0010.1 br\tMA0534.1 EcR::usp\tMA0535.1 Da::twi\tMA9999.1 no_gene\n"
+        "rs123\t0.5\t-0.4\t0.2\t0.9\n",
+        encoding="utf-8",
+    )
+    motif_diff = MotifDiffAdapter(
+        filepath=str(diff),
+        motif_map_path=str(map_file),
+        label="tf_snp",
+        taxon_id=7227,
+        threshold=0.001,
+        variant_prefix="EVA:",
+        uppercase_variant=False,
+        gene_prefix="",
+    )
+    edges = list(motif_diff.get_edges())
+    assert edges, "expected tf_snp edges"
+    targets = {e[1].upper() for e in edges}
+
+    # All TF-SNP targets are resolvable to motif nodes (after id normalisation).
+    assert targets <= node_ids, f"unresolved targets: {targets - node_ids}"
+    # Heterodimer partners are independently resolvable.
+    assert {"FBGN0000546", "FBGN0003964"} <= targets
+    # Variant id formatting matches EVAAdapter's dmel snp node ids exactly ('EVA:<rsid>').
+    assert all(e[0] == "EVA:rs123" for e in edges)

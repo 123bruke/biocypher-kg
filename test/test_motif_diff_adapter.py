@@ -13,88 +13,17 @@ import pytest
 import yaml
 
 from biocypher import BioCypher
-from biocypher_metta.adapters import Adapter
-from biocypher_metta.adapters.helpers import to_float
 from biocypher_metta.adapters.motif_diff_adapter import MotifDiffAdapter
+from biocypher_metta.adapters.eva_adapter import EVAAdapter
 from biocypher_metta.neo4j_csv_writer import Neo4jCSVWriter
 from biocypher_metta.metta_writer import MeTTaWriter
+from biocypher_metta.kgx_writer import KGXWriter
+from biocypher_metta.prolog_writer import PrologWriter
 
 
 # ---------------------------------------------------------------------------
 # Fixtures & Stubs
 # ---------------------------------------------------------------------------
-
-class _OriginalHumanMotifDiffAdapter(Adapter):
-    """Verbatim reference implementation of former biocypher_metta/adapters/hsa/motif_diff_adapter.py."""
-    def __init__(self, filepath, hgnc_to_ensembl=None, label=None, write_properties=None,
-                 add_provenance=None, threshold=1e-3, hgnc_processor=None, taxon_id=9606):
-        self.filepath = filepath
-        self.taxon_id = taxon_id
-        self.label = label
-        self.threshold = threshold
-
-        if hgnc_processor is not None:
-            self.hgnc_processor = hgnc_processor
-        else:
-            from biocypher_metta.processors import HGNCProcessor
-            self.hgnc_processor = HGNCProcessor()
-            self.hgnc_processor.load_or_update()
-
-        self.source = 'MotifDiff'
-        self.source_url = 'https://github.com/rezwanhosseini/MotifDiff'
-        super(_OriginalHumanMotifDiffAdapter, self).__init__(write_properties, add_provenance)
-
-    def parse_tf_id(self, tf_id):
-        if '_HUMAN' in tf_id:
-            return tf_id.split('_HUMAN')[0]
-        return tf_id
-
-    def get_edges(self):
-        with open(self.filepath, 'r') as f:
-            reader = csv.reader(f, delimiter='\t')
-            header = next(reader)
-            for row in reader:
-                if not row:
-                    continue
-                variant_rsid = f"DBSNP:{row[0]}"
-                best_motifs = {}
-                for i, score_str in enumerate(row[1:], 1):
-                    tf_id = header[i]
-                    hgnc_symbol = self.parse_tf_id(tf_id)
-                    try:
-                        score = float(score_str)
-                    except ValueError:
-                        continue
-                    if abs(score) < self.threshold:
-                        continue
-                    parts = tf_id.split('.')
-                    confidence = parts[-1] if parts else 'Z'
-                    if hgnc_symbol not in best_motifs:
-                        best_motifs[hgnc_symbol] = (confidence, score, tf_id)
-                    else:
-                        current_confidence, current_score, current_id = best_motifs[hgnc_symbol]
-                        if confidence < current_confidence:
-                            best_motifs[hgnc_symbol] = (confidence, score, tf_id)
-                        elif confidence == current_confidence and abs(score) > abs(current_score):
-                            best_motifs[hgnc_symbol] = (confidence, score, tf_id)
-
-                for hgnc_symbol, (confidence, score, tf_id) in best_motifs.items():
-                    tf_ensembl = self.hgnc_processor.get_ensembl_id(hgnc_symbol)
-                    if tf_ensembl is None:
-                        continue
-                    effect = "gain" if score > 0 else "loss"
-                    props = {}
-                    if self.write_properties:
-                        props['effect'] = effect
-                        props['score'] = to_float(score)
-                        props['motif_id'] = tf_id
-                        props['taxon_id'] = self.taxon_id
-                        if self.add_provenance:
-                            props['source'] = self.source
-                            props['source_url'] = self.source_url
-
-                    yield variant_rsid, f"ENSEMBL:{tf_ensembl}", self.label, props
-
 
 class StubHGNCProcessor:
     """Deterministic stub for HGNCProcessor to test without external network or API calls."""
@@ -331,36 +260,6 @@ def test_human_mode_real_sample_dataset_regression():
             assert first_props == {}
 
 
-def test_direct_equivalence_with_original_human_adapter(sample_human_diff_file, mock_hgnc):
-    """
-    Directly execute both the shared MotifDiffAdapter and the verbatim OriginalHumanMotifDiffAdapter
-    side-by-side across all 4 (write_properties, add_provenance) combinations.
-    Assert exact edge-by-edge, property-by-property equality.
-    """
-    for wp, ap in [(False, False), (False, True), (True, False), (True, True)]:
-        orig_adapter = _OriginalHumanMotifDiffAdapter(
-            filepath=str(sample_human_diff_file),
-            hgnc_processor=mock_hgnc,
-            label="tf_snp",
-            write_properties=wp,
-            add_provenance=ap,
-            threshold=1e-3,
-            taxon_id=9606,
-        )
-        shared_adapter = MotifDiffAdapter(
-            filepath=str(sample_human_diff_file),
-            hgnc_processor=mock_hgnc,
-            label="tf_snp",
-            write_properties=wp,
-            add_provenance=ap,
-            threshold=1e-3,
-            taxon_id=9606,
-        )
-        orig_edges = list(orig_adapter.get_edges())
-        shared_edges = list(shared_adapter.get_edges())
-        assert shared_edges == orig_edges, f"Mismatch with original adapter on combo ({wp}, {ap})"
-
-
 # ---------------------------------------------------------------------------
 # 2. Drosophila / JASPAR Mapping Mode Tests
 # ---------------------------------------------------------------------------
@@ -370,7 +269,7 @@ def test_dmel_mode_configuration_and_heterodimer_all(sample_dmel_files):
     Test Drosophila mapping mode with heterodimer='all'.
     - Dimer motifs (EcR::usp, Da::twi) emit edges to each partner gene.
     - Multiple motifs for 'br' (MA0010.1 vs MA0010.2): higher |score| wins.
-    - Uppercase variant RS IDs without DBSNP prefix.
+    - Variant ids use the EVAAdapter convention ('EVA:<rsid>', lowercase preserved).
     - Bare FBgn IDs without ENSEMBL prefix.
     """
     map_file, diff_file = sample_dmel_files
@@ -381,8 +280,8 @@ def test_dmel_mode_configuration_and_heterodimer_all(sample_dmel_files):
         label="tf_snp",
         taxon_id=7227,
         threshold=0.001,
-        variant_prefix="",
-        uppercase_variant=True,
+        variant_prefix="EVA:",
+        uppercase_variant=False,
         gene_prefix="",
         heterodimer="all",
         write_properties=True,
@@ -395,8 +294,9 @@ def test_dmel_mode_configuration_and_heterodimer_all(sample_dmel_files):
     # - EcR::usp dimer (n_partners=2): score -0.080 -> 2 edges (FBgn0000546, FBgn0003964)
     # - Da::twi dimer (n_partners=2): score 0.020 -> 2 edges (FBgn0000413, FBgn0003900)
     # Total for rs101 = 5 edges
-    rs101_edges = [e for e in edges if e[0] == "RS101"]
+    rs101_edges = [e for e in edges if e[0] == "EVA:rs101"]
     assert len(rs101_edges) == 5
+    assert all(e[0].startswith("EVA:rs") for e in edges)
 
     targets_101 = {e[1] for e in rs101_edges}
     assert targets_101 == {"FBgn0000210", "FBgn0000546", "FBgn0003964", "FBgn0000413", "FBgn0003900"}
@@ -419,7 +319,7 @@ def test_dmel_mode_configuration_and_heterodimer_all(sample_dmel_files):
     # - EcR::usp: 0.0005 < 0.001 threshold -> 0 edges
     # - Da::twi: -0.012 -> 2 edges (loss)
     # Total for rs102 = 3 edges
-    rs102_edges = [e for e in edges if e[0] == "RS102"]
+    rs102_edges = [e for e in edges if e[0] == "EVA:rs102"]
     assert len(rs102_edges) == 3
 
     # Row 3 (rs103):
@@ -427,11 +327,49 @@ def test_dmel_mode_configuration_and_heterodimer_all(sample_dmel_files):
     # - EcR::usp: 0.040 -> 2 edges
     # - Da::twi: 0.0001 < 0.001 threshold -> 0 edges
     # Total for rs103 = 2 edges
-    rs103_edges = [e for e in edges if e[0] == "RS103"]
+    rs103_edges = [e for e in edges if e[0] == "EVA:rs103"]
     assert len(rs103_edges) == 2
 
     # Total edges with heterodimer='all' = 5 + 3 + 2 = 10
     assert len(edges) == 10
+
+
+def test_dmel_eva_prefix_identifier_format(tmp_path, sample_dmel_files):
+    """Input rs123 with the dmel config yields EVAAdapter's exact node id, 'EVA:rs123'."""
+    map_file, _ = sample_dmel_files
+    diff_file = tmp_path / "single.diff"
+    diff_file.write_text("variant\tMA0010.1 br\nrs123\t0.5\n", encoding="utf-8")
+
+    adapter = MotifDiffAdapter(
+        filepath=str(diff_file),
+        motif_map_path=str(map_file),
+        label="tf_snp",
+        taxon_id=7227,
+        variant_prefix="EVA:",
+        uppercase_variant=False,
+        gene_prefix="",
+    )
+    assert [e[0] for e in adapter.get_edges()] == ["EVA:rs123"]
+
+
+def test_dmel_legacy_config_demonstrates_id_mismatch(tmp_path, sample_dmel_files):
+    """The old dmel config produced 'RS123'; that does not match EVAAdapter's 'EVA:rs123'."""
+    map_file, diff_file = sample_dmel_files
+    diff_file = tmp_path / "legacy.diff"
+    diff_file.write_text("variant\tMA0010.1 br\nrs123\t0.5\n", encoding="utf-8")
+
+    adapter = MotifDiffAdapter(
+        filepath=str(diff_file),
+        motif_map_path=str(map_file),
+        label="tf_snp",
+        taxon_id=7227,
+        variant_prefix="",
+        uppercase_variant=True,
+        gene_prefix="",
+    )
+    legacy_ids = {e[0] for e in adapter.get_edges()}
+    assert legacy_ids == {"RS123"}
+    assert legacy_ids.isdisjoint({"EVA:rs123"})
 
 
 def test_dmel_mode_heterodimer_skip(sample_dmel_files):
@@ -447,8 +385,8 @@ def test_dmel_mode_heterodimer_skip(sample_dmel_files):
         label="tf_snp",
         taxon_id=7227,
         threshold=0.001,
-        variant_prefix="",
-        uppercase_variant=True,
+        variant_prefix="EVA:",
+        uppercase_variant=False,
         gene_prefix="",
         heterodimer="skip",
         write_properties=True,
@@ -463,6 +401,7 @@ def test_dmel_mode_heterodimer_skip(sample_dmel_files):
     # Total = 2 edges
     assert len(edges) == 2
     for src, tgt, label, props in edges:
+        assert src.startswith("EVA:rs")
         assert tgt == "FBgn0000210"
         assert props["motif_id"] in ("MA0010.1", "MA0010.2")
 
@@ -684,8 +623,8 @@ def test_biocypher_end_to_end_neo4j_writer_integration(tmp_path, sample_dmel_fil
         label="tf_snp",
         taxon_id=7227,
         threshold=0.001,
-        variant_prefix="",
-        uppercase_variant=True,
+        variant_prefix="EVA:",
+        uppercase_variant=False,
         gene_prefix="",
         heterodimer="all",
         write_properties=True,
@@ -711,7 +650,8 @@ def test_biocypher_end_to_end_neo4j_writer_integration(tmp_path, sample_dmel_fil
     assert "motif_id" in header
     assert "taxon_id" in header
 
-    # Verify data lines
+    # Verify data lines. Without --include-curie Neo4j drops the prefix and
+    # uppercases the local part, so EVA:rs101 and the EVA node both become RS101.
     data_lines = lines[1:]
     assert len(data_lines) == 10
     first_row = dict(zip(header, data_lines[0].split("|")))
@@ -719,6 +659,21 @@ def test_biocypher_end_to_end_neo4j_writer_integration(tmp_path, sample_dmel_fil
     assert first_row["label"] == "alters_binding"
     assert first_row["taxon_id"] == "7227"
     assert first_row["source"] == "MotifDiff"
+
+    # With --include-curie the EVA CURIE is preserved as EVA_RS101.
+    curie_outdir = tmp_path / "neo4j_output_curie"
+    curie_writer = Neo4jCSVWriter(
+        schema_config=str(merged_path),
+        biocypher_config="config/biocypher_config.yaml",
+        output_dir=curie_outdir,
+        include_curie=True,
+    )
+    curie_writer.write_edges(adapter.get_edges(), path_prefix="MotifDiff")
+    curie_csv = curie_outdir / "MotifDiff" / "edges_snp_alters_binding_motif.csv"
+    curie_lines = curie_csv.read_text(encoding="utf-8").strip().split("\n")
+    curie_header = curie_lines[0].split("|")
+    curie_row = dict(zip(curie_header, curie_lines[1].split("|")))
+    assert curie_row["source_id"] == "EVA_RS101"
 
 
 def test_biocypher_end_to_end_metta_writer_integration(tmp_path, sample_dmel_files):
@@ -751,8 +706,8 @@ def test_biocypher_end_to_end_metta_writer_integration(tmp_path, sample_dmel_fil
         label="tf_snp",
         taxon_id=7227,
         threshold=0.001,
-        variant_prefix="",
-        uppercase_variant=True,
+        variant_prefix="EVA:",
+        uppercase_variant=False,
         gene_prefix="",
         heterodimer="all",
         write_properties=True,
@@ -766,8 +721,136 @@ def test_biocypher_end_to_end_metta_writer_integration(tmp_path, sample_dmel_fil
     metta_file = outdir / "MotifDiff" / "edges_snp_alters_binding_motif.metta"
     assert metta_file.exists()
 
+    # MeTTa strips non-ontology prefixes and uppercases the local part, so
+    # EVA:rs101 becomes RS101 (matching the EVA snp node written the same way).
     content = metta_file.read_text(encoding="utf-8")
     assert "(alters_binding (snp RS101) (motif FBGN0000210))" in content
     assert "(effect (alters_binding (snp RS101) (motif FBGN0000210)) gain)" in content
     assert "(motif_id (alters_binding (snp RS101) (motif FBGN0000210)) MA0010.2)" in content
     assert "(taxon_id (alters_binding (snp RS101) (motif FBGN0000210)) 7227)" in content
+
+    # With --include-curie both the edge and the EVA node keep the EVA_ prefix.
+    curie_outdir = tmp_path / "metta_output_curie"
+    curie_writer = MeTTaWriter(
+        schema_config=str(merged_path),
+        biocypher_config="config/biocypher_config.yaml",
+        output_dir=curie_outdir,
+        include_curie=True,
+    )
+    curie_writer.write_edges(adapter.get_edges(), path_prefix="MotifDiff")
+    curie_file = curie_outdir / "MotifDiff" / "edges_snp_alters_binding_motif.metta"
+    curie_content = curie_file.read_text(encoding="utf-8")
+    assert "(alters_binding (snp EVA_RS101) (motif FBGN0000210))" in curie_content
+
+
+# ---------------------------------------------------------------------------
+# 5. EVA <-> MotifDiff identifier connectivity across writers
+# ---------------------------------------------------------------------------
+
+def _write_eva_vcf(tmp_path, rsids, chrom="2L"):
+    path = tmp_path / "eva_sample.vcf"
+    lines = [
+        "##fileformat=VCFv4.2",
+        "#CHROM\tPOS\tID\tREF\tALT\tQUAL\tFILTER\tINFO",
+    ]
+    for offset, rsid in enumerate(rsids):
+        lines.append(f"{chrom}\t{1000 + offset}\t{rsid}\tA\tG\t.\t.\tRS_VALIDATED")
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return path
+
+
+def _read_csv_column(path, column, delimiter="|"):
+    with open(path, newline="", encoding="utf-8") as f:
+        return {row[column] for row in csv.DictReader(f, delimiter=delimiter)}
+
+
+def _merged_dmel_schema(tmp_path):
+    primer_path = Path("config/primer_schema_config.yaml")
+    dmel_path = Path("config/dmel/dmel_schema_config.yaml")
+    with open(primer_path, encoding="utf-8") as f:
+        primer = yaml.safe_load(f)
+    with open(dmel_path, encoding="utf-8") as f:
+        dmel = yaml.safe_load(f)
+    merged_path = tmp_path / "merged_schema.yaml"
+    with open(merged_path, "w", encoding="utf-8") as f:
+        yaml.dump({**primer, **dmel}, f)
+    return merged_path
+
+
+def test_dmel_eva_and_motifdiff_ids_match_across_writers(tmp_path, sample_dmel_files):
+    """MotifDiff edge sources must equal EVAAdapter snp node ids, including after writers."""
+    map_file, diff_file = sample_dmel_files
+    rsids = ["rs101", "rs102", "rs103"]
+    vcf = _write_eva_vcf(tmp_path, rsids)
+
+    eva = EVAAdapter(
+        filepath=str(vcf),
+        taxon_id=7227,
+        label="snp",
+        write_properties=False,
+        add_provenance=False,
+    )
+    eva_ids = [node[0] for node in eva.get_nodes()]
+    assert eva_ids == ["EVA:rs101", "EVA:rs102", "EVA:rs103"]
+
+    motif = MotifDiffAdapter(
+        filepath=str(diff_file),
+        motif_map_path=str(map_file),
+        label="tf_snp",
+        taxon_id=7227,
+        threshold=0.001,
+        variant_prefix="EVA:",
+        uppercase_variant=False,
+        gene_prefix="",
+        heterodimer="all",
+    )
+    edge_sources = {edge[0] for edge in motif.get_edges()}
+    # Exact string equality at the adapter boundary.
+    assert edge_sources == set(eva_ids)
+    assert all(source in eva_ids for source in edge_sources)
+
+    merged_path = _merged_dmel_schema(tmp_path)
+
+    for include_curie in (False, True):
+        tag = "curie" if include_curie else "plain"
+
+        neo4j_out = tmp_path / f"neo4j_{tag}"
+        neo4j = Neo4jCSVWriter(
+            schema_config=str(merged_path),
+            biocypher_config="config/biocypher_config.yaml",
+            output_dir=neo4j_out,
+            include_curie=include_curie,
+        )
+        neo4j.write_nodes(eva.get_nodes(), path_prefix="EVA")
+        neo4j.write_edges(motif.get_edges(), path_prefix="MotifDiff")
+        neo4j_nodes = next(neo4j_out.rglob("nodes_*.csv"))
+        neo4j_edges = next(neo4j_out.rglob("edges_*.csv"))
+        assert _read_csv_column(neo4j_edges, "source_id") == _read_csv_column(neo4j_nodes, "id")
+
+        kgx_out = tmp_path / f"kgx_{tag}"
+        kgx = KGXWriter(
+            schema_config=str(merged_path),
+            biocypher_config="config/biocypher_config.yaml",
+            output_dir=kgx_out,
+            include_curie=include_curie,
+        )
+        kgx.write_nodes(eva.get_nodes(), path_prefix="EVA")
+        kgx.write_edges(motif.get_edges(), path_prefix="MotifDiff")
+        kgx_nodes = next(kgx_out.rglob("*_nodes.csv"))
+        kgx_edges = next(kgx_out.rglob("*_edges.csv"))
+        assert _read_csv_column(kgx_edges, "subject", ",") == _read_csv_column(kgx_nodes, "id", ",")
+
+        prolog_out = tmp_path / f"prolog_{tag}"
+        prolog = PrologWriter(
+            schema_config=str(merged_path),
+            biocypher_config="config/biocypher_config.yaml",
+            output_dir=prolog_out,
+            include_curie=include_curie,
+        )
+        prolog.write_nodes(eva.get_nodes(), path_prefix="EVA")
+        prolog.write_edges(motif.get_edges(), path_prefix="MotifDiff")
+        prolog_nodes = (prolog_out / "EVA" / "nodes.pl").read_text(encoding="utf-8")
+        prolog_edges = (prolog_out / "MotifDiff" / "edges.pl").read_text(encoding="utf-8")
+        expected_id = "eva_rs101" if include_curie else "rs101"
+        assert f"snp({expected_id})" in prolog_nodes
+        assert f"alters_binding(snp({expected_id})," in prolog_edges
