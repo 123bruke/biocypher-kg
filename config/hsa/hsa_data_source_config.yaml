@@ -17,7 +17,7 @@ alliance:
     - https://fms.alliancegenome.org/download/DISEASE-ALLIANCE_COMBINED.tsv.gz  # gene to disease
     - https://download.alliancegenome.org/8.3.0/EXPRESSION-ALLIANCE/COMBINED/EXPRESSION-ALLIANCE_COMBINED_6.tsv.gz  # gene to expression location (ontologies like GO, FBbt, etc) NO HUMAN DATA
     - https://download.alliancegenome.org/8.3.0/INTERACTION-MOL/COMBINED/INTERACTION-MOL_COMBINED_5.tsv.gz          # Format is like that processed by dmel.dmel_physical_interaction_psimi_adapter
-    - https://fms.alliancegenome.org/download/ORTHOLOGY-ALLIANCE_COMBINED.tsv.gz  # 8.3.0 copy is gone; latest release
+    - https://download.alliancegenome.org/8.3.0/ORTHOLOGY-ALLIANCE/COMBINED/ORTHOLOGY-ALLIANCE_COMBINED.tsv.gz    
   local_files:
     alliance_disease: {pattern: "alliance/DISEASE-ALLIANCE_COMBINED.tsv.gz", stable_name: "alliance/DISEASE-ALLIANCE_COMBINED.tsv.gz"}
     alliance_orthology: {pattern: "alliance/ORTHOLOGY-ALLIANCE_COMBINED.tsv.gz", stable_name: "alliance/ORTHOLOGY-ALLIANCE_COMBINED.tsv.gz"}
@@ -38,10 +38,9 @@ cadd:
   local_files:
     cadd: {pattern: "cadd/cadd.forgedb.csv.gz", stable_name: "cadd/cadd.forgedb.csv.gz"}
 
-catlasv1:  # the key is the folder the CATLAS adapters read (catlasv1/)
+catlas:
   name: CATLAS Single-Cell Chromatin Accessibility Atlas (v1, hg38)
   version: {strategy: url_regex, pattern: 'catlas(v\d+)', vtype: sequential}
-  extract: false  # the adapters read cCRE_hg38.tsv.gz as is
   url:
     cCRE_hg38.tsv.gz: https://decoder-genetics.wustl.edu/catlasv1/humanenhancer/data/cCRE_hg38.tsv.gz
     Cell_ontology.tsv: https://decoder-genetics.wustl.edu/catlasv1/humanenhancer/data/Cell_ontology.tsv
@@ -86,21 +85,8 @@ dbsuper:
   compress: gzip
   # url: http://asntech.org/dbsuper/data/dbSUPER_v1_GRCh38.bed.gz       #  no  such file
   url: https://asntech.org/dbsuper/data/dbSUPER_SuperEnhancers_hg19.tsv
-  # dbSUPER is only published on hg19; the downloader lifts it to hg38 with UCSC liftOver.
-  # Output keeps every column, replaces chrom/start/stop with hg38 values and appends
-  # orig_chrom/orig_start/orig_end. Dropped rows: <output>.unmapped.tsv; counts: <output>.liftover_summary.txt
-  liftover:
-    from: hg19
-    to: hg38
-    chain_url: https://hgdownload.soe.ucsc.edu/goldenPath/hg19/liftOver/hg19ToHg38.over.chain.gz
-    min_match: 0.90
-    files:
-      - input: dbsuper/dbSUPER_SuperEnhancers_hg19.tsv.gz
-        output: dbsuper/dbSUPER_SuperEnhancers_hg38.tsv.gz
-        columns: {chrom: 0, start: 1, end: 2}
-        header_lines: 1
   local_files:
-    dbsuper: {pattern: "dbsuper/dbSUPER_SuperEnhancers_hg38.tsv.gz", stable_name: "dbsuper/dbSUPER_SuperEnhancers_hg38.tsv.gz"}
+    dbsuper: {pattern: "dbsuper/dbSUPER_SuperEnhancers_hg19.tsv.gz", stable_name: "dbsuper/dbSUPER_SuperEnhancers_hg19.tsv.gz"}
 
 dbvar:
   name: NCBI dbVar
@@ -117,12 +103,7 @@ dgv:
 enhancer_atlas:
   name: EnhancerAtlas (SingleCellDB)
   extract: false
-  # Raw hg19 download. lift_enhancer_atlas.py lifts it to GRCh38 into enhancer_atlas/
-  # (bed/, enhancer_gene/, ep_only_nodes.bed), which is what the adapter reads.
-  subdir: non_lifted
   bed_url: http://singlecelldb.com/data/download/species_enh_bed.tar.gz
-  # per-tissue BEDs (enhancer/<species>/<tissue>.bed), the node source of the adapter
-  tissue_bed_url: http://singlecelldb.com/data/download/enhancer.tar.tgz
   ep_base_url: http://singlecelldb.com/data/AllEPs/hs
   tissues:
     - A375
@@ -235,11 +216,6 @@ enhancer_atlas:
     - U2OS
     - VCaP
     - ZR75-30
-  # The lifted folder (not the raw download) is what sample generation reads. It is found by
-  # summary.txt, which only lift_enhancer_atlas.py writes: raw hg19/dm3 files (non_lifted/, or
-  # the merged BED of older layouts) never match it.
-  local_files:
-    enhancer_atlas_lifted: {pattern: "enhancer_atlas/summary.txt", stable_name: "enhancer_atlas"}
 
 # fabian:  <----::: deleted
 #   name: Fabian
@@ -252,6 +228,8 @@ enhancer_atlas:
 #   name: FAVOR
 #   url:
 #     chr16: https://dataverse.harvard.edu/api/access/datafile/6388551/   # file in the url: FAVOR.FullDB.Chr16.tar.gz
+  local_files:
+    enhancer_atlas_bed: {pattern: "enhancer_atlas/hs.bed.gz", stable_name: "enhancer_atlas/hs.bed.gz"}
 
 epd:
   name: Eukaryotic Promoter Database
@@ -268,38 +246,33 @@ gaf:
     gaf: {pattern: "gaf/goa_human.gaf.gz", stable_name: "gaf/goa_human.gaf.gz"}
 
 gencode:
-  name: GENCODE v50
+  name: GENCODE v49
   version: {strategy: url_regex, pattern: 'gencode\.(v\d+)\.', vtype: sequential}
   source_url: https://www.gencodegenes.org/
   extract: false
   url:
-    # Pinned to release_50/, not latest_release/: latest_release/ only holds the
-    # newest release, so these versioned file names disappear from it at the next
-    # GENCODE release. To move to a newer release, change it here, in
-    # adapters/__init__.py's SPECIES_INFO features_data_url and in the gencode
-    # filepaths of config/hsa/hsa_adapters_config.yaml (the adapters read the
-    # release from the file name).
+    # Pinned to release_49/ (not latest_release/, which now serves v50+ and
+    # 404s on these v49-named files) -- the v49 pin matches gencode_gene_adapter.py's
+    # self.version and adapters/__init__.py's SPECIES_INFO features_data_url, both
+    # hardcoded to v49 too. Bumping the pin means updating all three together.
     #
     # Primary assembly, reference chromosomes only -- used by the real KG
     # adapters (gencode_gene_adapter.py etc, see hsa_adapters_config.yaml).
-    - https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_50/gencode.v50.annotation.gtf.gz
+    - https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_49/gencode.v49.annotation.gtf.gz
     # Comprehensive: reference chromosomes + scaffolds + assembly patches +
     # alternate loci (haplotypes) -- used by scripts/generate_connected_sample.py's
     # gene<->transcript backbone map (SOURCE_FILES["hsa"]["gtf"]), which wants the
     # widest possible transcript coverage for genes on alternate loci.
-    - https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_50/gencode.v50.chr_patch_hapl_scaff.annotation.gtf.gz
+    - https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_49/gencode.v49.chr_patch_hapl_scaff.annotation.gtf.gz
   local_files:
     gtf: {pattern: "gencode/gencode.v*.chr_patch_hapl_scaff.annotation.gtf.gz", stable_name: "ensembl/gencode.gtf.gz"}
 
-gtex:  # the key is the folder the GTEx adapters read (gtex/eqtl/)
-  name: GTEx eQTL (ForgeDB)
-  # The GTEx eQTL and expression adapters both read ForgeDB's GTEx export, not the
-  # raw GTEx tarball (storage.googleapis.com/adult-gtex/bulk-qtl/v10/...eQTL.tar).
-  version: {strategy: url_regex, pattern: '/gtex/(v[\d.]+)/', vtype: semver}
-  extract: false
-  url:
-    eqtl:
-      - https://forgedb.cancer.gov/api/gtex/v1.0/gtex.forgedb.csv.gz
+gtex_eqtl:
+  name: GTEx eQTL
+  version: {strategy: url_regex, pattern: 'GTEx_Analysis_(v\d+)', vtype: sequential}
+  # bucket: adult-gtex
+  # path: bulk-qtl/v8/single-tissue-cis-qtl/GTEx_Analysis_v8_eQTL.tar
+  url: https://storage.googleapis.com/adult-gtex/bulk-qtl/v10/single-tissue-cis-qtl/GTEx_Analysis_v10_eQTL.tar
   local_files:
     gtex_forgedb: {pattern: "gtex/eqtl/gtex.forgedb.csv.gz", stable_name: "gtex/eqtl/gtex.forgedb.csv.gz"}
 
@@ -314,11 +287,10 @@ gwas:
 hocomoco:
   name: HOCOMOCOv11
   version: {strategy: static, value: v11}
-  # The PWM archive holds pwm/*.pwm and is unpacked here, so the motifs land at
-  # hocomoco/pwm/ and the annotation at hocomoco/, where the adapter reads them.
+  extract_tar: true
   url:
-    - https://hocomoco11.autosome.org/final_bundle/hocomoco11/core/HUMAN/mono/HOCOMOCOv11_core_annotation_HUMAN_mono.tsv
-    - https://hocomoco11.autosome.org/final_bundle/hocomoco11/core/HUMAN/mono/HOCOMOCOv11_core_pwm_HUMAN_mono.tar.gz
+    annotation: https://hocomoco11.autosome.org/final_bundle/hocomoco11/core/HUMAN/mono/HOCOMOCOv11_core_annotation_HUMAN_mono.tsv
+    pwm: https://hocomoco11.autosome.org/final_bundle/hocomoco11/core/HUMAN/mono/HOCOMOCOv11_core_pwm_HUMAN_mono.tar.gz
   local_files:
     hocomoco_annotation: {pattern: "hocomoco/HOCOMOCOv11_core_annotation_HUMAN_mono.tsv", stable_name: "hocomoco/HOCOMOCOv11_core_annotation_HUMAN_mono.tsv"}
 
@@ -326,8 +298,8 @@ hpo:
   name: Human Phenotype Ontology Phenotype and disease associations
   version: {strategy: url_regex, pattern: 'releases/download/v(\d{4}-\d{2}-\d{2})/', vtype: date}
   url:
-  - https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2026-09-01/genes_to_disease.txt
-  - https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2026-09-01/genes_to_phenotype.txt
+  - https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2025-11-24/genes_to_disease.txt
+  - https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2025-11-24/genes_to_phenotype.txt
   local_files:
     hpo_gene_disease: {pattern: "hpo/genes_to_disease.txt", stable_name: "hpo/genes_to_disease.txt"}
     hpo_gene_phenotype: {pattern: "hpo/genes_to_phenotype.txt", stable_name: "hpo/genes_to_phenotype.txt"}
@@ -341,20 +313,20 @@ polyphen2:
 reactome:
   name: Reactome
   url:
-    ReactomePathways.txt: https://reactome.org/download/current/ReactomePathways.txt
-    ReactomePathwaysRelation.txt: https://reactome.org/download/current/ReactomePathwaysRelation.txt
-    Ensembl2Reactome_All_Levels.txt: https://reactome.org/download/current/Ensembl2Reactome_All_Levels.txt
-    Ensembl2ReactomeReactions.txt: https://reactome.org/download/current/Ensembl2ReactomeReactions.txt
-    ReactionPMIDS.txt: https://reactome.org/download/current/ReactionPMIDS.txt
-    ChEBI2Reactome_All_Levels.txt: https://reactome.org/download/current/ChEBI2Reactome_All_Levels.txt
-    ChEBI2ReactomeReactions.txt: https://reactome.org/download/current/ChEBI2ReactomeReactions.txt
-    Pathways2GoTerms_human.txt: https://reactome.org/download/current/Pathways2GoTerms_human.txt
-    Reactions2GoTerms_human.txt: https://reactome.org/download/current/Reactions2GoTerms_human.txt
-    reactome.all_species.interactions.tab-delimited.txt: https://reactome.org/download/current/interactors/reactome.all_species.interactions.tab-delimited.txt
-    # The adapters read the reaction exporter as reactome_reaction_exporter_All_species.txt
-    # (the name of a one-off export Reactome made for us). The public file holds
-    # human reactions only, which is what this species needs.
-    reactome_reaction_exporter_All_species.txt: https://reactome.org/download/current/reactome_reaction_exporter.txt
+    - https://reactome.org/download/current/ReactomePathways.txt
+    - https://reactome.org/download/current/ReactomePathwaysRelation.txt
+    - https://reactome.org/download/current/Ensembl2Reactome_All_Levels.txt
+    - https://reactome.org/download/current/Ensembl2ReactomeReactions.txt
+    - https://reactome.org/download/current/ReactionPMIDS.txt
+    - https://reactome.org/download/current/ChEBI2Reactome_All_Levels.txt
+    - https://reactome.org/download/current/ChEBI2ReactomeReactions.txt
+    - https://reactome.org/download/current/Pathways2GoTerms_human.txt
+    - https://reactome.org/download/current/Reactions2GoTerms_human.txt
+    - https://reactome.org/download/current/interactors/reactome.all_species.interactions.tab-delimited.txt
+    # Adapter config expects this saved as reactome_reaction_exporter_All_species.txt
+    # (its historical name from a one-off Reactome export) — the real download
+    # URL/filename is just reactome_reaction_exporter.txt.
+    - https://reactome.org/download/current/reactome_reaction_exporter.txt
   local_files:
     reactome_all_levels: {pattern: "reactome/Ensembl2Reactome_All_Levels.txt", stable_name: "reactome/Ensembl2Reactome_All_Levels.txt"}
     reactome_chebi_pathways: {pattern: "reactome/ChEBI2Reactome_All_Levels.txt", stable_name: "reactome/ChEBI2Reactome_All_Levels.txt"}
@@ -383,8 +355,6 @@ rna_central:
     - https://ftp.ebi.ac.uk/pub/databases/RNAcentral/current_release/genome_coordinates/bed/homo_sapiens.GRCh38.bed.gz
     - https://ftp.ebi.ac.uk/pub/databases/RNAcentral/current_release/go_annotations/rnacentral_rfam_annotations.tsv.gz
 
-# Roadmap DHS, chromatin states and H3 marks now download from ForgeDB: see
-# the forgedb source below. The notes that follow are from before that.
 # # ONLY  these are available for roadmap and they are on Bizon server
 # roadmap:
 #   name: Roadmap Epigenomics Project
@@ -407,8 +377,8 @@ string:
   version: {strategy: url_regex, pattern: 'protein\.links\.(?:detailed\.)?(v[\d.]+)', vtype: semver}
   extract: false
   url:
-    - https://stringdb-downloads.org/download/protein.links.v12.5/9606.protein.links.v12.5.txt.gz
-    - https://stringdb-downloads.org/download/protein.links.detailed.v12.5/9606.protein.links.detailed.v12.5.txt.gz
+    - https://stringdb-downloads.org/download/protein.links.v12.0/9606.protein.links.v12.0.txt.gz
+    - https://stringdb-downloads.org/download/protein.links.detailed.v12.0/9606.protein.links.detailed.v12.0.txt.gz
   local_files:
     string_coexpression: {pattern: "string/9606.protein.links.detailed.v*.txt.gz", stable_name: "string/9606.protein.links.detailed.txt.gz"}
     string_ppi: {pattern: "string/9606.protein.links.v*.txt.gz", stable_name: "string/9606.protein.links.txt.gz"}
@@ -434,23 +404,22 @@ tflink:
   local_files:
     tflink: {pattern: "tflink/TFLink_Homo_sapiens_interactions_All_simpleFormat_v*.tsv.gz", stable_name: "tflink/TFLink_Homo_sapiens_interactions_All_simpleFormat.tsv.gz"}
 
-topld:  # no longer downloadable: place the files below by hand
+topld:
   name: TopLD
-  # TopLD took its download folder down (topld.genetics.unc.edu/downloads/downloads
-  # answers 404, as does the site's own Download link). The old links, for reference:
-  # url:
-  #   AFR: 
-  #     # - http://topld.genetics.unc.edu/downloads/downloads/AFR/SNV/AFR_chr1_no_filter_0.2_1000000_LD.csv.gz
-  #     - http://topld.genetics.unc.edu/downloads/downloads/AFR/SNV/AFR_chr16_no_filter_0.2_1000000_LD.csv.gz
-  #   EAS: 
-  #     - http://topld.genetics.unc.edu/downloads/downloads/EAS/SNV/EAS_chr16_no_filter_0.2_1000000_LD.csv.gz
-  #     # - http://topld.genetics.unc.edu/downloads/downloads/EAS/SNV/EAS_chr1_no_filter_0.2_1000000_LD.csv.gz
-  #   EUR: 
-  #     - http://topld.genetics.unc.edu/downloads/downloads/EUR/SNV/EUR_chr16_no_filter_0.2_1000000_LD.csv.gz
-  #     # - http://topld.genetics.unc.edu/downloads/downloads/EUR/SNV/EUR_chr1_no_filter_0.2_1000000_LD.csv.gz
-  #   SAS: 
-  #     - http://topld.genetics.unc.edu/downloads/downloads/SAS/SNV/SAS_chr16_no_filter_0.2_1000000_LD.csv.gz
-  #     # - http://topld.genetics.unc.edu/downloads/downloads/SAS/SNV/SAS_chr1_no_filter_0.2_1000000_LD.csv.gz
+  extract: false
+  url:
+    AFR: 
+      # - http://topld.genetics.unc.edu/downloads/downloads/AFR/SNV/AFR_chr1_no_filter_0.2_1000000_LD.csv.gz
+      - http://topld.genetics.unc.edu/downloads/downloads/AFR/SNV/AFR_chr16_no_filter_0.2_1000000_LD.csv.gz
+    EAS: 
+      - http://topld.genetics.unc.edu/downloads/downloads/EAS/SNV/EAS_chr16_no_filter_0.2_1000000_LD.csv.gz
+      # - http://topld.genetics.unc.edu/downloads/downloads/EAS/SNV/EAS_chr1_no_filter_0.2_1000000_LD.csv.gz
+    EUR: 
+      - http://topld.genetics.unc.edu/downloads/downloads/EUR/SNV/EUR_chr16_no_filter_0.2_1000000_LD.csv.gz
+      # - http://topld.genetics.unc.edu/downloads/downloads/EUR/SNV/EUR_chr1_no_filter_0.2_1000000_LD.csv.gz
+    SAS: 
+      - http://topld.genetics.unc.edu/downloads/downloads/SAS/SNV/SAS_chr16_no_filter_0.2_1000000_LD.csv.gz
+      # - http://topld.genetics.unc.edu/downloads/downloads/SAS/SNV/SAS_chr1_no_filter_0.2_1000000_LD.csv.gz
   local_files:
     topld_afr: {pattern: "topld/AFR/AFR_chr16_no_filter_0.2_1000000_LD.csv.gz", stable_name: "topld/AFR/AFR_chr16_no_filter_0.2_1000000_LD.csv.gz"}
     topld_eas: {pattern: "topld/EAS/EAS_chr16_no_filter_0.2_1000000_LD.csv.gz", stable_name: "topld/EAS/EAS_chr16_no_filter_0.2_1000000_LD.csv.gz"}
@@ -476,38 +445,7 @@ peregrine:  # PEREGRINE enhancer predictions -- not download-managed, obtain man
     peregrine_gene_link: {pattern: "peregrine/enhancer_gene_link_18.tsv.gz", stable_name: "peregrine/enhancer_gene_link_18.tsv.gz"}
     peregrine_sources: {pattern: "peregrine/PEREGRINEenhancersources.gz", stable_name: "peregrine/PEREGRINEenhancersources.gz"}
 
-forgedb:  # the key is the folder the Roadmap adapters read (forgedb/roadmap/...)
-  name: Roadmap Epigenomics (ForgeDB)
-  # ForgeDB's Roadmap exports: DNase hotspots (160 MB), chromatin states (10 parts,
-  # about 18 GB) and H3 marks (10 parts, about 4.4 GB).
-  version: {strategy: url_regex, pattern: '/forge2\.erc2-DHS/(v[\d.]+)/', vtype: semver}
-  extract: false
-  url:
-    roadmap/dhs:
-      - https://forgedb.cancer.gov/api/forge2.erc2-DHS/v1.0/forge2.erc2-DHS.forgedb.csv.gz
-    roadmap/chromatin_state:
-      - https://forgedb.cancer.gov/api/forge2.erc2-chromatin15state-all/v1.0/forge2.erc2-chromatin15state-all.0.forgedb.csv.gz
-      - https://forgedb.cancer.gov/api/forge2.erc2-chromatin15state-all/v1.0/forge2.erc2-chromatin15state-all.1.forgedb.csv.gz
-      - https://forgedb.cancer.gov/api/forge2.erc2-chromatin15state-all/v1.0/forge2.erc2-chromatin15state-all.2.forgedb.csv.gz
-      - https://forgedb.cancer.gov/api/forge2.erc2-chromatin15state-all/v1.0/forge2.erc2-chromatin15state-all.3.forgedb.csv.gz
-      - https://forgedb.cancer.gov/api/forge2.erc2-chromatin15state-all/v1.0/forge2.erc2-chromatin15state-all.4.forgedb.csv.gz
-      - https://forgedb.cancer.gov/api/forge2.erc2-chromatin15state-all/v1.0/forge2.erc2-chromatin15state-all.5.forgedb.csv.gz
-      - https://forgedb.cancer.gov/api/forge2.erc2-chromatin15state-all/v1.0/forge2.erc2-chromatin15state-all.6.forgedb.csv.gz
-      - https://forgedb.cancer.gov/api/forge2.erc2-chromatin15state-all/v1.0/forge2.erc2-chromatin15state-all.7.forgedb.csv.gz
-      - https://forgedb.cancer.gov/api/forge2.erc2-chromatin15state-all/v1.0/forge2.erc2-chromatin15state-all.8.forgedb.csv.gz
-      - https://forgedb.cancer.gov/api/forge2.erc2-chromatin15state-all/v1.0/forge2.erc2-chromatin15state-all.9.forgedb.csv.gz
-    roadmap/h3_marks:
-      - https://forgedb.cancer.gov/api/forge2.erc2-H3-all/v1.0/forge2.erc2-H3-all.0.forgedb.csv.gz
-      - https://forgedb.cancer.gov/api/forge2.erc2-H3-all/v1.0/forge2.erc2-H3-all.1.forgedb.csv.gz
-      - https://forgedb.cancer.gov/api/forge2.erc2-H3-all/v1.0/forge2.erc2-H3-all.2.forgedb.csv.gz
-      - https://forgedb.cancer.gov/api/forge2.erc2-H3-all/v1.0/forge2.erc2-H3-all.3.forgedb.csv.gz
-      - https://forgedb.cancer.gov/api/forge2.erc2-H3-all/v1.0/forge2.erc2-H3-all.4.forgedb.csv.gz
-      - https://forgedb.cancer.gov/api/forge2.erc2-H3-all/v1.0/forge2.erc2-H3-all.5.forgedb.csv.gz
-      - https://forgedb.cancer.gov/api/forge2.erc2-H3-all/v1.0/forge2.erc2-H3-all.6.forgedb.csv.gz
-      - https://forgedb.cancer.gov/api/forge2.erc2-H3-all/v1.0/forge2.erc2-H3-all.7.forgedb.csv.gz
-      - https://forgedb.cancer.gov/api/forge2.erc2-H3-all/v1.0/forge2.erc2-H3-all.8.forgedb.csv.gz
-      - https://forgedb.cancer.gov/api/forge2.erc2-H3-all/v1.0/forge2.erc2-H3-all.9.forgedb.csv.gz
+roadmap_dhs:  # Roadmap DHS forgedb export -- not download-managed, obtain manually
+  name: roadmap_dhs
   local_files:
     roadmap_dhs: {pattern: "forgedb/roadmap/dhs/forge2.erc2-DHS.forgedb.csv.gz", stable_name: "forgedb/roadmap/dhs/forge2.erc2-DHS.forgedb.csv.gz"}
-    roadmap_chromatin_state: {pattern: "forgedb/roadmap/chromatin_state/forge2.erc2-chromatin15state-all.*.forgedb.csv.gz"}
-    roadmap_h3_marks: {pattern: "forgedb/roadmap/h3_marks/forge2.erc2-H3-all.*.forgedb.csv.gz"}

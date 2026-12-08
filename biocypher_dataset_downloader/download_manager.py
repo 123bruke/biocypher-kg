@@ -10,8 +10,6 @@ import time
 import yaml
 import zipfile
 import logging
-import os
-from collections import Counter
 from datetime import datetime
 from html.parser import HTMLParser
 from pathlib import Path
@@ -58,133 +56,6 @@ def _should_skip_extract(comment: str | None) -> bool:
     ))
 
 
-def _strip_url_comment(url: str) -> str:
-    """Drop an inline '# comment' from a config URL value."""
-    return url.split('#', 1)[0].strip()
-
-
-def _file_md5(path: Path) -> str:
-    h = hashlib.md5()
-    with open(path, 'rb') as f:
-        for chunk in iter(lambda: f.read(1 << 20), b''):
-            h.update(chunk)
-    return h.hexdigest()
-
-
-def _open_text_write(path: Path):
-    """Open for text writing, gzip-compressing when the name ends in .gz."""
-    return gzip.open(path, 'wt') if path.suffix == '.gz' else open(path, 'w')
-
-
-def _liftover_table(in_path: Path, out_path: Path, chain_path: Path, liftover_bin: str,
-                    min_match: float, chrom_col: int, start_col: int, end_col: int,
-                    header_lines: int, from_build: str, to_build: str) -> dict:
-    """Lift the interval columns of a tab-separated table with UCSC liftOver.
-
-    Each data row is sent to liftOver as one BED interval (0-based half-open, as
-    liftOver expects), named by its row number, with -minMatch and without
-    -multiple, so a row maps to at most one interval. The output keeps every
-    column and the row order of the input: chrom/start/end are replaced with
-    the lifted values and the original interval is appended as three columns
-    (orig_chrom, orig_start, orig_end). Header lines are copied, with those
-    three column names appended to the last one. Rows liftOver cannot map are
-    dropped and written to <out>.unmapped.tsv with liftOver's reason; counts and
-    parameters go to <out>.liftover_summary.txt.
-
-    Every output is written to a temporary name and renamed at the end, so an
-    interrupted run never leaves a partial lifted file. Returns the counts.
-    """
-    import subprocess
-    import tempfile
-
-    unmapped_path = out_path.with_name(out_path.name + '.unmapped.tsv')
-    summary_path = out_path.with_name(out_path.name + '.liftover_summary.txt')
-    tmp_out = out_path.with_name('tmp_' + out_path.name)  # keeps the .gz suffix
-
-    with tempfile.TemporaryDirectory(prefix='liftover_') as td:
-        td = Path(td)
-        bed_in, bed_out, bed_unm = td / 'in.bed', td / 'out.bed', td / 'unmapped.bed'
-
-        headers, rows, bad = [], [], []
-        with _open_text(in_path) as f, open(bed_in, 'w') as bed:
-            for i, line in enumerate(f):
-                line = line.rstrip('\n').rstrip('\r')
-                if i < header_lines:
-                    headers.append(line)
-                    continue
-                if not line.strip():
-                    continue
-                parts = line.split('\t')
-                try:
-                    chrom = parts[chrom_col].strip()
-                    start, end = int(parts[start_col]), int(parts[end_col])
-                except (IndexError, ValueError):
-                    bad.append((len(rows), line, 'unparseable interval'))
-                    rows.append(None)
-                    continue
-                bed.write(f"{chrom}\t{start}\t{end}\t{len(rows)}\n")
-                rows.append(parts)
-
-        r = subprocess.run([liftover_bin, f'-minMatch={min_match}', str(bed_in), str(chain_path),
-                            str(bed_out), str(bed_unm)], capture_output=True, text=True)
-        if r.returncode != 0:
-            raise RuntimeError(f"liftOver failed: {r.stderr.strip()}")
-
-        lifted = {}
-        with open(bed_out) as f:
-            for line in f:
-                c, s, e, idx = line.rstrip('\n').split('\t')[:4]
-                lifted[int(idx)] = (c, s, e)
-
-        reasons = Counter()
-        unmapped = []
-        with open(bed_unm) as f:
-            reason = ''
-            for line in f:
-                line = line.rstrip('\n')
-                if line.startswith('#'):
-                    reason = line.lstrip('#').strip()
-                    continue
-                idx = int(line.split('\t')[3])
-                unmapped.append((idx, reason))
-                reasons[reason] += 1
-
-        written = 0
-        with _open_text_write(tmp_out) as out:
-            for j, h in enumerate(headers):
-                out.write(h + ('\torig_chrom\torig_start\torig_end' if j == len(headers) - 1 else '') + '\n')
-            for idx, parts in enumerate(rows):
-                if parts is None or idx not in lifted:
-                    continue
-                orig = (parts[chrom_col].strip(), parts[start_col].strip(), parts[end_col].strip())
-                new = list(parts)
-                new[chrom_col], new[start_col], new[end_col] = lifted[idx]
-                out.write('\t'.join(new + list(orig)) + '\n')
-                written += 1
-
-    with open(unmapped_path, 'w') as u:
-        u.write('row\treason\toriginal_line\n')
-        for idx, why in sorted(unmapped):
-            u.write(f"{idx + 1}\t{why}\t" + '\t'.join(rows[idx]) + '\n')
-        for idx, line, why in bad:
-            u.write(f"{idx + 1}\t{why}\t{line}\n")
-
-    n_rows = sum(1 for p in rows if p is not None) + len(bad)
-    stats = {'rows': n_rows, 'written': written, 'unmapped': len(unmapped) + len(bad),
-             'reasons': dict(reasons, **({'unparseable interval': len(bad)} if bad else {}))}
-    summary_path.write_text(
-        f"liftover {from_build} -> {to_build} | {datetime.now().isoformat(timespec='seconds')}\n"
-        f"input {in_path.name} md5 {_file_md5(in_path)}\n"
-        f"chain {chain_path.name} md5 {_file_md5(chain_path)} | liftOver {liftover_bin} | "
-        f"minMatch {min_match} | no -multiple\n"
-        f"columns chrom={chrom_col} start={start_col} end={end_col} (0-based indexes) | header lines {header_lines}\n"
-        f"rows {stats['rows']:,} -> written {written:,}, dropped {stats['unmapped']:,} {stats['reasons']}\n"
-        f"unmapped rows: {unmapped_path.name}\n"
-    )
-    tmp_out.replace(out_path)
-    return stats
-
-
 def _is_filename_url_dict(d: dict) -> bool:
     """Return True if dict uses {filename: url} pairs rather than {sub_key: url_list}."""
     return isinstance(d, dict) and all(
@@ -192,22 +63,13 @@ def _is_filename_url_dict(d: dict) -> bool:
     )
 
 
-def _is_tar(path: Path) -> bool:
-    return path.name.lower().endswith(('.tar', '.tar.gz', '.tgz'))
-
-
-def _is_archive(path: Path) -> bool:
-    """Files extract unpacks: .gz, .zip and tar archives (.tar, .tar.gz, .tgz)."""
-    return path.suffix in ('.gz', '.zip') or _is_tar(path)
-
-
 def _post_processed_path(output_path: Path, extract: bool, compress: str | None,
                          comment: str | None, move_to_dest: Path | None) -> Path:
     """Return the path where a file will land after all post-processing.
     Used to detect files already handled in a previous run."""
     p = output_path
-    if extract and not _should_skip_extract(comment) and _is_archive(p):
-        if p.suffix == '.gz' and not _is_tar(p):
+    if extract and not _should_skip_extract(comment) and p.suffix in ('.gz', '.zip'):
+        if p.suffix == '.gz':
             p = p.with_suffix('')
     elif compress == 'gzip' and p.suffix != '.gz':
         p = p.with_suffix(p.suffix + '.gz')
@@ -524,27 +386,7 @@ class DownloadManager:
     # ------------------------------------------------------------------
 
     def _extract_compressed(self, file_path: Path) -> Path:
-        """Decompress a .gz, .zip or tar archive in place. Returns the resulting path
-        (the folder, for archives that hold several files)."""
-        if _is_tar(file_path):
-            # Unpacked beside the archive, keeping its folders (an archive of pwm/*.pwm
-            # lands as <folder>/pwm/*.pwm). Only plain files and folders inside the
-            # target folder are written: no links, absolute paths or "..".
-            target = file_path.parent.resolve()
-            with tarfile.open(file_path, 'r:*') as tf:
-                members = []
-                for m in tf.getmembers():
-                    dest = (target / m.name).resolve()
-                    if (m.isfile() or m.isdir()) and dest.is_relative_to(target):
-                        members.append(m)
-                    else:
-                        logger.warning(f"Skipped {m.name} in {file_path.name} (not a plain file inside the folder)")
-                # Python's own "data" filter too, where it has one (3.10.12+).
-                safe = {'filter': 'data'} if hasattr(tarfile, 'data_filter') else {}
-                tf.extractall(target, members=members, **safe)
-            file_path.unlink()
-            logger.info(f"Extracted {file_path.name} → {file_path.parent}")
-            return file_path.parent
+        """Decompress a .gz or .zip file in place. Returns the resulting path."""
         if file_path.suffix == '.gz':
             extracted_path = file_path.with_suffix('')
             with gzip.open(file_path, 'rb') as f_in, open(extracted_path, 'wb') as f_out:
@@ -684,7 +526,7 @@ class DownloadManager:
             return 0, 0, [filename], 0
 
         # Extract or compress
-        if extract and not _should_skip_extract(comment) and _is_archive(output_path):
+        if extract and not _should_skip_extract(comment) and output_path.suffix in ('.gz', '.zip'):
             output_path = self._extract_compressed(output_path)
         elif compress == 'gzip' and output_path.suffix != '.gz':
             output_path = self._compress_gzip(output_path)
@@ -701,8 +543,7 @@ class DownloadManager:
                 source_dir.rmdir()
 
         # Sample
-        # An archive unpacked to a folder: its files are sampled by _ensure_samples.
-        sc = self._create_sample(output_path) if output_path.is_file() else 0
+        sc = self._create_sample(output_path) if output_path.exists() else 0
 
         logger.info(f"Downloaded {url}")
         return 1, 0, [], sc
@@ -899,19 +740,13 @@ class DownloadManager:
                                source_key: str) -> tuple[int, int, list[str], int]:
         """Handle EnhancerAtlas records with bed_url / ep_base_url / tissues.
 
-        Disk layout (<dir> is <output_dir>/<source_key>, or <output_dir>/<source_key>/<subdir>
-        when the record sets ``subdir``):
-            <dir>/<species>.bed.gz            — this species' BED file, extracted from the
-                                                tarball and gzipped
-            <dir>/<species>.bed.gz.meta.json  — fingerprint (size/etag/last-modified) of the
-                                                tarball it was extracted from
-            <dir>/enhancer_gene/              — one <tissue>_EP.txt file per tissue
-            <dir>/bed/<tissue>.bed            — the per-tissue BEDs of this species, from the
-                                                tissue_bed_url tarball (enhancer/<species>/*.bed);
-                                                fingerprint in <dir>/bed/.meta.json
-
-        These are the files as published (hg19 / dm3). The adapter reads the lifted
-        copies that lift_enhancer_atlas.py writes next to ``subdir``.
+        Disk layout (must match what EnhancerAtlasAdapter expects):
+            <output_dir>/<source_key>/<species>.bed.gz         — this species' BED file,
+                                                                  extracted from the tarball and gzipped
+            <output_dir>/<source_key>/<species>.bed.gz.meta.json — fingerprint (size/etag/
+                                                                  last-modified) of the tarball
+                                                                  it was extracted from
+            <output_dir>/<source_key>/enhancer_gene/           — one <tissue>_EP.txt file per tissue
 
         The species code is taken from the last path segment of ep_base_url
         (e.g. ".../AllEPs/hs" -> "hs"), which also names the member to pull out
@@ -929,7 +764,7 @@ class DownloadManager:
         downloaded = skipped = samples_created = 0
         failed_filenames: list[str] = []
 
-        source_dir = self.output_dir / source_key / source_config.get('subdir', '')
+        source_dir = self.output_dir / source_key
         ep_dir = source_dir / 'enhancer_gene'
         source_dir.mkdir(parents=True, exist_ok=True)
         ep_dir.mkdir(parents=True, exist_ok=True)
@@ -1021,164 +856,7 @@ class DownloadManager:
                 else:
                     failed_filenames.append(ep_filename)
 
-        # ---- per-tissue BED tarball -------------------------------------
-        tissue_bed_url = source_config.get('tissue_bed_url')
-        if tissue_bed_url and species_code:
-            d, s, f = self._extract_tissue_beds(_strip_url_comment(tissue_bed_url),
-                                                source_dir / 'bed', species_code)
-            downloaded += d; skipped += s; failed_filenames += f
-
         return downloaded, skipped, failed_filenames, samples_created
-
-    def _extract_tissue_beds(self, url: str, bed_dir: Path,
-                             species_code: str) -> tuple[int, int, list[str]]:
-        """Download the EnhancerAtlas per-tissue BED tarball and extract one species.
-
-        The tarball holds enhancer/<species>/<tissue>.bed for every species; only the
-        members under <species_code>/ are written, flattened, to bed_dir. As for the
-        merged BED, a HEAD fingerprint stored in bed_dir/.meta.json avoids downloading
-        the tarball again when it has not changed upstream.
-        """
-        meta_path = bed_dir / '.meta.json'
-        remote_fingerprint = self._remote_fingerprint(url)
-        stored_fingerprint = None
-        if meta_path.exists():
-            try:
-                stored_fingerprint = json.loads(meta_path.read_text())
-            except (json.JSONDecodeError, OSError):
-                stored_fingerprint = None
-        if (any(bed_dir.glob('*.bed'))
-                and (not remote_fingerprint or remote_fingerprint == stored_fingerprint)):
-            logger.info(f"Skipped per-tissue BEDs in {bed_dir} (already extracted, tarball unchanged)")
-            return 0, 1, []
-
-        tar_filename = Path(urlparse(url).path).name
-        tar_path = bed_dir.parent / tar_filename
-        if not self._download_file(url, tar_path):
-            return 0, 0, [tar_filename]
-        bed_dir.mkdir(parents=True, exist_ok=True)
-        written = 0
-        try:
-            with tarfile.open(tar_path, 'r:*') as tf:
-                for member in tf.getmembers():
-                    parts = Path(member.name).parts
-                    if (member.isfile() and len(parts) >= 2 and parts[-2] == species_code
-                            and parts[-1].endswith('.bed')):
-                        member.name = parts[-1]  # flatten enhancer/<species>/
-                        tf.extract(member, path=bed_dir)
-                        written += 1
-        except tarfile.TarError as e:
-            logger.error(f"Failed to extract {tar_filename}: {e}")
-            return 0, 0, [tar_filename]
-        finally:
-            tar_path.unlink(missing_ok=True)
-        if not written:
-            logger.error(f"No {species_code}/*.bed members in {tar_filename}")
-            return 0, 0, [tar_filename]
-        if remote_fingerprint:
-            meta_path.write_text(json.dumps(remote_fingerprint))
-        else:
-            meta_path.unlink(missing_ok=True)
-        logger.info(f"Extracted {written} per-tissue BED files into {bed_dir}")
-        return written, 0, []
-
-    def _apply_liftover(self, source_config: dict,
-                        source_key: str) -> tuple[int, list[str], int]:
-        """Lift downloaded files to another assembly, as declared in a `liftover:` block.
-
-            liftover:
-              from: hg19
-              to: hg38
-              chain_url: https://hgdownload.soe.ucsc.edu/goldenPath/hg19/liftOver/hg19ToHg38.over.chain.gz
-              min_match: 0.90                       # optional, liftOver -minMatch (default 0.90)
-              files:
-                - input: dbsuper/dbSUPER_SuperEnhancers_hg19.tsv.gz    # relative to the input dir
-                  output: dbsuper/dbSUPER_SuperEnhancers_hg38.tsv.gz
-                  columns: {chrom: 0, start: 1, end: 2}               # 0-based column indexes
-                  header_lines: 1
-
-        Uses the UCSC liftOver binary: the LIFTOVER env var, else `liftOver` on PATH.
-        The chain is downloaded once into <input dir>/liftover_chains/. A file is
-        (re)lifted when its output is missing or older than its input or the chain,
-        or when the settings saved in <output>.liftover_params.json differ from the
-        current ones (input, from/to, chain_url, min_match, columns, header_lines).
-        The interval columns must be 0-based half-open (BED-style), which is what
-        liftOver reads. See _liftover_table for the output layout.
-
-        Returns (lifted_files, failed_filenames, samples_created).
-        """
-        cfg = source_config['liftover']
-        lifted = samples_created = 0
-        failed: list[str] = []
-
-        liftover_bin = os.environ.get('LIFTOVER') or shutil.which('liftOver')
-        if not liftover_bin or not Path(liftover_bin).exists():
-            logger.error(
-                f"{source_key}: liftOver not found, files not lifted. Get the UCSC binary "
-                f"(Linux x86_64; for macOS use macOSX.x86_64 in the URL):\n"
-                f"    mkdir -p ~/bin && wget -O ~/bin/liftOver "
-                f"https://hgdownload.soe.ucsc.edu/admin/exe/linux.x86_64/liftOver && chmod +x ~/bin/liftOver\n"
-                f"  or: conda install -c bioconda ucsc-liftover\n"
-                f"then set LIFTOVER=~/bin/liftOver or put liftOver on PATH.")
-            return 0, [f['output'] for f in cfg.get('files', [])], 0
-
-        chain_url = _strip_url_comment(cfg['chain_url'])
-        chain_dir = self.output_dir / 'liftover_chains'
-        chain_dir.mkdir(parents=True, exist_ok=True)
-        chain_path = chain_dir / Path(urlparse(chain_url).path).name
-        if not self._already_downloaded(chain_path, chain_url):
-            if not self._download_file(chain_url, chain_path):
-                return 0, [chain_path.name], 0
-
-        min_match = float(cfg.get('min_match', 0.90))
-        for entry in cfg.get('files', []):
-            in_path = self.output_dir / entry['input']
-            out_path = self.output_dir / entry['output']
-            if not in_path.exists():
-                logger.error(f"{source_key}: liftover input {in_path} not found")
-                failed.append(out_path.name)
-                continue
-
-            cols = entry.get('columns', {})
-            # Effective settings of this lift. A previous output is reused only when it is
-            # newer than the input and chain AND was produced with these exact settings.
-            params = {
-                'input': entry['input'], 'from': cfg.get('from', '?'), 'to': cfg.get('to', '?'),
-                'chain_url': chain_url, 'min_match': min_match,
-                'columns': {'chrom': int(cols.get('chrom', 0)), 'start': int(cols.get('start', 1)),
-                            'end': int(cols.get('end', 2))},
-                'header_lines': int(entry.get('header_lines', 0)),
-            }
-            params_path = out_path.with_name(out_path.name + '.liftover_params.json')
-            try:
-                previous = json.loads(params_path.read_text())
-            except (OSError, ValueError):
-                previous = None
-            if (previous == params and out_path.exists()
-                    and out_path.stat().st_mtime >= max(in_path.stat().st_mtime,
-                                                        chain_path.stat().st_mtime)):
-                logger.info(f"Skipped liftover ({out_path.name} is up to date)")
-                continue
-
-            try:
-                stats = _liftover_table(
-                    in_path, out_path, chain_path, liftover_bin, min_match,
-                    chrom_col=params['columns']['chrom'], start_col=params['columns']['start'],
-                    end_col=params['columns']['end'], header_lines=params['header_lines'],
-                    from_build=params['from'], to_build=params['to'])
-            except Exception as e:
-                logger.error(f"{source_key}: liftover of {in_path.name} failed: {e}")
-                failed.append(out_path.name)
-                continue
-            params_path.write_text(json.dumps(params, indent=2, sort_keys=True) + '\n')
-
-            logger.info(f"Lifted {in_path.name} → {out_path.name} ({cfg.get('from')}→{cfg.get('to')}): "
-                        f"{stats['written']:,} of {stats['rows']:,} rows, {stats['unmapped']:,} dropped "
-                        f"{stats['reasons']}")
-            lifted += 1
-            samples_created += self._create_sample(out_path)
-
-        return lifted, failed, samples_created
 
     def _handle_gcp(self, source_config: dict, source_key: str) -> tuple[int, int, list[str], int]:
         """Download a file from Google Cloud Storage.
@@ -1299,7 +977,7 @@ class DownloadManager:
                 downloaded += d; skipped += s; failed_filenames += f; samples_created += sc
                 has_handled = True
 
-            if any(k in source_config for k in ('bed_url', 'ep_base_url', 'tissue_bed_url')):
+            if 'bed_url' in source_config or 'ep_base_url' in source_config:
                 d, s, f, sc = self._handle_enhancer_atlas(source_config, source_id)
                 downloaded += d; skipped += s; failed_filenames += f; samples_created += sc
                 has_handled = True
@@ -1307,10 +985,6 @@ class DownloadManager:
         if not has_handled:
             logger.warning(f"No recognised download key found for '{source_id}' — skipping")
             return 0, 0, [], 0
-
-        if 'liftover' in source_config:
-            _, f, sc = self._apply_liftover(source_config, source_id)
-            failed_filenames += f; samples_created += sc
 
         # Backfill samples for files skipped (already downloaded) this run
         samples_created += self._ensure_samples(source_id)

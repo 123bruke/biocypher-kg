@@ -25,15 +25,3 @@ logs/
 # OS
 .DS_Store
 Thumbs.db
-
-# Console build job artifacts
-.builds/
-
-# Frontend
-frontend/node_modules/
-frontend/dist/
-
-# TypeScript / emitted config build artifacts
-frontend/*.tsbuildinfo
-frontend/vite.config.js
-frontend/vite.config.d.ts

@@ -30,23 +30,23 @@
   "size_budget": 180,
   "sources": {
     "gencode_gtf": {
-      "real_rows": 5909,
+      "real_rows": 5811,
       "synthetic": false
     },
     "uniprot_sprot": {
-      "real_rows": 139,
+      "real_rows": 144,
       "synthetic": false
     },
     "gaf": {
-      "real_rows": 3295,
+      "real_rows": 3330,
       "synthetic": false
     },
     "string_ppi": {
-      "real_rows": 13784,
+      "real_rows": 14008,
       "synthetic": false
     },
     "string_coexpression": {
-      "real_rows": 13784,
+      "real_rows": 14008,
       "synthetic": false
     },
     "coxpresdb": {
@@ -54,79 +54,79 @@
       "synthetic": false
     },
     "tflink": {
-      "real_rows": 574,
+      "real_rows": 420,
       "synthetic": false
     },
     "fbgn_fbtr_fbpp_expanded": {
-      "real_rows": 436,
+      "real_rows": 433,
       "synthetic": false
     },
     "fbgn_uniprot": {
-      "real_rows": 358,
+      "real_rows": 344,
       "synthetic": false
     },
     "fbal_to_fbgn": {
-      "real_rows": 4511,
+      "real_rows": 4591,
       "synthetic": false
     },
     "physical_interactions_mitab": {
-      "real_rows": 772,
+      "real_rows": 810,
       "synthetic": false
     },
     "orthology_association": {
-      "real_rows": 593,
+      "real_rows": 615,
       "synthetic": false
     },
     "paralogy_association": {
-      "real_rows": 128,
+      "real_rows": 130,
       "synthetic": false
     },
     "gene_genetic_interactions": {
-      "real_rows": 36,
+      "real_rows": 38,
       "synthetic": false
     },
     "allele_genetic_interactions": {
-      "real_rows": 6844,
+      "real_rows": 7301,
       "synthetic": false
     },
     "gene_group": {
-      "real_rows": 2078,
+      "real_rows": 1904,
       "synthetic": false
     },
     "signaling_pathway_group": {
-      "real_rows": 384,
+      "real_rows": 416,
       "synthetic": false
     },
     "metabolic_pathway_group": {
-      "real_rows": 200,
+      "real_rows": 212,
       "synthetic": false
     },
     "gene_groups_HGNC_aux_copy": {
-      "real_rows": 2035,
+      "real_rows": 1999,
       "synthetic": false
     },
     "gene_sequence_ontology": {
-      "real_rows": 376,
+      "real_rows": 374,
       "synthetic": false
     },
     "disease_model": {
-      "real_rows": 583,
+      "real_rows": 615,
       "synthetic": false
     },
     "genotype_phenotype": {
-      "real_rows": 8891,
+      "real_rows": 9103,
       "synthetic": false
     },
     "fbrf_aux_copy": {
-      "real_rows": 107789,
+      "real_rows": 106340,
       "synthetic": false
     },
     "scrna_seq_gene_expression": {
-      "real_rows": 518947,
+      "real_rows": 513662,
       "synthetic": false
     },
     "high_throughput_gene_expression": {
-      "real_rows": 33407,
+      "real_rows": 33441,
       "synthetic": false
     },
     "gene_rpkm_report": {
@@ -134,11 +134,11 @@
       "synthetic": false
     },
     "fca2_fbgn_gene": {
-      "real_rows": 7734,
+      "real_rows": 7732,
       "synthetic": false
     },
     "fca2_fbgn_transcript_gene": {
-      "real_rows": 18576,
+      "real_rows": 18361,
       "synthetic": false
     },
     "fca2_fbgn_mir_gene": {
@@ -156,39 +156,39 @@
       "synthetic": false
     },
     "eva_snp": {
-      "real_rows": 22390,
+      "real_rows": 21210,
       "synthetic": false
     },
     "bgee": {
-      "real_rows": 621396,
+      "real_rows": 151014,
       "synthetic": false
     },
     "alliance_disease": {
-      "real_rows": 823,
+      "real_rows": 846,
       "synthetic": false
     },
     "alliance_orthology": {
-      "real_rows": 1956,
+      "real_rows": 1952,
       "synthetic": false
     },
     "epd": {
-      "real_rows": 171,
+      "real_rows": 173,
       "synthetic": false
     },
     "reactome_all_levels": {
-      "real_rows": 20661,
+      "real_rows": 21144,
       "synthetic": false
     },
     "reactome_reactions": {
-      "real_rows": 17708,
+      "real_rows": 18005,
       "synthetic": false
     },
     "reactome_pathways_relation": {
-      "real_rows": 1040,
+      "real_rows": 1041,
       "synthetic": false
     },
     "reactome_pathways": {
-      "real_rows": 1040,
+      "real_rows": 1041,
       "synthetic": false
     },
     "reactome_reaction_pmids": {
@@ -196,38 +196,44 @@
       "synthetic": false
     },
     "reactome_chebi_pathways": {
-      "real_rows": 12777,
+      "real_rows": 12582,
       "synthetic": false
     },
     "reactome_chebi_reactions": {
-      "real_rows": 1555,
+      "real_rows": 1544,
       "synthetic": false
     },
     "uniprot_chebi_part_of_chebi": {
       "real_rows": 0,
       "synthetic": true,
       "synthetic_rows": 1,
-      "synthetic_file": "/mnt/hdd_1/saulo/snet/rejuve.bio/hyperon/github/non_biolink/data-source-refresh/biocypher-kg/samples/dmel/uniprot/chebi_part_of_synthetic.dat.gz"
+      "synthetic_file": "samples/dmel/uniprot/chebi_part_of_synthetic.dat.gz"
     },
     "reactome_ppi": {
-      "real_rows": 2028,
+      "real_rows": 2187,
       "synthetic": false
     },
     "reactome_reaction_exporter": {
-      "real_rows": 18192,
+      "real_rows": 17786,
       "synthetic": false
     },
     "rna_central_bed": {
-      "real_rows": 1488,
+      "real_rows": 112,
       "synthetic": false
     },
     "rna_central_rfam": {
-      "real_rows": 132,
+      "real_rows": 66,
       "synthetic": false
     },
-    "enhancer_atlas_lifted": {
-      "real_rows": 3096,
+    "jaspar_motif": {
+      "real_rows": 5,
       "synthetic": false
+    },
+    "motif_diff": {
+      "real_rows": 0,
+      "synthetic": true,
+      "synthetic_rows": 3,
+      "synthetic_file": "samples/dmel/motif_diff/_mono_probNorm_average.diff"
     }
   }
 }

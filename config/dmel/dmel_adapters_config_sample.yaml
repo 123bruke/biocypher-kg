@@ -1306,7 +1306,7 @@ rna_central_non_coding_rna:
     module: biocypher_metta.adapters.rna_central_adapter
     cls: RNACentralAdapter
     args:
-      filepath: rna_central/drosophila_melanogaster.BDGP6.54.bed.gz
+      filepath: rna_central/drosophila_melanogaster.BDGP6.46.bed.gz
       rfam_filepath: rna_central/rnacentral_rfam_annotations.tsv.gz
       label: non_coding_rna
       type: non_coding_rna
@@ -1320,7 +1320,7 @@ rna_central_non_coding_rna_biological_process:
     module: biocypher_metta.adapters.rna_central_adapter
     cls: RNACentralAdapter
     args:
-      filepath: rna_central/drosophila_melanogaster.BDGP6.54.bed.gz
+      filepath: rna_central/drosophila_melanogaster.BDGP6.46.bed.gz
       rfam_filepath: rna_central/rnacentral_rfam_annotations.tsv.gz
       type: biological process rna
       label: biological_process_rna
@@ -1334,7 +1334,7 @@ rna_central_non_coding_rna_molecular_function:
     module: biocypher_metta.adapters.rna_central_adapter
     cls: RNACentralAdapter
     args:
-      filepath: rna_central/drosophila_melanogaster.BDGP6.54.bed.gz
+      filepath: rna_central/drosophila_melanogaster.BDGP6.46.bed.gz
       rfam_filepath: rna_central/rnacentral_rfam_annotations.tsv.gz
       type: molecular function rna
       label: molecular_function_rna
@@ -1348,7 +1348,7 @@ rna_central_non_coding_rna_cellular_component:
     module: biocypher_metta.adapters.rna_central_adapter
     cls: RNACentralAdapter
     args:
-      filepath: rna_central/drosophila_melanogaster.BDGP6.54.bed.gz
+      filepath: rna_central/drosophila_melanogaster.BDGP6.46.bed.gz
       rfam_filepath: rna_central/rnacentral_rfam_annotations.tsv.gz
       type: cellular component rna
       label: cellular_component_rna
@@ -1362,7 +1362,7 @@ rna_central_gene_overlap:
     module: biocypher_metta.adapters.rna_central_gene_overlap_adapter
     cls: RnaCentralGeneOverlapAdapter
     args:
-      bed_filepath: rna_central/drosophila_melanogaster.BDGP6.54.bed.gz
+      bed_filepath: rna_central/drosophila_melanogaster.BDGP6.46.bed.gz
       gtf_filepath: ensembl/Drosophila_melanogaster.gtf.gz
       label: ncrna_overlaps_gene
       reverse_label: gene_overlaps_ncrna
@@ -1489,72 +1489,45 @@ reactome_positive_role_protein_to_reaction_or_pathway:
   nodes: False
   edges: True
 
-# EnhancerAtlas 2.0, lifted offline to GRCh38/dm6 by scripts/lift_enhancer_atlas.py into
-# enhancer_atlas/ (the raw download is in enhancer_atlas/non_lifted/).
-enhancer_atlas_enhancer:
+abc_dmel_activity_by_contact:
   adapter:
-    module: biocypher_metta.adapters.enhancer_atlas_adapter
-    cls: EnhancerAtlasAdapter
+    module: biocypher_metta.adapters.dmel.abc_dmel_adapter
+    cls: ABCDmelAdapter
     args:
-      enhancer_dirpath: enhancer_atlas/bed
-      enhancer_gene_dirpath: enhancer_atlas/enhancer_gene
-      ep_only_nodes_filepath: enhancer_atlas/ep_only_nodes.bed
-      tissue_to_ontology_filepath: ./aux_files/dmel/enhancer_atlas_tissues_to_ontology.pkl
+      filepath: abc/abc_dmel_variants_sample.csv.gz
+      label: activity_by_contact
       taxon_id: 7227
-      assembly: dm6
-      label: enhancer
-      tissue_in_id: true
-  outdir: enhancer_atlas
+  outdir: abc
+  nodes: False
+  edges: True
+
+jaspar_motif:
+  adapter:
+    module: biocypher_metta.adapters.jaspar_motif_adapter
+    cls: JasparMotifAdapter
+    args:
+      filepath: jaspar/dmel_jaspar_v4.meme
+      motif_map_path: jaspar/dmel_motif_map_v4.tsv
+      label: motif
+      taxon_id: 7227
+  outdir: jaspar
   nodes: True
   edges: False
 
-enhancer_atlas_enhancer_regulates:
+motif_diff_tf_snp:                  # snp -> motif (TF gene) edges, MotifDiff output merged into one file
   adapter:
-    module: biocypher_metta.adapters.enhancer_atlas_adapter
-    cls: EnhancerAtlasAdapter
+    module: biocypher_metta.adapters.motif_diff_adapter
+    cls: MotifDiffAdapter
     args:
-      enhancer_dirpath: enhancer_atlas/bed
-      enhancer_gene_dirpath: enhancer_atlas/enhancer_gene
-      ep_only_nodes_filepath: enhancer_atlas/ep_only_nodes.bed
-      tissue_to_ontology_filepath: ./aux_files/dmel/enhancer_atlas_tissues_to_ontology.pkl
+      filepath: motif_diff/_mono_probNorm_average.diff
+      motif_map_path: jaspar/dmel_motif_map_v4.tsv
+      label: tf_snp
       taxon_id: 7227
-      assembly: dm6
-      label: enhancer_gene
-      tissue_in_id: true
-  outdir: enhancer_atlas
+      threshold: 0.001
+      variant_prefix: "EVA:"        # must match EVAAdapter node ids ('EVA:<rsid>', lowercase e.g. EVA:rs123)
+      uppercase_variant: false
+      gene_prefix: ""               # gene ids are bare 'FBgn...'
+  outdir: MotifDiff
   nodes: False
   edges: True
 
-enhancer_atlas_enhancer_anatomy:
-  adapter:
-    module: biocypher_metta.adapters.enhancer_atlas_adapter
-    cls: EnhancerAtlasAdapter
-    args:
-      enhancer_dirpath: enhancer_atlas/bed
-      enhancer_gene_dirpath: enhancer_atlas/enhancer_gene
-      ep_only_nodes_filepath: enhancer_atlas/ep_only_nodes.bed
-      tissue_to_ontology_filepath: ./aux_files/dmel/enhancer_atlas_tissues_to_ontology.pkl
-      taxon_id: 7227
-      assembly: dm6
-      label: enhancer_anatomy
-      tissue_in_id: true
-  outdir: enhancer_atlas
-  nodes: False
-  edges: True
-
-enhancer_atlas_enhancer_developmental_stage:
-  adapter:
-    module: biocypher_metta.adapters.enhancer_atlas_adapter
-    cls: EnhancerAtlasAdapter
-    args:
-      enhancer_dirpath: enhancer_atlas/bed
-      enhancer_gene_dirpath: enhancer_atlas/enhancer_gene
-      ep_only_nodes_filepath: enhancer_atlas/ep_only_nodes.bed
-      tissue_to_ontology_filepath: ./aux_files/dmel/enhancer_atlas_tissues_to_ontology.pkl
-      taxon_id: 7227
-      assembly: dm6
-      label: enhancer_developmental_stage
-      tissue_in_id: true
-  outdir: enhancer_atlas
-  nodes: False
-  edges: True

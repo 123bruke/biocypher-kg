@@ -994,7 +994,7 @@ dbsuper_super_enhancer:
     module: biocypher_metta.adapters.hsa.dbsuper_adapter
     cls: DBSuperAdapter
     args:
-      filepath: ./samples/hsa/dbsuper/dbSUPER_SuperEnhancers_hg38.tsv.gz
+      filepath: ./samples/hsa/dbSUPER_SuperEnhancers_hg19.tsv.gz
 
       dbsuper_tissues_map: ./aux_files/hsa/dbsuper_tissues_map.pkl
       label: super_enhancer
@@ -1007,7 +1007,7 @@ dbsuper_super_enhancer_regulates_gene:
     module: biocypher_metta.adapters.hsa.dbsuper_adapter
     cls: DBSuperAdapter
     args:
-      filepath: ./samples/hsa/dbsuper/dbSUPER_SuperEnhancers_hg38.tsv.gz
+      filepath: ./samples/hsa/dbSUPER_SuperEnhancers_hg19.tsv.gz
 
       dbsuper_tissues_map: ./aux_files/hsa/dbsuper_tissues_map.pkl
       type: super enhancer to gene association
@@ -1027,21 +1027,16 @@ dbsnp_snps:
   nodes: True
   edges: False
 
-# EnhancerAtlas 2.0, lifted offline to GRCh38/dm6 by scripts/lift_enhancer_atlas.py into
-# enhancer_atlas/ (the raw download is in enhancer_atlas/non_lifted/).
 enhancer_atlas_enhancer:
   adapter:
     module: biocypher_metta.adapters.enhancer_atlas_adapter
     cls: EnhancerAtlasAdapter
     args:
-      enhancer_dirpath: ./samples/hsa/enhancer_atlas/bed
-      enhancer_gene_dirpath: ./samples/hsa/enhancer_atlas/enhancer_gene
-      ep_only_nodes_filepath: ./samples/hsa/enhancer_atlas/ep_only_nodes.bed
+      enhancer_filepath: ./samples/hsa/enhancer_atlas/enhancer.bed.gz
+      enhancer_gene_filepath: ./samples/hsa/enhancer_atlas/enhancer_gene
       tissue_to_ontology_filepath: ./aux_files/hsa/enhancer_atlas_tissues_to_ontology.pkl
-      taxon_id: 9606
-      assembly: GRCh38
       label: enhancer
-      tissue_in_id: true
+      taxon_id: 9606  
   outdir: enhancer_atlas
   nodes: True
   edges: False
@@ -1051,82 +1046,12 @@ enhancer_atlas_enhancer_regulates:
     module: biocypher_metta.adapters.enhancer_atlas_adapter
     cls: EnhancerAtlasAdapter
     args:
-      enhancer_dirpath: ./samples/hsa/enhancer_atlas/bed
-      enhancer_gene_dirpath: ./samples/hsa/enhancer_atlas/enhancer_gene
-      ep_only_nodes_filepath: ./samples/hsa/enhancer_atlas/ep_only_nodes.bed
+      enhancer_filepath: ./samples/hsa/enhancer_atlas/enhancer.bed.gz
+      enhancer_gene_filepath: ./samples/hsa/enhancer_atlas/enhancer_gene
       tissue_to_ontology_filepath: ./aux_files/hsa/enhancer_atlas_tissues_to_ontology.pkl
-      taxon_id: 9606
-      assembly: GRCh38
+      type: enhancer to gene association
       label: enhancer_gene
-      tissue_in_id: true
-  outdir: enhancer_atlas
-  nodes: False
-  edges: True
-
-enhancer_atlas_enhancer_anatomy:
-  adapter:
-    module: biocypher_metta.adapters.enhancer_atlas_adapter
-    cls: EnhancerAtlasAdapter
-    args:
-      enhancer_dirpath: ./samples/hsa/enhancer_atlas/bed
-      enhancer_gene_dirpath: ./samples/hsa/enhancer_atlas/enhancer_gene
-      ep_only_nodes_filepath: ./samples/hsa/enhancer_atlas/ep_only_nodes.bed
-      tissue_to_ontology_filepath: ./aux_files/hsa/enhancer_atlas_tissues_to_ontology.pkl
-      taxon_id: 9606
-      assembly: GRCh38
-      label: enhancer_anatomy
-      tissue_in_id: true
-  outdir: enhancer_atlas
-  nodes: False
-  edges: True
-
-enhancer_atlas_enhancer_cell_type:
-  adapter:
-    module: biocypher_metta.adapters.enhancer_atlas_adapter
-    cls: EnhancerAtlasAdapter
-    args:
-      enhancer_dirpath: ./samples/hsa/enhancer_atlas/bed
-      enhancer_gene_dirpath: ./samples/hsa/enhancer_atlas/enhancer_gene
-      ep_only_nodes_filepath: ./samples/hsa/enhancer_atlas/ep_only_nodes.bed
-      tissue_to_ontology_filepath: ./aux_files/hsa/enhancer_atlas_tissues_to_ontology.pkl
-      taxon_id: 9606
-      assembly: GRCh38
-      label: enhancer_cell_type
-      tissue_in_id: true
-  outdir: enhancer_atlas
-  nodes: False
-  edges: True
-
-enhancer_atlas_enhancer_cell_line:
-  adapter:
-    module: biocypher_metta.adapters.enhancer_atlas_adapter
-    cls: EnhancerAtlasAdapter
-    args:
-      enhancer_dirpath: ./samples/hsa/enhancer_atlas/bed
-      enhancer_gene_dirpath: ./samples/hsa/enhancer_atlas/enhancer_gene
-      ep_only_nodes_filepath: ./samples/hsa/enhancer_atlas/ep_only_nodes.bed
-      tissue_to_ontology_filepath: ./aux_files/hsa/enhancer_atlas_tissues_to_ontology.pkl
-      taxon_id: 9606
-      assembly: GRCh38
-      label: enhancer_cell_line
-      tissue_in_id: true
-  outdir: enhancer_atlas
-  nodes: False
-  edges: True
-
-enhancer_atlas_enhancer_tissue:
-  adapter:
-    module: biocypher_metta.adapters.enhancer_atlas_adapter
-    cls: EnhancerAtlasAdapter
-    args:
-      enhancer_dirpath: ./samples/hsa/enhancer_atlas/bed
-      enhancer_gene_dirpath: ./samples/hsa/enhancer_atlas/enhancer_gene
-      ep_only_nodes_filepath: ./samples/hsa/enhancer_atlas/ep_only_nodes.bed
-      tissue_to_ontology_filepath: ./aux_files/hsa/enhancer_atlas_tissues_to_ontology.pkl
-      taxon_id: 9606
-      assembly: GRCh38
-      label: enhancer_tissue
-      tissue_in_id: true
+      taxon_id: 9606  
   outdir: enhancer_atlas
   nodes: False
   edges: True

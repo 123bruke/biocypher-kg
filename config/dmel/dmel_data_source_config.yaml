@@ -28,38 +28,12 @@ coxpressdb:
   version: {strategy: url_regex, pattern: '\.(v[\d-]+)\.', vtype: other}
   url: https://zenodo.org/record/6861444/files/Dme-u.v22-05.G12209-S15610.combat_pca.subagging.z.d.zip
 
-enhancer_atlas:
-  name: EnhancerAtlas (SingleCellDB)
-  extract: false
-  # Raw dm3 download. lift_enhancer_atlas.py lifts it to dm6 into enhancer_atlas/
-  # (bed/, enhancer_gene/, ep_only_nodes.bed), which is what the adapter reads.
-  subdir: non_lifted
-  bed_url: http://singlecelldb.com/data/download/species_enh_bed.tar.gz
-  # per-tissue BEDs (enhancer/<species>/<tissue>.bed), the node source of the adapter
-  tissue_bed_url: http://singlecelldb.com/data/download/enhancer.tar.tgz
-  ep_base_url: http://singlecelldb.com/data/AllEPs/dm
-  tissues:
-    - BG3-c2
-    - Kc167
-    - L3_brain
-    - L3_eye_ante_discs
-    - L3_wing_disc
-    - OSC
-    - S2
-  # The lifted folder (not the raw download) is what sample generation reads. It is found by
-  # summary.txt, which only lift_enhancer_atlas.py writes: raw hg19/dm3 files (non_lifted/, or
-  # the merged BED of older layouts) never match it.
-  local_files:
-    enhancer_atlas_lifted: {pattern: "enhancer_atlas/summary.txt", stable_name: "enhancer_atlas"}
-    
 ensembl:
-  name: Ensembl Assembly 54.v63
+  name: Ensembl Assembly 54.v62
   version: {strategy: url_regex, pattern: '(BDGP6\.[\d.]+)\.gtf', vtype: other}
   extract: false
   url: 
-    # Pinned to the release folder: current/ only holds the newest release, so this
-    # versioned file name disappears from it at the next Ensembl Metazoa release.
-    - https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gtf/drosophila_melanogaster/Drosophila_melanogaster.BDGP6.54.63.gtf.gz
+    - https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/current/gtf/drosophila_melanogaster/Drosophila_melanogaster.BDGP6.54.63.gtf.gz
   local_files:
     gtf: {pattern: "ensembl/Drosophila_melanogaster.BDGP6.*.gtf.gz", stable_name: "ensembl/Drosophila_melanogaster.gtf.gz"}
 
@@ -73,48 +47,45 @@ epd:
 eva:
   name: EVA (European Variation Archive)
   extract: false
-  url: https://ftp.ebi.ac.uk/pub/databases/eva/rs_releases/release_9/by_species/drosophila_melanogaster/GCA_000001215.4/7227_GCA_000001215.4_current_ids.vcf.gz
+  url: https://ftp.ebi.ac.uk/pub/databases/eva/rs_releases/release_9/by_species/drosophila_melanogaster/Release_6_plus_ISO1_MT/GCA_000001215.4_current_ids.vcf.gz
   local_files:
     eva_vcf: {pattern: "eva/7227_GCA_000001215.4_current_ids.vcf.gz", stable_name: "eva/7227_GCA_000001215.4_current_ids.vcf.gz"}
 
 flybase:
-  name: FlyBase 2026_03
-  # Links point at the release folder (releases/FB2026_03), not releases/current:
-  # current only holds the newest release, so these file names disappear from it
-  # as soon as FlyBase publishes the next one. To move to a newer release, change
-  # FB2026_03 and fb_2026_03 everywhere below (and in the dmel adapters config).
-  # The release (fb_2026_03) is parsed from the filename for every FlyBase file.
+  name: Flybase 2026_01
+  # Replaces the per-adapter FlybasePrecomputedTable.extract_date_string() logic:
+  # the release (fb_2026_02) is parsed from the filename for every FlyBase file.
   version: {strategy: url_regex, pattern: 'fb_(\d{4}_\d{2})', vtype: date}
   source_url: https://flybase.org/
   extract: false
   url:
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/alleles/allele_genetic_interactions_fb_2026_03.tsv.gz
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/alleles/fbal_to_fbgn_fb_2026_03.tsv.gz
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/alleles/genotype_phenotype_data_fb_2026_03.tsv.gz
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/genes/best_gene_summary_fb_2026_03.tsv.gz
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/genes/dmel_gene_sequence_ontology_annotations_fb_2026_03.tsv.gz
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/genes/dmel_unique_protein_isoforms_fb_2026_03.tsv.gz
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/genes/fbgn_fbtr_fbpp_expanded_fb_2026_03.tsv.gz
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/collaborators/fbgn_uniprot_fb_2026_03.tsv.gz
-    # - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/genes/FlyCellAtlas_slimmed_gene_expression_fb_2026_03.tsv.gz 
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/genes/gene_genetic_interactions_fb_2026_03.tsv.gz
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/genes/gene_group_data_fb_2026_03.tsv.gz    
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/genes/gene_groups_HGNC_fb_2026_03.tsv.gz
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/genes/gene_rpkm_report_fb_2026_03.tsv.gz
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/genes/high-throughput_gene_expression_fb_2026_03.tsv.gz
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/genes/metabolic_pathway_group_data_fb_2026_03.tsv.gz
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/genes/physical_interactions_mitab_fb_2026_03.tsv.gz
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/genes/scRNA-Seq_gene_expression_fb_2026_03.tsv.gz
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/genes/signaling_pathway_group_data_fb_2026_03.tsv.gz
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/human_disease/disease_model_annotations_fb_2026_03.tsv.gz
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/orthologs/dmel_human_orthologs_disease_fb_2026_03.tsv.gz
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/orthologs/dmel_paralogs_fb_2026_03.tsv.gz
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/references/fbrf_pmid_pmcid_doi_fb_2026_03.tsv.gz
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/go/gene_association.fb.gz  # GOA (GO annotation)
-    - https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/synonyms/fb_synonym_fb_2026_03.tsv.gz
-  # fbal_to_fbgn stays in flybase/: the allele adapters read it from there.
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/alleles/allele_genetic_interactions_fb_2026_02.tsv.gz
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/alleles/fbal_to_fbgn_fb_2026_02.tsv.gz
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/alleles/genotype_phenotype_data_fb_2026_02.tsv.gz
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/genes/best_gene_summary_fb_2026_02.tsv.gz
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/genes/dmel_gene_sequence_ontology_annotations_fb_2026_02.tsv.gz
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/genes/dmel_unique_protein_isoforms_fb_2026_02.tsv.gz
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/genes/fbgn_fbtr_fbpp_expanded_fb_2026_02.tsv.gz
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/collaborators/fbgn_uniprot_fb_2026_02.tsv.gz
+    # - https://s3ftp.flybase.org/releases/current/precomputed_files/genes/FlyCellAtlas_slimmed_gene_expression_fb_2026_02.tsv.gz 
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/genes/gene_genetic_interactions_fb_2026_02.tsv.gz
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/genes/gene_group_data_fb_2026_02.tsv.gz    
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/genes/gene_groups_HGNC_fb_2026_02.tsv.gz
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/genes/gene_rpkm_report_fb_2026_02.tsv.gz
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/genes/high-throughput_gene_expression_fb_2026_02.tsv.gz
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/genes/metabolic_pathway_group_data_fb_2026_02.tsv.gz
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/genes/physical_interactions_mitab_fb_2026_02.tsv.gz
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/genes/scRNA-Seq_gene_expression_fb_2026_02.tsv.gz
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/genes/signaling_pathway_group_data_fb_2026_02.tsv.gz
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/human_disease/disease_model_annotations_fb_2026_02.tsv.gz
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/orthologs/dmel_human_orthologs_disease_fb_2026_02.tsv.gz
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/orthologs/dmel_paralogs_fb_2026_02.tsv.gz
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/references/fbrf_pmid_pmcid_doi_fb_2026_02.tsv.gz
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/go/gene_association.fb.gz  # GOA (GO annotation)
+    - https://s3ftp.flybase.org/releases/current/precomputed_files/synonyms/fb_synonym_fb_2026_02.tsv.gz
   move_to:
-    - fb_synonym_fb_2026_03.tsv.gz: ./aux_files/dmel/
+    - fb_synonym_fb_2026_02.tsv.gz: ./aux_files/dmel/
+    - fbal_to_fbgn_fb_2026_02.tsv.gz: ./aux_files/dmel/
   local_files:
     allele_genetic_interactions: {pattern: "flybase/allele_genetic_interactions_fb_*.tsv.gz", stable_name: "flybase/allele_genetic_interactions.tsv.gz"}
     disease_model_annotations: {pattern: "flybase/disease_model_annotations_fb_*.tsv.gz", stable_name: "flybase/disease_model_annotations.tsv.gz"}
@@ -139,10 +110,6 @@ flybase:
 
 reactome:
   name: Reactome
-  # reactome/reactome_reaction_exporter_All_species.txt (read by the reaction and
-  # reaction-role adapters) is not a public download: Reactome made it for us on
-  # request, and the public reactome_reaction_exporter.txt holds human reactions
-  # only. Place it in reactome/ by hand, or leave those adapters out of the build.
   url:
     - https://reactome.org/download/current/ReactomePathways.txt
     - https://reactome.org/download/current/ReactomePathwaysRelation.txt
@@ -167,10 +134,10 @@ rna_central:
   name: RNA Central
   extract: false
   url:
-    - https://ftp.ebi.ac.uk/pub/databases/RNAcentral/current_release/genome_coordinates/bed/drosophila_melanogaster.BDGP6.54.bed.gz
+    - https://ftp.ebi.ac.uk/pub/databases/RNAcentral/current_release/genome_coordinates/bed/drosophila_melanogaster.BDGP6.46.bed.gz
     - https://ftp.ebi.ac.uk/pub/databases/RNAcentral/current_release/go_annotations/rnacentral_rfam_annotations.tsv.gz
   local_files:
-    rna_central_bed: {pattern: "rna_central/drosophila_melanogaster.BDGP6.54.bed.gz", stable_name: "rna_central/drosophila_melanogaster.BDGP6.54.bed.gz"}
+    rna_central_bed: {pattern: "rna_central/drosophila_melanogaster.BDGP6.46.bed.gz", stable_name: "rna_central/drosophila_melanogaster.BDGP6.46.bed.gz"}
     rna_central_rfam: {pattern: "rna_central/rnacentral_rfam_annotations.tsv.gz", stable_name: "rna_central/rnacentral_rfam_annotations.tsv.gz"}
 
 string:
@@ -178,8 +145,8 @@ string:
   version: {strategy: url_regex, pattern: 'protein\.links\.(?:detailed\.)?(v[\d.]+)', vtype: semver}
   extract: false
   url:
-    - https://stringdb-downloads.org/download/protein.links.v12.5/7227.protein.links.v12.5.txt.gz
-    - https://stringdb-downloads.org/download/protein.links.detailed.v12.5/7227.protein.links.detailed.v12.5.txt.gz
+    - https://stringdb-downloads.org/download/protein.links.v12.0/7227.protein.links.v12.0.txt.gz
+    - https://stringdb-downloads.org/download/protein.links.detailed.v12.0/7227.protein.links.detailed.v12.0.txt.gz
   local_files:
     string_coexpression: {pattern: "string/7227.protein.links.detailed.v*.txt.gz", stable_name: "string/7227.protein.links.detailed.txt.gz"}
     string_ppi: {pattern: "string/7227.protein.links.v*.txt.gz", stable_name: "string/7227.protein.links.txt.gz"}
@@ -211,3 +178,53 @@ fca2:  # FlyCellAtlas2 -- not download-managed (static snapshot, see review_2026
     fca2_fbgn_mir_gene: {pattern: "fca2/fca2_fbgn_mir_gene_output.tsv.gz", stable_name: "fca2/fca2_fbgn_mir_gene_output.tsv.gz"}
     fca2_fbgn_mir_transcript: {pattern: "fca2/fca2_fbgn_mir_transcript_output.tsv.gz", stable_name: "fca2/fca2_fbgn_mir_transcript_output.tsv.gz"}
     fca2_fbgn_transcript_gene: {pattern: "fca2/fca2_fbgn_transcriptGene_output.tsv.gz", stable_name: "fca2/fca2_fbgn_transcriptGene_output.tsv.gz"}
+
+abc:
+  name: Activity-By-Contact (ABC)
+  description: Enhancer-gene predictions for D. melanogaster Kc167 cells using ABC model
+  source_url: https://github.com/broadinstitute/ABC-Enhancer-Gene-Prediction
+  version: "commit 92ac503 + abc_dmel.patch"
+  extract: false
+  local_files:
+    abc_dmel_variants: {pattern: "abc/abc_dmel_variants.csv.gz", stable_name: "abc/abc_dmel_variants.csv.gz"}
+
+abc_model:
+  name: ABC model (Broad Institute)
+  description: Enhancer-gene prediction method
+  version: "commit 92ac503 + abc_dmel.patch"
+  source_url: https://github.com/broadinstitute/ABC-Enhancer-Gene-Prediction
+
+kc167_dnase:
+  name: Kc167 DNase-seq
+  description: Chromatin accessibility / activity signal
+  version: "SRA SRR099153; study SRP005657"
+  sra_accession: SRR099153
+  study: SRP005657
+  source_url: https://www.ncbi.nlm.nih.gov/sra/SRR099153
+
+kc167_hic:
+  name: Kc167 Hi-C
+  description: Contact modeling (hic_gamma=1.2405) for dm6
+  version: "GEO GSE80701, genome dm6, hic_gamma=1.2405"
+  geo_accession: GSE80701
+  file: GSE80701_DpnII_HinfI_combo.hic
+  source_url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE80701
+
+flybase_r6_69:
+  name: FlyBase r6.69
+  description: Gene TSSs and chromosome sizes
+  version: "Release r6.69"
+  source_url: https://flybase.org/
+
+encode_blacklist_v2:
+  name: ENCODE Blacklist v2 (Boyle Lab)
+  description: Excluded blacklisted regions for dm6
+  version: "commit 61a04d2c"
+  file: dm6-blacklist.v2.bed.gz
+  source_url: https://github.com/Boyle-Lab/Blacklist
+
+eva_dmel_variants:
+  name: European Variation Archive (EVA)
+  description: D. melanogaster variant set used in MotifDiff pipeline for variant IDs and positions
+  source: EVA
+  pipeline: MotifDiff

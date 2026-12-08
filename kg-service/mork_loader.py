@@ -9,8 +9,7 @@ from pathlib import Path
 from datetime import datetime
 import argparse
 
-# Vendored MORK client is at the repo root, not kg-service/ (hence parents[1]).
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "biocypher-mork"))
+sys.path.insert(0, str(Path(__file__).parent / "biocypher-mork"))
 from client import MORK
 
 
@@ -23,6 +22,7 @@ class MORKVersionManager:
         self.archive_dir = Path(archive_dir) / "mork"
         self.archive_dir.mkdir(parents=True, exist_ok=True)
         
+        # Metadata file location
         self.metadata_file = self.archive_dir / "version_metadata.json"
     
     def hash_all_datasets(self):
@@ -48,16 +48,6 @@ class MORKVersionManager:
         
         return hashes
     
-    def invalidate_metadata(self):
-        """Forget what was loaded. After the namespace has been cleared, the stored
-        hashes describe a graph that's gone: keeping them would make the next load
-        of that build report "no changes" and skip it."""
-        try:
-            self.metadata_file.unlink()
-            print(f"  Version metadata removed ({self.metadata_file}); the next load is a full reload.")
-        except FileNotFoundError:
-            pass
-
     def get_stored_metadata(self):
         """Retrieve stored metadata from JSON file"""
         if not self.metadata_file.exists():
@@ -182,6 +172,7 @@ class MORKVersionManager:
         
         print(f"  ✅ Stored metadata to: {self.metadata_file}")
         
+        # add metadata atoms to MORK annotation namespace
         self._add_metadata_to_mork(version_info, build_id)
     
     def _add_metadata_to_mork(self, version_info, build_id):
@@ -244,30 +235,27 @@ def clear_annotation_namespace(server):
         print(f"  ⚠️  Error clearing namespace: {e}")
 
 
-def find_metta_files(data_dir):
-    """The .metta files to load, as absolute paths. Checked before anything is
-    cleared, so a wrong or empty directory never costs the loaded graph."""
-    path = Path(data_dir).resolve()  # absolute, so file:// URIs below are too
+def load_metta_files(server, data_dir):
+    """Load all .metta files from the given directory into MORK."""
+    path = Path(data_dir)
     if not path.exists():
         raise ValueError(f"[FAILED] Data directory '{path}' not found.")
-    files = sorted(path.rglob("*.metta"))
+    
+    files = list(path.rglob("*.metta"))
     if not files:
         raise ValueError(f"[WARNING] No .metta files found in '{path}'.")
-    return files
-
-
-def load_metta_files(server, files):
-    """Load the given .metta files (from find_metta_files) into MORK."""
+    
     print(f"\n[FILE] Found {len(files)} .metta files. Starting import...")
 
     successful_files = 0
     failed_files = 0
-
+    
     with server.work_at("annotation") as scope:
         for file_path in files:
-            # Absolute host path, bind-mounted at the same location in the MORK container.
-            file_uri = f"file://{file_path}"
-
+            relative_path = file_path.relative_to(data_dir)
+            container_file_path = Path("/app/data") / relative_path
+            file_uri = f"file://{container_file_path}"
+            
             folder_path = file_path.parent.name
             print(f"  ...Importing {folder_path}/{file_path.name}")
             try:
@@ -287,14 +275,6 @@ def load_metta_files(server, files):
     print("="*50)
     
     return successful_files, failed_files
-
-
-def count_loaded_atoms(server, cap=100000):
-    with server.work_at("annotation") as scope:
-        data = scope.download_(max_results=cap)
-        data.block()
-        text = data.data or ""
-    return sum(1 for line in text.split("\n") if line.strip())
 
 
 def show_summary(server):
@@ -350,65 +330,41 @@ def main():
     print("MORK LOADER - BioCypher Knowledge Graph")
     print("="*60)
     
+    # Step 1: Connect to MORK
     server = connect_to_mork(args.host, args.port)
     
+    # Step 2: Initialize version manager
     version_manager = MORKVersionManager(server, args.data_dir, args.archive_dir)
     
+    # Step 3: Check versions (compares hashes)
     version_info = version_manager.check_and_version()
-
+    
     if version_info is None:
+        # no changes, skip loading
         print("\n✅ Load complete (no changes)\n")
         return
     
+    # Step 4: Archive ONLY changed datasets
     print(f"\n📦 Archiving changed datasets...")
     for dataset in version_info['changed_datasets']:
         version = version_info['dataset_versions'][dataset]
         print(f"  Archiving [{dataset}] to {version}...")
         version_manager.archive_dataset(dataset, version)
     
-    # Find the files first: a wrong or empty directory must fail before the clear.
-    try:
-        files = find_metta_files(args.data_dir)
-    except ValueError as e:
-        print(f"\n❌ {e}\n   Nothing was changed in MORK.\n")
-        sys.exit(1)
-
+    # Step 5: Full reload (clear everything)
     clear_annotation_namespace(server)
-
-    try:
-        successful, failed = load_metta_files(server, files)
-    except Exception:
-        version_manager.invalidate_metadata()  # the old graph is gone already
-        raise
-
-    # Verify by atom count (source of truth), not the import call; before metadata write so the marker atom isn't counted.
-    print(f"\n🔎 Verifying ingestion (querying annotation namespace)...")
-    try:
-        loaded_atoms = count_loaded_atoms(server)
-    except Exception as e:
-        loaded_atoms = 0
-        print(f"  ⚠️  Could not verify ingestion: {e}")
-    sampled = " (sampled)" if loaded_atoms >= 100000 else ""
-    print(f"  → {loaded_atoms} atom(s) in MORK{sampled}")
-
-    # Failed load: don't store metadata — next run would see "unchanged" and skip the retry.
-    if loaded_atoms == 0 or failed > 0:
-        print("\n" + "="*60)
-        print(f"❌ MORK LOAD FAILED")
-        print(f"   Files loaded: {successful} / {successful + failed}   (failed: {failed})")
-        print(f"   Atoms in MORK: {loaded_atoms}")
-        print(f"   Fix the cause above and retry.")
-        print("="*60 + "\n")
-        # The namespace was cleared: drop the old hashes, or reloading the last
-        # good build would be skipped as "no changes", leaving this partial graph.
-        version_manager.invalidate_metadata()
-        sys.exit(1)
-
+    
+    # Step 6: Load ALL data
+    successful, failed = load_metta_files(server, args.data_dir)
+    
+    # Step 7: Store version metadata (JSON file + MORK atoms)
     version_manager.store_metadata(version_info, args.build_id)
-
+    
+    # Step 8: Verify (optional)
     if args.verify:
         show_summary(server)
-
+    
+    # Final summary
     print("\n" + "="*60)
     print(f"✅ MORK LOAD COMPLETE")
     print(f"   Version: {version_info['atomspace_version']}")
@@ -416,7 +372,8 @@ def main():
     print(f"   Changed datasets: {len(version_info['changed_datasets'])}")
     print(f"   Unchanged datasets: {len(version_info['unchanged_datasets'])}")
     print(f"   Files loaded: {successful}")
-    print(f"   Atoms in MORK: {loaded_atoms}{sampled}")
+    if failed > 0:
+        print(f"   ⚠️  Failed files: {failed}")
     print(f"\n   Metadata: {version_manager.metadata_file}")
     print("="*60 + "\n")
 

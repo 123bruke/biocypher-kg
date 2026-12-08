@@ -10,11 +10,11 @@ BioCypher-KG is a pipeline that constructs a unified biological knowledge graph 
 
 **What species are supported?**
 
-Human (`hsa`) and Drosophila melanogaster (`dmel`) are production-ready. Mouse (`mmu`), C. elegans (`cel`) and rat (`rno`) are in development: they include the baseline types (genes, transcripts, proteins, pathways, reactions, small molecules, GO) plus promoters, expression, interactions, and orthology and disease associations, but no variants or enhancers. See the species matrix in [system-overview.md](../architecture/system-overview.md).
+Human (`hsa`) and Drosophila melanogaster (`dmel`) are production-ready. Mouse (`mmu`) and C. elegans (`cel`) have ontology-only adapter configurations. Rat (`rno`) is declared but adapter/schema configs are missing and will raise `FileNotFoundError` if selected. See the species matrix in [system-overview.md](../architecture/system-overview.md).
 
 **What output formats are available?**
 
-MeTTa (OpenCog Hyperon), Neo4j CSV (bulk import), Prolog, Apache Parquet, KGX-style CSV, and NetworkX (pickled) — all selectable via `--writer-type`. A seventh `Neo4jWriter` (direct Bolt) class exists but is not currently wired to the CLI. See [writers.md](../knowledge-graph/writers.md).
+MeTTa (OpenCog Hyperon), Neo4j CSV (bulk import), Prolog, Apache Parquet, KGX JSON, and NetworkX — all selectable via `--writer-type`. A seventh `Neo4jWriter` (direct Bolt) class exists but is not currently wired to the CLI. See [writers.md](../knowledge-graph/writers.md).
 
 ---
 
@@ -30,7 +30,7 @@ Python 3.10 or higher (specified in `pyproject.toml` and `.python-version`).
 
 **Do I need all 106 dependencies installed?**
 
-`uv sync` installs the full dependency set. Some dependencies are only needed for specific adapters (e.g., `pysam` for genomic file handling, `psycopg2` for the FlyBase Chado PostgreSQL database used by the dmel and Reactome edge adapters). There is no optional dependency grouping. kg-service's dependencies are separate; see [Deployment Guide § kg-service](../operations/deployment.md#kg-service).
+`uv sync` installs the full dependency set. Some dependencies are only needed for specific adapters (e.g., `pysam` for genomic file handling, `psycopg2` for Reactome's PostgreSQL database). There is no optional dependency grouping.
 
 ---
 
@@ -114,10 +114,6 @@ See the CURIE prefix column in [data-model.md](../knowledge-graph/data-model.md#
 
 ## Neo4j and kg-service
 
-**How do I deploy Neo4j, MORK or kg-service?**
-
-Follow the [Deployment Guide](../operations/deployment.md). It covers every service, its ports and settings, and the known issues on `main`.
-
 **Why can't I connect to the kg-service?**
 
 Check if the service started: `curl http://localhost:8000/health`. If the service won't start at all, see the known import error in [troubleshooting.md](../operations/troubleshooting.md#kg-service-startup-failure).
@@ -150,4 +146,7 @@ uv run pytest test/test.py --adapter-test-mode full
 
 **Where are known issues tracked?**
 
-GitHub Issues at https://github.com/rejuve-bio/biocypher-kg/issues. Deployment-related issues (kg-service, MORK, Neo4j) are listed in the Deployment Guide's [Known issues](../operations/deployment.md#known-issues).
+GitHub Issues at https://github.com/rejuve-bio/biocypher-kg/issues. Key open issues to be aware of:
+- `meta.py` and `entities.py` missing from `kg-service/backend/api/routes/` (service won't start)
+- MORK port mismatch: container exposes `8027`, kg-service defaults to `8432` — set `MORK_URL=http://localhost:8027` in `kg-service/.env`
+- Species `rno` declared in `species_config.yaml` but `config/rno/rno_adapters_config.yaml` and `config/rno/rno_schema_config.yaml` are missing

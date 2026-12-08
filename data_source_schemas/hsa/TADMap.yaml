@@ -1,6 +1,5 @@
 name: TADMap
 website: https://cb.csail.mit.edu
-kg_coordinate_convention: 1-based closed
 nodes:
   tad:
     url: https://cb.csail.mit.edu/cb/tadmap/
@@ -10,12 +9,6 @@ nodes:
       end: int
       start: int
       taxon_id: int
-    coordinates:
-      source_convention: 0-based half-open
-      source_assembly: GRCh38
-      start_offset: 1
-      end_offset: 0
-      note: TADMap scaffold BED coordinates embedded in the geneset CSV
 relationships:
   gene in tad region:
     url: https://cb.csail.mit.edu/cb/tadmap/

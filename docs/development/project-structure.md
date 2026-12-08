@@ -14,13 +14,14 @@ biocypher-kg/
 ├── requirements.txt            # Compiled transitive dependency list (uv pip compile output)
 ├── uv.lock                     # Exact lock file for reproducible installs (uv)
 ├── Makefile                    # Primary user interface: make run, make test, make neo4j-up ...
-├── docker-compose.yml          # mork service; legacy build/import/deploy services (broken, see deployment.md)
-├── docker-variables.env        # Legacy BioCypher template vars; not loaded by any compose file
+├── docker-compose.yml          # 4-service compose: build, import, deploy, mork
+├── docker-variables.env        # BC_TABLE_NAME, NEO4J_AUTH, FILL_DB_ON_STARTUP
 ├── .env.example                # Template for secrets — copy to .env and fill in
 ├── .python-version             # Pinned Python version for pyenv / uv
-├── README.md                   # Quickstart, make commands, data download, dbSNP cache
+├── README.md                   # Quickstart, make commands, Neo4j deployment
 ├── CONTRIBUTING.md             # Adapter development guide, schema workflow, PR checklist
-└── AGENTS.md                   # Documentation architecture instructions for AI agents
+├── AGENTS.md                   # Documentation architecture instructions for AI agents
+└── MORK_README.md              # MORK/Hyperon integration overview
 ```
 
 ---
@@ -37,8 +38,8 @@ biocypher_metta/
 ├── neo4j_csv_writer.py         # Neo4jCSVWriter — TSV + Cypher for neo4j-admin import
 ├── prolog_writer.py            # PrologWriter — .pl logic files
 ├── parquet_writer.py           # ParquetWriter — Apache Parquet columnar files
-├── kgx_writer.py               # KGXWriter — KGX-style CSV + Cypher
-├── networkx_writer.py          # NetworkXWriter — pickled NetworkX graph
+├── kgx_writer.py               # KGXWriter — KGX JSON format
+├── networkx_writer.py          # NetworkXWriter — in-memory NetworkX graph
 ├── provenance.py               # ProvenanceLookup — reads download_manifest.json
 │
 ├── adapters/                   # 80 adapter classes across three namespaces
@@ -55,7 +56,7 @@ biocypher_metta/
 │   │   ├── reactome_*.py (5 adapters)
 │   │   ├── bgee_adapter.py / coxpresdb_adapter.py
 │   │   ├── [ontology adapters: chebi, cell, cell_line, uberon, hsapdv, omim, brenda, efo, mi, seq, generic obo, gaf]
-│   │   ├── [regulatory: cCRE enhancer/promoter, EnhancerAtlas, TFBS, HOCOMOCO, TFLink, ENCODE RE2G, TADMap, EPD]
+│   │   ├── [regulatory: cCRE enhancer/promoter, EnhancerAtlas, TFBS, HOCOMOCO, TFLink, ENCODE RE2G, TADMap, EPD, MotifDiff]
 │   │   └── [cross-species: Alliance gene-disease, Alliance orthology, RNAcentral]
 │   │
 │   ├── hsa/                    # Human-specific adapters (24 files)
@@ -72,7 +73,7 @@ biocypher_metta/
 │   │   ├── catlas_ccre_adapter.py / catlas_ccre_cell_type_adapter.py / catlas_abc_score_adapter.py
 │   │   ├── roadmap_dhs_adapter.py / roadmap_h3_marks_adapter.py / roadmap_state_adapter.py
 │   │   ├── hpo_gene_disease_adapter.py / hpo_gene_phenotype_adapter.py / human_phenotype_ontology_adapter.py
-│   │   ├── peregrine_adapter.py / motif_diff_adapter.py
+│   │   ├── peregrine_adapter.py
 │   │   ├── dbsuper_adapter.py  # Super-enhancer database
 │   │   └── refseq_closest_gene_adapter.py
 │   │
@@ -188,7 +189,7 @@ Run with `uv run python biocypher_cli/cli.py`. Supports Human and Drosophila mel
 kg-service/
 ├── backend/
 │   ├── api/
-│   │   ├── main.py             # FastAPI app, localhost-only protections, 72-hour cache refresh scheduler
+│   │   ├── main.py             # FastAPI app, CORS, 72-hour cache refresh scheduler
 │   │   └── routes/
 │   │       ├── __init__.py
 │   │       ├── summary.py      # GET /api/summary
@@ -214,19 +215,17 @@ kg-service/
 
 ```
 biocypher-mork/
-├── Dockerfile                  # Builds PathMap + MORK server (rustlang/rust:nightly base)
-├── docker-compose.yml          # Exposes port 8027 (HOST_PORT env var); needs .env
-├── entrypoint.sh               # Snapshot restore, WAL replay, periodic snapshots
-├── client.py                   # Python MORK HTTP client
+├── Dockerfile                  # Multi-stage Rust build (rustlang/rust:nightly base)
+├── docker-compose.yml          # Exposes port 8027 (HOST_PORT env var)
+├── entrypoint.sh
+├── client.py                   # Python MeTTa query client
 ├── wal_client.py               # Write-ahead log client
-├── data_loader.py              # Loads .metta/.paths files into MORK
+├── data_loader.py              # Loads .metta files into MORK
 ├── mork_persist/
-│   ├── snapshot.paths          # Binary snapshot of the graph
+│   ├── snapshot.paths          # Snapshot file registry
 │   └── wal.metta               # Write-ahead log
-└── README.md                   # Pointer to docs/operations/deployment.md#mork
+└── README.md                   # -> MORK_README.md
 ```
-
-Setup and operation: [Deployment Guide § MORK](../operations/deployment.md#mork).
 
 ---
 

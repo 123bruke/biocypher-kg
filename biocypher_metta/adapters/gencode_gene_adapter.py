@@ -1,4 +1,3 @@
-import re
 import gzip
 from biocypher_metta.adapters import Adapter
 from biocypher_metta.adapters.helpers import check_genomic_location
@@ -37,22 +36,6 @@ from biocypher_metta.processors import HGNCProcessor, EntrezEnsemblProcessor
 
 
 class GencodeGeneAdapter(Adapter):
-    # Coordinate convention of the source file(s); see README 'Genomic coordinates'.
-    # Stored KG position = source position + offset.
-    COORDINATES = {
-        'source_convention': '1-based closed',
-        'source_assembly': {
-            9606: 'GRCh38',
-            10090: 'GRCm39',
-            7227: 'BDGP6',
-            6239: 'WBcel235',
-            10116: 'GRCr8',
-        },
-        'start_offset': 0,
-        'end_offset': 0,
-        'note': 'GTF',
-    }
-
     ALLOWED_KEYS = ['gene_id', 'gene_type', 'gene_biotype', 'gene_name',
                     'transcript_id', 'transcript_type', 'transcript_name', 'hgnc_id', 'mgi_id']
     INDEX = {'chr': 0, 'type': 2, 'coord_start': 3, 'coord_end': 4, 'info': 8}
@@ -69,9 +52,11 @@ class GencodeGeneAdapter(Adapter):
         self.dataset = 'gencode_gene'
         self.gene_alias_file_path = gene_alias_file_path
         self.source = 'GENCODE'
-        # Release from the file name, e.g. gencode.v50.annotation.gtf.gz -> 'v50' (mouse: gencode.vM38... -> 'vM38').
-        match = re.search(r'gencode\.(vM?\d+)', str(filepath))
-        self.version = match.group(1) if match else None
+        self.version = 'v49'                                # file name:  gencode.v49.annotation.gtf.gz
+        version = str(filepath).split('/')[-1]
+        version = version.split('.')[1]
+        if version.startswith('v'):
+            self.version = version
         self.source_url = 'https://www.gencodegenes.org/'
 
         self.hgnc_processor = HGNCProcessor()

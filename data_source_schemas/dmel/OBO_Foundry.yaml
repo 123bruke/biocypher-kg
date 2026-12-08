@@ -106,6 +106,12 @@ relationships:
     output_label: is_a
     source: biological process
     target: biological process
+  go gene:
+    url: http://www.obofoundry.org/
+    input_label: go_gene
+  go gene product:
+    url: http://www.obofoundry.org/
+    input_label: go_gene_product
   cellular component subclass:
     url: http://www.obofoundry.org/
     input_label: cellular_component_subclass_of

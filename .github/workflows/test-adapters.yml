@@ -50,7 +50,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.10"
+          python-version: "3.9"
 
       - name: Install PyYAML
         run: pip install PyYAML
@@ -75,8 +75,7 @@ jobs:
           echo "Changed files:"
           echo "$CHANGED_FILES"
 
-          # Top-level and hsa/ adapters only: CI tests the hsa sample config (prepare_config.py).
-          ADAPTERS=$(echo "$CHANGED_FILES" | grep -oP 'biocypher_metta/adapters/(?:hsa/)?\K[^/]+(?=_adapter\.py)' | sort -u | tr '\n' ',' | sed 's/,$//')
+          ADAPTERS=$(echo "$CHANGED_FILES" | grep -oP 'biocypher_metta/adapters/\K[^/]+(?=_adapter\.py)' | sort -u | tr '\n' ',' | sed 's/,$//')
           # neo4j_writer.py is not used by create_knowledge_graph.py (it maps 'neo4j' → Neo4jCSVWriter).
           # Only neo4j_csv_writer.py is exercised by CI, so only match that file and normalise to 'neo4j'.
           WRITERS=$(echo "$CHANGED_FILES" | grep -oP 'biocypher_metta/\K(metta|neo4j_csv|prolog|parquet|kgx|networkx)(?=_writer\.py)' | sed 's/^neo4j_csv$/neo4j/' | sort -u | tr '\n' ',' | sed 's/,$//')
@@ -139,7 +138,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.10"
+          python-version: "3.9"
       - name: Install PyYAML
         run: pip install PyYAML
       - name: Prepare config
@@ -177,7 +176,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.10"
+          python-version: "3.9"
 
       - name: Install uv
         run: |

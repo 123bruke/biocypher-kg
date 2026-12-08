@@ -4,7 +4,6 @@ from version_manager import VersionManager
 from pathlib import Path
 from datetime import datetime
 import logging
-import os
 import argparse
 import re
 import sys
@@ -24,25 +23,16 @@ def _fmt_elapsed(seconds):
     return f"{int(hours)}h {int(minutes)}m {seconds:.1f}s"
 
 
-def fully_loaded(changed_datasets, failed_files) -> set:
-    """The changed datasets whose every file loaded. A dataset with ANY failed file
-    isn't loaded: finalizing it would store the hashes of all its files, so a retry
-    would see it as unchanged and skip the failed file forever."""
-    failed = {Path(f).parts[0] for f in failed_files}
-    return set(changed_datasets) - failed
-
-
 class Neo4jLoader:
     def __init__(self, uri, username, password, output_dir, archive_dir,
-                 import_batch_size: int = 50000, import_dir: str = None,
-                 database: str = None):
+                 import_batch_size: int = 50000, import_dir: str = None):
         self.driver = GraphDatabase.driver(uri, auth=(username, password))
-        # None = the server's default database.
-        self.database = database or None
         self.output_dir = Path(output_dir)
         self.archive_dir = Path(archive_dir)
         self.import_batch_size = import_batch_size
-        # Absolute prefix for file:/// URLs; needed for non-Docker Neo4j, None for Docker.
+        # Optional: absolute path prefix injected into file:/// URLs.
+        # Use when Neo4j's import dir is NOT configured to the output dir
+        # (e.g. non-Docker Neo4j). Leave None for Docker (where /import is mounted).
         self.import_dir = import_dir.rstrip('/') if import_dir else None
         
         self.version_manager = VersionManager(
@@ -60,7 +50,7 @@ class Neo4jLoader:
     def verify_connection(self):
         """Verify Neo4j connection"""
         try:
-            with self.driver.session(database=self.database) as session:
+            with self.driver.session() as session:
                 session.run("RETURN 1").consume()
             logger.info("✅ Neo4j connection verified")
             return True
@@ -71,12 +61,16 @@ class Neo4jLoader:
     # ===== SURGICAL DELETE =====
 
     def extract_rel_type_from_cypher(self, cypher_file: Path) -> tuple:
-        """Extract (rel_type, source_label, target_label) from an edge cypher file."""
+        """Extract (rel_type, source_label, target_label) from an edge cypher file.
+        Example: MATCH (source:protein {id:...}) MATCH (target:pathway {id:...}) MERGE (source)-[r:enables]->(target)
+        Returns (enables, protein, pathway) — all three needed for precise surgical delete.
+        """
         try:
             content = cypher_file.read_text()
             rel_match = re.search(r'\[(?:\w+)?:([\w]+)\]', content)
             rel_type = rel_match.group(1) if rel_match else None
 
+            # Extract all MATCH (alias:label {id:...}) patterns — first is source, second is target
             label_matches = re.findall(r'MATCH\s*\(\w+:([\w]+)\s*\{', content)
             source_label = label_matches[0] if len(label_matches) > 0 else None
             target_label = label_matches[1] if len(label_matches) > 1 else None
@@ -92,7 +86,7 @@ class Neo4jLoader:
         logger.info("Starting surgical delete...")
         logger.info("="*60)
 
-        with self.driver.session(database=self.database) as session:
+        with self.driver.session() as session:
             for dataset in changed_datasets:
                 source = self.get_dataset_source_name(dataset)
 
@@ -137,14 +131,17 @@ class Neo4jLoader:
         logger.info("✅ Surgical delete complete!")
 
     def delete_changed_files(self, changed_files: list):
-        """Per-file surgical delete: edge files by rel type, node files by source."""
+        """Per-file surgical delete.
+        - Edge files: delete only the specific relationship type (not all edges in folder)
+        - Node files: delete all nodes for that source (folder-level, once per source)
+        """
         logger.info("="*60)
         logger.info("Starting surgical delete (per-file)...")
         logger.info("="*60)
 
-        deleted_node_sources = set()
+        deleted_node_sources = set()  # avoid deleting the same source nodes twice
 
-        with self.driver.session(database=self.database) as session:
+        with self.driver.session() as session:
             for file_path in changed_files:
                 path = Path(file_path)
                 file_name = path.name
@@ -200,6 +197,7 @@ class Neo4jLoader:
                         """, rel_type=rel_type, source=source, batch_size=self.import_batch_size).consume()
                         logger.info(f"  ✅ [{label}]: Deleted {count:,} edges")
                     else:
+                        # fallback: delete all edges for this source
                         logger.warning(f"  Could not extract rel type from {file_path}, falling back to full source delete")
                         session.run("""
                             CALL apoc.periodic.iterate(
@@ -238,7 +236,7 @@ class Neo4jLoader:
         fallback_source = dataset_folder.upper()
 
         try:
-            with self.driver.session(database=self.database) as session:
+            with self.driver.session() as session:
                 result = session.run(
                     """
                     MATCH (dm:DatasetMapping {folder: $folder, db_type: "neo4j"})
@@ -276,16 +274,22 @@ class Neo4jLoader:
             with open(cypher_file, 'r') as f:
                 content = f.read()
 
-            # Backward compat: strip embedded absolute host path down to relative.
+            # BACKWARD COMPAT: old-style cypher files embed the absolute host path
+            # (file:////absolute/path/to/output/subdir/file.csv). Strip it down to a
+            # relative path so the same logic below applies to both old and new files.
             old_prefix = f'file:///{str(self.output_dir)}/'
             if old_prefix in content:
                 content = content.replace(old_prefix, 'file:///')
 
-            # Non-Docker Neo4j: prepend absolute import dir so Neo4j can resolve the file.
+            # INJECT IMPORT DIR: for non-Docker Neo4j where the import dir is not
+            # configured to the output dir, prepend the absolute path so Neo4j can
+            # resolve the file. Leave as-is for Docker (file:///relative → /import/relative).
             if self.import_dir:
                 content = content.replace('file:///', f'file:///{self.import_dir}/')
 
-            # Override baked-in batchSize; cap at 5000 for >1GB CSV to avoid Java heap OOM.
+            # BOOST BATCH SIZE: dynamically replace whatever small batchSize was baked
+            # into the .cypher file with the configured import_batch_size.
+            # For large files (>1GB CSV), cap at 5000 to avoid Java heap OOM.
             csv_file = cypher_file.with_suffix('.csv')
             if csv_file.exists() and csv_file.stat().st_size > 1_000_000_000:
                 effective_batch_size = 5000
@@ -298,7 +302,10 @@ class Neo4jLoader:
                 content
             )
 
-            # Edges are deleted before reload, so use CREATE not MERGE (avoids OOM on huge files).
+            # USE CREATE INSTEAD OF MERGE FOR EDGE FILES
+            # Edges are always surgically deleted before reloading, so MERGE's
+            # expensive existence check is unnecessary and causes Java heap OOM
+            # on large files (e.g. gtex eqtl: 67M rows). CREATE is correct here.
             if cypher_file.name.startswith("edges_"):
                 content = re.sub(r'\bMERGE\s*\((\w+)\)-\[', r'CREATE (\1)-[', content)
 
@@ -314,7 +321,7 @@ class Neo4jLoader:
             if current_query:
                 queries.append('\n'.join(current_query))
 
-            with self.driver.session(database=self.database) as session:
+            with self.driver.session() as session:
                 for query in queries:
                     query = query.strip()
                     if not query:
@@ -338,7 +345,9 @@ class Neo4jLoader:
             return False
 
     def load_single_file(self, relative_file_path: str) -> bool:
-        """Load a single CSV file via its corresponding .cypher file."""
+        """Load a single CSV file via its corresponding .cypher file.
+        relative_file_path is like 'reactome/edges_ppi.csv'
+        """
         path = Path(relative_file_path)
         cypher_file = self.output_dir / path.with_suffix(".cypher")
 
@@ -359,13 +368,16 @@ class Neo4jLoader:
 
         logger.info(f"  Loading [{folder_name}]...")
 
+        # Find all cypher files
         cypher_files = self.find_cypher_files(folder_path)
-
+        
+        # Load nodes first
         for node_file in cypher_files['nodes']:
             relative = node_file.relative_to(self.output_dir)
             logger.info(f"    Loading nodes: {relative}")
             self.execute_cypher_file(node_file)
-
+        
+        # Then load edges
         for edge_file in cypher_files['edges']:
             relative = edge_file.relative_to(self.output_dir)
             logger.info(f"    Loading edges: {relative}")
@@ -382,7 +394,8 @@ class Neo4jLoader:
         
         logger.info(f"  Adding metadata to [{folder_name}]...")
         
-        with self.driver.session(database=self.database) as session:
+        with self.driver.session() as session:
+            # Get source name from DatasetMapping
             mapping_result = session.run("""
                 MATCH (dm:DatasetMapping {folder: $folder, db_type: "neo4j"})
                 RETURN dm.source as source
@@ -394,7 +407,8 @@ class Neo4jLoader:
             
             source = mapping_result["source"]
             logger.info(f"    Using source: [{source}]")
-
+            
+            # Update nodes in batches
             session.run("""
                 CALL apoc.periodic.iterate(
                     "MATCH (n) 
@@ -418,6 +432,7 @@ class Neo4jLoader:
                 dataset_version=dataset_version, timestamp=timestamp, 
                 build_id=build_id, batch_size=self.import_batch_size).consume()
 
+            # Count results by label (preserve original reporting)
             node_stats = session.run("""
                 MATCH (n)
                 WHERE n.source = $source
@@ -436,7 +451,8 @@ class Neo4jLoader:
 
             if total_nodes == 0:
                 logger.info(f"    ⚠️  No nodes found")
-
+            
+            # Update edges in batches
             session.run("""
                 CALL apoc.periodic.iterate(
                     "MATCH ()-[r]->()
@@ -458,6 +474,7 @@ class Neo4jLoader:
                 dataset_version=dataset_version, timestamp=timestamp,
                 build_id=build_id, batch_size=self.import_batch_size).consume()
 
+            # Count results by type (preserve original reporting)
             edge_stats = session.run("""
                 MATCH ()-[r]->()
                 WHERE r.source = $source
@@ -477,7 +494,15 @@ class Neo4jLoader:
     # ===== MAIN WORKFLOW =====
 
     def load_all(self, build_id: str):
-        """Complete load workflow: version check, archive, surgical delete, load, finalize, stamp metadata."""
+        """
+        Main method - complete workflow:
+        1. Check versions (per-file hash comparison)
+        2. Archive changed datasets (folder-level)
+        3. Surgical delete per changed file (edge-type-level for edges, folder-level for nodes)
+        4. Load only changed files via .cypher
+        5. Finalize version metadata in Neo4j
+        6. Stamp metadata on loaded nodes/edges
+        """
         logger.info("="*60)
         logger.info("STARTING NEO4J LOAD WORKFLOW")
         logger.info("="*60)
@@ -489,6 +514,7 @@ class Neo4jLoader:
         result = self.version_manager.check_and_version(self.output_dir)
 
         if result[0] is None:
+            # No changes detected
             logger.info("\n✅ No changes detected - nothing to load!")
             return True
 
@@ -498,16 +524,19 @@ class Neo4jLoader:
         logger.info(f"📦 Changed datasets: {len(changed_datasets)}")
         logger.info(f"📦 Changed files: {len(changed_files)}")
 
+        # Step 2: Archive changed datasets (folder-level)
         logger.info("\nSTEP 2: Archiving changed datasets...")
         for dataset in changed_datasets:
             version = new_dataset_versions[dataset]
             logger.info(f"  Archiving [{dataset}] to {version}...")
             self.version_manager.archive_dataset(self.output_dir, dataset, version)
 
+        # Step 3: Per-file surgical delete
         if changed_files:
             logger.info("\nSTEP 3: Surgical delete (per-file)...")
             self.delete_changed_files(changed_files)
 
+        # Step 4: Generate timestamp for this load
         timestamp = datetime.utcnow().isoformat() + 'Z'
 
         logger.info("\nSTEP 4: Loading changed files from .cypher files...")
@@ -516,7 +545,8 @@ class Neo4jLoader:
         # Nodes must load before edges — edges use MATCH on nodes that must already exist
         ordered_files = sorted(changed_files, key=lambda p: (0 if Path(p).name.startswith("nodes_") else 1))
 
-        failed_files = {}
+        failed_files = {}   # file_path -> error (populated by load_single_file logging)
+        loaded_datasets = set()
         dataset_time = {}   # dataset (top-level folder, e.g. species name in multi-species mode) -> seconds
 
         for file_path in ordered_files:
@@ -527,33 +557,39 @@ class Neo4jLoader:
 
             if not success:
                 failed_files[file_path] = "see error above"
+            else:
+                loaded_datasets.add(dataset)
 
-        failed_datasets = set(changed_datasets) - fully_loaded(changed_datasets, failed_files)
-        ok_datasets = fully_loaded(changed_datasets, failed_files)
+        # Datasets where EVERY file failed — skip steps 5 & 6 for these
+        failed_datasets = set()
+        for file_path in failed_files:
+            dataset = Path(file_path).parts[0]
+            if dataset not in loaded_datasets:
+                failed_datasets.add(dataset)
 
-        # Only finalize for loaded datasets; storing hashes with nothing loaded poisons change detection and blocks retry.
-        if ok_datasets:
-            logger.info("\nSTEP 5: Finalizing version metadata...")
-            self.version_manager.finalize_version(
-                self.output_dir,
-                new_atomspace_version,
-                new_dataset_versions,
-                list(ok_datasets),
-                build_id
+        # Datasets that had at least one file succeed
+        ok_datasets = set(changed_datasets) - failed_datasets
+
+        # Step 5: Finalize version (store hashes, create metadata nodes)
+        logger.info("\nSTEP 5: Finalizing version metadata...")
+        self.version_manager.finalize_version(
+            self.output_dir,
+            new_atomspace_version,
+            new_dataset_versions,
+            list(ok_datasets),
+            build_id
+        )
+
+        # Step 6: Add metadata to successfully loaded datasets only
+        logger.info("\nSTEP 6: Adding metadata...")
+        for dataset in ok_datasets:
+            self.add_metadata_to_dataset(
+                folder_name=dataset,
+                atomspace_version=new_atomspace_version,
+                dataset_version=new_dataset_versions[dataset],
+                timestamp=timestamp,
+                build_id=build_id
             )
-
-            logger.info("\nSTEP 6: Adding metadata...")
-            for dataset in ok_datasets:
-                self.add_metadata_to_dataset(
-                    folder_name=dataset,
-                    atomspace_version=new_atomspace_version,
-                    dataset_version=new_dataset_versions[dataset],
-                    timestamp=timestamp,
-                    build_id=build_id
-                )
-        else:
-            logger.info("\nSTEP 5-6: Skipped — no datasets loaded successfully. "
-                        "Version NOT bumped and hashes NOT stored, so a retry re-attempts.")
 
         overall_elapsed = time.time() - overall_start
         logger.info("\n" + "="*60)
@@ -623,9 +659,6 @@ def main():
                         help="Neo4j username (env: NEO4J_USERNAME, default: neo4j)")
     parser.add_argument("--password",
                         help="Neo4j password (env: NEO4J_PASSWORD)")
-    parser.add_argument("--database",
-                        help="Neo4j database to load into (env: NEO4J_DATABASE, "
-                             "default: the server's default database)")
     parser.add_argument("--build-id",
                         default=f"build-{datetime.utcnow().strftime('%Y%m%d-%H%M%S')}",
                         help="Build ID")
@@ -641,12 +674,10 @@ def main():
                              "configured to the output dir. Omit when running via Docker.")
     args = parser.parse_args()
 
-    # Precedence: CLI flags, then the env file, then the process environment (how
-    # the console passes the password: a command line is visible to every process
-    # and ends up in logs, an environment variable doesn't).
-    env = dict(os.environ)
+    # Merge env-file values: CLI flags take precedence over env-file
+    env = {}
     if args.env_file:
-        env.update(_load_env_file(args.env_file))
+        env = _load_env_file(args.env_file)
         logger.info(f"Loaded config from {args.env_file}")
 
     def resolve(cli_val, env_key, flag, default=None, required=False):
@@ -665,7 +696,6 @@ def main():
     uri         = resolve(args.uri,                 "NEO4J_URI",                "--uri",                required=True)
     username    = resolve(args.username,            "NEO4J_USERNAME",           "--username",           default="neo4j")
     password    = resolve(args.password,            "NEO4J_PASSWORD",           "--password",           required=True)
-    database    = resolve(args.database,            "NEO4J_DATABASE",           "--database")
     batch_size  = int(resolve(args.import_batch_size, "NEO4J_IMPORT_BATCH_SIZE", "--import-batch-size", default=50000))
 
     loader = Neo4jLoader(
@@ -676,7 +706,6 @@ def main():
         archive_dir,
         import_batch_size=batch_size,
         import_dir=args.import_dir,
-        database=database,
     )
 
     try:

@@ -5,7 +5,7 @@ gencode_gene:
     module: biocypher_metta.adapters.gencode_gene_adapter
     cls: GencodeGeneAdapter
     args:
-      filepath: gencode/gencode.v50.annotation.gtf.gz  
+      filepath: gencode/gencode.v49.annotation.gtf.gz  
       label: gene
       taxon_id: 9606      # multi-species version needs this
   outdir: gencode/gene
@@ -17,7 +17,7 @@ gencode_transcripts:
     module: biocypher_metta.adapters.gencode_transcript_adapter
     cls: GencodeTranscriptAdapter
     args:
-      filepath: gencode/gencode.v50.annotation.gtf.gz  
+      filepath: gencode/gencode.v49.annotation.gtf.gz  
       type: transcript
       label: transcript
       taxon_id: 9606      # multi-species version needs this
@@ -30,7 +30,7 @@ gencode_transcribes_to:
     module: biocypher_metta.adapters.gencode_transcript_adapter
     cls: GencodeTranscriptAdapter
     args:
-      filepath: gencode/gencode.v50.annotation.gtf.gz  
+      filepath: gencode/gencode.v49.annotation.gtf.gz  
       type: transcribes to
       label: transcribes_to
       taxon_id: 9606      # multi-species version needs this
@@ -43,7 +43,7 @@ gencode_exon:
     module: biocypher_metta.adapters.gencode_exon_adapter
     cls: GencodeExonAdapter
     args:
-      filepath: gencode/gencode.v50.annotation.gtf.gz  
+      filepath: gencode/gencode.v49.annotation.gtf.gz  
       target_type: exon   # it could be anything here
       label: exon
       taxon_id: 9606      # multi-species version needs this
@@ -56,7 +56,7 @@ gencode_exon_part_of_transcript: # replaces transcript_includes_exon
     module: biocypher_metta.adapters.gencode_exon_adapter
     cls: GencodeExonAdapter
     args:
-      filepath: gencode/gencode.v50.annotation.gtf.gz  
+      filepath: gencode/gencode.v49.annotation.gtf.gz  
       label: part_of_transcript
       target_type: transcript
       taxon_id: 9606      
@@ -69,7 +69,7 @@ gencode_exon_part_of_gene:
     module: biocypher_metta.adapters.gencode_exon_adapter
     cls: GencodeExonAdapter
     args:
-      filepath: gencode/gencode.v50.annotation.gtf.gz  
+      filepath: gencode/gencode.v49.annotation.gtf.gz  
       label: part_of_gene
       target_type: gene
       taxon_id: 9606      
@@ -634,7 +634,7 @@ string_ppi:
     module: biocypher_metta.adapters.string_ppi_adapter
     cls: StringPPIAdapter
     args:
-      filepath: string/9606.protein.links.v12.5.txt.gz
+      filepath: string/9606.protein.links.v12.0.txt.gz
       label: interacts_with
       taxon_id: 9606
   outdir: string
@@ -957,7 +957,7 @@ rna_central_non_coding_rna_cellular_component:
 #       filepath: dgv/GRCh38_hg38_variants_2025-12-01.txt 
 #       label: structural_variant
 #       feature_files:
-#         - path: gencode/gencode.v50.annotation.gtf.gz  
+#         - path: gencode/gencode.v49.annotation.gtf.gz  
 #           label: gene
 #           type: gtf
 #   outdir: dgv
@@ -1063,7 +1063,7 @@ epd_promoter_regulates_gene:
 #       filepath: dbvar/GRCh38.variant_call.all.vcf.gz
 #       label: structural_variant
 #       feature_files:
-#         - path: gencode/gencode.v50.annotation.gtf.gz  
+#         - path: gencode/gencode.v49.annotation.gtf.gz  
 #           label: gene
 #           type: gtf
 #   outdir: dbvar
@@ -1137,7 +1137,7 @@ dbsuper_super_enhancer:
     module: biocypher_metta.adapters.hsa.dbsuper_adapter
     cls: DBSuperAdapter
     args:
-      filepath: dbsuper/dbSUPER_SuperEnhancers_hg38.tsv.gz
+      filepath: dbsuper/dbSUPER_SuperEnhancers_hg19.tsv.gz
       dbsuper_tissues_map: ./aux_files/hsa/dbsuper_tissues_map.pkl
       label: super_enhancer      
       taxon_id: 9606
@@ -1150,7 +1150,7 @@ dbsuper_super_enhancer_regulates_gene:
     module: biocypher_metta.adapters.hsa.dbsuper_adapter
     cls: DBSuperAdapter
     args:
-      filepath: dbsuper/dbSUPER_SuperEnhancers_hg38.tsv.gz
+      filepath: dbsuper/dbSUPER_SuperEnhancers_hg19.tsv.gz
       dbsuper_tissues_map: ./aux_files/hsa/dbsuper_tissues_map.pkl
       type: super enhancer to gene association
       label: super_enhancer_gene
@@ -1171,21 +1171,16 @@ dbsnp_snps:
   nodes: True
   edges: False
 
-# EnhancerAtlas 2.0, lifted offline to GRCh38/dm6 by scripts/lift_enhancer_atlas.py into
-# enhancer_atlas/ (the raw download is in enhancer_atlas/non_lifted/).
 enhancer_atlas_enhancer:
   adapter:
     module: biocypher_metta.adapters.enhancer_atlas_adapter
     cls: EnhancerAtlasAdapter
     args:
-      enhancer_dirpath: enhancer_atlas/bed
-      enhancer_gene_dirpath: enhancer_atlas/enhancer_gene
-      ep_only_nodes_filepath: enhancer_atlas/ep_only_nodes.bed
+      enhancer_filepath: enhancer_atlas/hs.bed.gz
+      enhancer_gene_filepath: enhancer_atlas/enhancer_gene
       tissue_to_ontology_filepath: ./aux_files/hsa/enhancer_atlas_tissues_to_ontology.pkl
-      taxon_id: 9606
-      assembly: GRCh38
       label: enhancer
-      tissue_in_id: true
+      taxon_id: 9606  
   outdir: enhancer_atlas
   nodes: True
   edges: False
@@ -1195,82 +1190,12 @@ enhancer_atlas_enhancer_regulates:
     module: biocypher_metta.adapters.enhancer_atlas_adapter
     cls: EnhancerAtlasAdapter
     args:
-      enhancer_dirpath: enhancer_atlas/bed
-      enhancer_gene_dirpath: enhancer_atlas/enhancer_gene
-      ep_only_nodes_filepath: enhancer_atlas/ep_only_nodes.bed
+      enhancer_filepath: enhancer_atlas/hs.bed.gz
+      enhancer_gene_filepath: enhancer_atlas/enhancer_gene
       tissue_to_ontology_filepath: ./aux_files/hsa/enhancer_atlas_tissues_to_ontology.pkl
-      taxon_id: 9606
-      assembly: GRCh38
+      type: enhancer to gene association
       label: enhancer_gene
-      tissue_in_id: true
-  outdir: enhancer_atlas
-  nodes: False
-  edges: True
-
-enhancer_atlas_enhancer_anatomy:
-  adapter:
-    module: biocypher_metta.adapters.enhancer_atlas_adapter
-    cls: EnhancerAtlasAdapter
-    args:
-      enhancer_dirpath: enhancer_atlas/bed
-      enhancer_gene_dirpath: enhancer_atlas/enhancer_gene
-      ep_only_nodes_filepath: enhancer_atlas/ep_only_nodes.bed
-      tissue_to_ontology_filepath: ./aux_files/hsa/enhancer_atlas_tissues_to_ontology.pkl
-      taxon_id: 9606
-      assembly: GRCh38
-      label: enhancer_anatomy
-      tissue_in_id: true
-  outdir: enhancer_atlas
-  nodes: False
-  edges: True
-
-enhancer_atlas_enhancer_cell_type:
-  adapter:
-    module: biocypher_metta.adapters.enhancer_atlas_adapter
-    cls: EnhancerAtlasAdapter
-    args:
-      enhancer_dirpath: enhancer_atlas/bed
-      enhancer_gene_dirpath: enhancer_atlas/enhancer_gene
-      ep_only_nodes_filepath: enhancer_atlas/ep_only_nodes.bed
-      tissue_to_ontology_filepath: ./aux_files/hsa/enhancer_atlas_tissues_to_ontology.pkl
-      taxon_id: 9606
-      assembly: GRCh38
-      label: enhancer_cell_type
-      tissue_in_id: true
-  outdir: enhancer_atlas
-  nodes: False
-  edges: True
-
-enhancer_atlas_enhancer_cell_line:
-  adapter:
-    module: biocypher_metta.adapters.enhancer_atlas_adapter
-    cls: EnhancerAtlasAdapter
-    args:
-      enhancer_dirpath: enhancer_atlas/bed
-      enhancer_gene_dirpath: enhancer_atlas/enhancer_gene
-      ep_only_nodes_filepath: enhancer_atlas/ep_only_nodes.bed
-      tissue_to_ontology_filepath: ./aux_files/hsa/enhancer_atlas_tissues_to_ontology.pkl
-      taxon_id: 9606
-      assembly: GRCh38
-      label: enhancer_cell_line
-      tissue_in_id: true
-  outdir: enhancer_atlas
-  nodes: False
-  edges: True
-
-enhancer_atlas_enhancer_tissue:
-  adapter:
-    module: biocypher_metta.adapters.enhancer_atlas_adapter
-    cls: EnhancerAtlasAdapter
-    args:
-      enhancer_dirpath: enhancer_atlas/bed
-      enhancer_gene_dirpath: enhancer_atlas/enhancer_gene
-      ep_only_nodes_filepath: enhancer_atlas/ep_only_nodes.bed
-      tissue_to_ontology_filepath: ./aux_files/hsa/enhancer_atlas_tissues_to_ontology.pkl
-      taxon_id: 9606
-      assembly: GRCh38
-      label: enhancer_tissue
-      tissue_in_id: true
+      taxon_id: 9606  
   outdir: enhancer_atlas
   nodes: False
   edges: True
@@ -1417,7 +1342,7 @@ cl_cell_type_part_of_tissue:
 
 motif_diff_tf_snp:
   adapter:
-    module: biocypher_metta.adapters.hsa.motif_diff_adapter
+    module: biocypher_metta.adapters.motif_diff_adapter
     cls: MotifDiffAdapter
     args:
       filepath: motif_diff/_mono_probNorm_average.diff
@@ -2161,7 +2086,7 @@ string_coexpression:
     module: biocypher_metta.adapters.string_coexpression_adapter
     cls: StringCoexpressionAdapter
     args:
-      filepath: string/9606.protein.links.detailed.v12.5.txt.gz
+      filepath: string/9606.protein.links.detailed.v12.0.txt.gz
       label: protein_coexpressed_with
       coexpression_threshold: 400
       taxon_id: 9606

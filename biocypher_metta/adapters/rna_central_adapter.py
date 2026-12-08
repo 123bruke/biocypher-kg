@@ -17,29 +17,13 @@ from biocypher_metta.processors import GOSubontologyProcessor
 
 
 # Fly data:
-# https://ftp.ebi.ac.uk/pub/databases/RNAcentral/current_release/genome_coordinates/bed/drosophila_melanogaster.BDGP6.54.bed.gz
+# https://ftp.ebi.ac.uk/pub/databases/RNAcentral/current_release/genome_coordinates/bed/drosophila_melanogaster.BDGP6.46.bed.gz
 # http://ftp.ebi.ac.uk/pub/databases/RNAcentral/current_release/go_annotations/rnacentral_rfam_annotations.tsv.gz                   #  <---:::  FOR ALL SPECIES
 
 # ID mappings:
 # https://ftp.ebi.ac.uk/pub/databases/RNAcentral/current_release/id_mapping/database_mappings/
 
 class RNACentralAdapter(Adapter):
-    # Coordinate convention of the source file(s); see README 'Genomic coordinates'.
-    # Stored KG position = source position + offset.
-    COORDINATES = {
-        'source_convention': '0-based half-open',
-        'source_assembly': {
-            9606: 'GRCh38',
-            10090: 'GRCm39',
-            7227: 'BDGP6.54',
-            6239: 'WBcel235',
-            10116: 'GRCr8',
-        },
-        'start_offset': 1,
-        'end_offset': 0,
-        'note': 'RNAcentral genome_coordinates BED',
-    }
-
     INDEX = {'chr': 0, 'coord_start': 1, 'coord_end': 2, 'id': 3, 'rna_type': 13}
 
     def __init__(self, filepath, rfam_filepath, write_properties, add_provenance, taxon_id,
@@ -56,7 +40,7 @@ class RNACentralAdapter(Adapter):
         self.write_properties = write_properties
         self.add_provenance = add_provenance
         self.source = 'RNAcentral'
-        self.version = '28'
+        self.version = '24'
         self.source_url = 'https://rnacentral.org/downloads'
         self.taxon_id = taxon_id
 

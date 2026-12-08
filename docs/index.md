@@ -37,8 +37,8 @@ Welcome to the BioCypher-KG documentation. This index maps every document to its
 
 | Document | Purpose |
 |---|---|
-| [deployment.md](operations/deployment.md) | The single deployment guide: Neo4j, MORK, kg-service, MeTTa consumers, external services, ports, known issues |
-| [configuration.md](operations/configuration.md) | Pipeline config files, env vars, CLI flags |
+| [deployment.md](operations/deployment.md) | Docker deployment of Neo4j, MORK, and kg-service |
+| [configuration.md](operations/configuration.md) | All config files, env vars, CLI flags — complete reference |
 | [monitoring.md](operations/monitoring.md) | Dataset staleness, SonarQube, cache refresh, health checks |
 | [troubleshooting.md](operations/troubleshooting.md) | Common failures and resolutions |
 
@@ -58,9 +58,6 @@ Welcome to the BioCypher-KG documentation. This index maps every document to its
 | [ontology.md](knowledge-graph/ontology.md) | 16 integrated ontologies, CURIE prefixes, fetch behavior |
 | [ingestion-pipeline.md](knowledge-graph/ingestion-pipeline.md) | Download → adapt → write flow, provenance chain |
 | [graph-construction.md](knowledge-graph/graph-construction.md) | BioCypher integration, schema merging, ID conventions |
-| [enhancer-atlas.md](knowledge-graph/enhancer-atlas.md) | EnhancerAtlas 2.0: offline lift to GRCh38/dm6, model, results, decisions and open questions |
-| [enhancer-atlas-liftover.md](knowledge-graph/enhancer-atlas-liftover.md) | Step by step: offline liftover of EnhancerAtlas to GRCh38/dm6, expected counts, validation |
-| [genomic-coordinates.md](knowledge-graph/genomic-coordinates.md) | The `COORDINATES` constant each adapter declares, and empirical verification of undocumented source conventions (PEREGRINE) |
 | [writers.md](knowledge-graph/writers.md) | All 7 output formats — Neo4j CSV, MeTTa, Prolog, Parquet, KGX, NetworkX |
 
 ## Reference
@@ -78,7 +75,7 @@ These files exist in the repository and should be linked to, not restated:
 
 | File | Content |
 |---|---|
-| [README.md](../README.md) | Overview, quick start, make commands, links into these docs |
+| [README.md](../README.md) | Quickstart, make commands, Neo4j deployment |
 | [CONTRIBUTING.md](../CONTRIBUTING.md) | Adapter development guide, PR workflow |
 | [docs/knowledge-graph/dataset-versioning.md](knowledge-graph/dataset-versioning.md) | Complete versioning specification (moved from doc/) |
 | [docs/knowledge-graph/sample-generation.md](knowledge-graph/sample-generation.md) | Ego-network closure sample generation algorithm and methodology, per species (moved from doc/) |

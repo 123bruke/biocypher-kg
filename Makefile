@@ -200,13 +200,10 @@ run-interactive: check-uv
 		$$INPUT_DIR_FLAG && \
 	echo "✅ Knowledge graph creation completed! Check $$OUTPUT_DIR for results."
 
-# --include-adapters flags from INCLUDE_ADAPTERS (names or prefix*), quoted so the shell doesn't glob them
-INCLUDE_ADAPTERS_ARGS = $(foreach a,$(INCLUDE_ADAPTERS),--include-adapters '$(a)')
-
 run-direct: check-uv
 	@if [ -z "$(OUTPUT_DIR)" ] || [ -z "$(ADAPTERS_CONFIG)" ] || [ -z "$(SCHEMA_CONFIG)" ]; then \
 		echo "❌ Error: Missing required parameters"; \
-		echo "Usage: make run-direct OUTPUT_DIR=... ADAPTERS_CONFIG=... SCHEMA_CONFIG=... [DBSNP_CACHE_ROOT=...] [DBSNP_VARIANT=common|full] [WRITER_TYPE=...] [WRITE_PROPERTIES=...] [ADD_PROVENANCE=...] [INCLUDE_TAXON_ID=...] [SKIP_PREFLIGHT=yes] [MAX_WORKERS=N] [INCLUDE_ADAPTERS='a b prefix*'] [INPUT_DIR=...]"; \
+		echo "Usage: make run-direct OUTPUT_DIR=... ADAPTERS_CONFIG=... SCHEMA_CONFIG=... [DBSNP_CACHE_ROOT=...] [DBSNP_VARIANT=common|full] [WRITER_TYPE=...] [WRITE_PROPERTIES=...] [ADD_PROVENANCE=...] [MAX_WORKERS=N]"; \
 		echo ""; \
 		echo "Or use 'make run' for interactive mode"; \
 		exit 1; \
@@ -239,7 +236,6 @@ run-direct: check-uv
 		$$INCLUDE_TAXON_ID_FLAG \
 		$(if $(filter yes true,$(SKIP_PREFLIGHT)),--skip-preflight,) \
 		$(if $(MAX_WORKERS),--max-workers $(MAX_WORKERS),) \
-		$(INCLUDE_ADAPTERS_ARGS) \
 		$(if $(INPUT_DIR),--input-dir $(INPUT_DIR),)
 
 # Run with sample configuration and data (with optional writer type)
@@ -278,8 +274,7 @@ run-sample: check-uv
 		$$ADD_PROVENANCE_FLAG \
 		$$INCLUDE_TAXON_ID_FLAG \
 		$(if $(filter yes true,$(SKIP_PREFLIGHT)),--skip-preflight,) \
-		$(if $(MAX_WORKERS),--max-workers $(MAX_WORKERS),) \
-		$(INCLUDE_ADAPTERS_ARGS)
+		$(if $(MAX_WORKERS),--max-workers $(MAX_WORKERS),)
 	@echo "✅ Sample run completed! Check the ./output directory for results."
 # Validate file paths in an adapters config without running any adapters
 check-paths: check-uv
@@ -290,9 +285,15 @@ check-paths: check-uv
 		exit 1; \
 	fi
 	@export PATH="$$HOME/.local/bin:$$PATH"; \
+	INCLUDE_ADAPTERS_FLAG=""; \
+	if [ -n "$(INCLUDE_ADAPTERS)" ]; then \
+		for adapter in $(INCLUDE_ADAPTERS); do \
+			INCLUDE_ADAPTERS_FLAG="$$INCLUDE_ADAPTERS_FLAG --include-adapters $$adapter"; \
+		done; \
+	fi; \
 	uv run python create_knowledge_graph.py \
 		--adapters-config $(ADAPTERS_CONFIG) \
-		$(INCLUDE_ADAPTERS_ARGS) \
+		$$INCLUDE_ADAPTERS_FLAG \
 		$(if $(INPUT_DIR),--input-dir $(INPUT_DIR),) \
 		--check-only
 
@@ -332,23 +333,16 @@ neo4j-logs: ## Stream Neo4j container logs
 neo4j-status: ## Show Neo4j container status
 	docker compose -p $(NEO4J_PROJECT_NAME) --env-file $(NEO4J_ENV_FILE) -f docker/docker-compose.neo4j.yml ps
 
-# Where docker/docker-compose.neo4j.yml mounts the output dir inside the container.
-# Its import root is "/" (so the Console can load builds from any directory), so the
-# cypher files' relative file:/// URLs need this prefix.
-NEO4J_CONTAINER_IMPORT ?= /import
-
 neo4j-load: check-uv ## Load data with version tracking (incremental — only reloads changed datasets)
 	@export PATH="$$HOME/.local/bin:$$PATH"; \
 	uv run python kg-service/neo4j_loader.py \
-		--env-file $(NEO4J_ENV_FILE) \
-		--import-dir $(NEO4J_CONTAINER_IMPORT)
+		--env-file $(NEO4J_ENV_FILE)
 
 neo4j-load-direct: check-uv ## Load ALL data directly, skipping version check
 	@set -a; . $(NEO4J_ENV_FILE); set +a; \
 	export PATH="$$HOME/.local/bin:$$PATH"; \
 	uv run python scripts/neo4j_loader.py \
-		--env-file $(NEO4J_ENV_FILE) \
-		--csv-base-path "$${CSV_BASE_PATH:-$(NEO4J_CONTAINER_IMPORT)}"
+		--env-file $(NEO4J_ENV_FILE)
 
 # ─── Data download ───────────────────────────────────────────────────────────
 
