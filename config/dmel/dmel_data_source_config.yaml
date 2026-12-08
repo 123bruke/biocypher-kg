@@ -211,3 +211,16 @@ fca2:  # FlyCellAtlas2 -- not download-managed (static snapshot, see review_2026
     fca2_fbgn_mir_gene: {pattern: "fca2/fca2_fbgn_mir_gene_output.tsv.gz", stable_name: "fca2/fca2_fbgn_mir_gene_output.tsv.gz"}
     fca2_fbgn_mir_transcript: {pattern: "fca2/fca2_fbgn_mir_transcript_output.tsv.gz", stable_name: "fca2/fca2_fbgn_mir_transcript_output.tsv.gz"}
     fca2_fbgn_transcript_gene: {pattern: "fca2/fca2_fbgn_transcriptGene_output.tsv.gz", stable_name: "fca2/fca2_fbgn_transcriptGene_output.tsv.gz"}
+
+# Activity-By-Contact (ABC) -- generated offline (not download-managed):
+#   model: Broad Institute ABC (commit 92ac503 + abc_dmel.patch)
+#   inputs: Kc167 DNase-seq (SRA SRR099153 / SRP005657), Kc167 Hi-C (GEO GSE80701,
+#           dm6, hic_gamma=1.2405), FlyBase r6.69 TSS/chrom sizes, ENCODE Blacklist v2
+abc:
+  name: Activity-By-Contact (ABC)
+  description: Enhancer-gene predictions for D. melanogaster (Kc167/S2 cells) using the ABC model
+  source_url: https://github.com/broadinstitute/ABC-Enhancer-Gene-Prediction
+  version: {strategy: static, value: "commit 92ac503 + abc_dmel.patch"}
+  extract: false
+  local_files:
+    abc_dmel_variants: {pattern: "abc/abc_dmel_variants.csv.gz", stable_name: "abc/abc_dmel_variants.csv.gz"}
