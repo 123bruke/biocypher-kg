@@ -5,7 +5,7 @@ from biocypher_metta.adapters.helpers import (
     build_regulatory_region_id,
     build_variant_id,
 )
-from biocypher_metta.adapters.epd_adapter import EPDAdapter
+from biocypher_metta.adapters.epd_adapter import EPDAdapter, SUPPORTED_ASSEMBLY
 
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
@@ -206,14 +206,110 @@ def test_non_human_epd_uses_configured_assembly(species, sample_file, assembly, 
         assert "hg38" not in src_id
 
 
-def test_epd_adapter_unsupported_assembly_raises():
-    """Verify that instantiating EPDAdapter with an unsupported assembly raises ValueError during execution."""
+def test_epd_adapter_rejects_unsupported_taxon():
     human_bed = SAMPLES_DIR / "hsa" / "epd" / "Hs_EPDnew.bed.gz"
-    adapter = EPDAdapter(
-        filepath=str(human_bed),
-        label="promoter",
-        assembly="unsupported_assembly_123",
-    )
-    with pytest.raises(ValueError, match="Assembly not supported"):
-        next(adapter.get_nodes())
+    with pytest.raises(ValueError, match="Unsupported taxon_id"):
+        EPDAdapter(
+            filepath=str(human_bed),
+            label="promoter",
+            taxon_id=9999,
+            assembly="GRCh38",
+            hgnc_processor=MockHGNCProcessor(),
+        )
 
+
+def test_epd_adapter_rejects_unsupported_assembly():
+    human_bed = SAMPLES_DIR / "hsa" / "epd" / "Hs_EPDnew.bed.gz"
+    with pytest.raises(ValueError, match="Assembly mismatch"):
+        EPDAdapter(
+            filepath=str(human_bed),
+            label="promoter",
+            taxon_id=9606,
+            assembly="hg19",
+            hgnc_processor=MockHGNCProcessor(),
+        )
+
+
+def test_epd_adapter_rejects_mismatched_species_assembly():
+    mouse_bed = SAMPLES_DIR / "mmu" / "epd" / "Mm_EPDnew.bed.gz"
+    with pytest.raises(ValueError, match="expected 'mm10'"):
+        EPDAdapter(
+            filepath=str(mouse_bed),
+            label="promoter",
+            taxon_id=10090,
+            assembly="dm6",
+            gene_symbol_processor=MockGeneSymbolProcessor(),
+        )
+    fly_bed = SAMPLES_DIR / "dmel" / "epd" / "Dm_EPDnew.bed.gz"
+    with pytest.raises(ValueError, match="expected 'dm6'"):
+        EPDAdapter(
+            filepath=str(fly_bed),
+            label="promoter",
+            taxon_id=7227,
+            assembly="mm10",
+            gene_symbol_processor=MockGeneSymbolProcessor(),
+        )
+
+
+@pytest.mark.parametrize("taxon_id,expected_assembly", [
+    (taxon_id, assembly)
+    for taxon_id, assembly in SUPPORTED_ASSEMBLY.items()
+    if taxon_id != 9606
+])
+def test_non_human_requires_explicit_assembly(taxon_id, expected_assembly):
+    with pytest.raises(ValueError, match="Missing assembly"):
+        EPDAdapter(
+            filepath="unused.bed.gz",
+            label="promoter",
+            taxon_id=taxon_id,
+            gene_symbol_processor=MockGeneSymbolProcessor(),
+        )
+
+
+@pytest.mark.parametrize("taxon_id,assembly", SUPPORTED_ASSEMBLY.items())
+def test_epd_adapter_accepts_only_supported_species_assembly_pairs(taxon_id, assembly):
+    mock_hgnc = MockHGNCProcessor() if taxon_id == 9606 else None
+    mock_gene_symbol = None if taxon_id == 9606 else MockGeneSymbolProcessor()
+    adapter = EPDAdapter(
+        filepath="unused.bed.gz",
+        label="promoter",
+        taxon_id=taxon_id,
+        assembly=assembly,
+        hgnc_processor=mock_hgnc,
+        gene_symbol_processor=mock_gene_symbol,
+    )
+
+    assert adapter.taxon_id == taxon_id
+    assert adapter.assembly == assembly
+    if taxon_id == 9606:
+        assert adapter.hgnc_processor is mock_hgnc
+    else:
+        assert adapter._gene_symbol_processor is mock_gene_symbol
+
+
+@pytest.mark.parametrize("taxon_id,expected_assembly", SUPPORTED_ASSEMBLY.items())
+def test_epd_adapter_rejects_mismatched_assembly_for_every_species(taxon_id, expected_assembly):
+    wrong_assembly = next(
+        assembly for assembly in ALLOWED_ASSEMBLIES if assembly != expected_assembly
+    )
+    with pytest.raises(ValueError, match="Assembly mismatch"):
+        EPDAdapter(
+            filepath="unused.bed.gz",
+            label="promoter",
+            taxon_id=taxon_id,
+            assembly=wrong_assembly,
+            hgnc_processor=MockHGNCProcessor() if taxon_id == 9606 else None,
+            gene_symbol_processor=None if taxon_id == 9606 else MockGeneSymbolProcessor(),
+        )
+
+
+def test_assembly_check_positional_and_keyword():
+    # Positional assembly arg (4th param) must be validated.
+    with pytest.raises(ValueError, match="Assembly not supported"):
+        build_regulatory_region_id("chr1", 1, 2, "hg19")
+    # Keyword assembly arg must be validated.
+    with pytest.raises(ValueError, match="Assembly not supported"):
+        build_regulatory_region_id("chr1", 1, 2, assembly="hg19")
+    # Valid positional/keyword still work.
+    assert build_regulatory_region_id("chr1", 1, 2, "mm10") == "chr1_1_2_mm10"
+    assert build_regulatory_region_id("chr1", 1, 2, assembly="mm10") == "chr1_1_2_mm10"

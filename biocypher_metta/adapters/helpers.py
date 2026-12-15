@@ -62,9 +62,9 @@ def build_variant_id_from_hgvs(hgvs_id, validate=True, assembly='GRCh38'):
             return None
 
         if type == 'sub' or type == 'delins':
-            return build_variant_id(chr, pos_start + 1, ref[1:], alt[1:])
+            return build_variant_id(chr, pos_start + 1, ref[1:], alt[1:], assembly=assembly)
         else:
-            return build_variant_id(chr, pos_start, ref, alt)
+            return build_variant_id(chr, pos_start, ref, alt, assembly=assembly)
 
     # if no need to validate/query ref allele (e.g. single position substitutions) -> use regex match is quicker
     else:
@@ -84,7 +84,7 @@ def build_variant_id_from_hgvs(hgvs_id, validate=True, assembly='GRCh38'):
             if pos_start.isnumeric():
                 ref = hgvs_id.split('.')[2].split('>')[0][-1]
                 alt = hgvs_id.split('.')[2].split('>')[1]
-                return build_variant_id(chr, pos_start, ref, alt)
+                return build_variant_id(chr, pos_start, ref, alt, assembly=assembly)
             else:
                 print('Error: wrong hgvs format.')
                 return None

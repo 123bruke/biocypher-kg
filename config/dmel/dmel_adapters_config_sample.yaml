@@ -1062,6 +1062,7 @@ epd_promoter:
       filepath: epd/Dm_EPDnew.bed.gz
       label: promoter
       taxon_id: 7227
+      assembly: dm6
       hgnc_to_ensembl_map: ./aux_files/dmel/flybase_synonym_mapping.pkl
   outdir: epd
   nodes: True
@@ -1077,6 +1078,7 @@ epd_promoter_regulates_gene:
       taxon_id: 7227
       hgnc_to_ensembl_map: ./aux_files/dmel/flybase_synonym_mapping.pkl
       type: promoter to gene association
+      assembly: dm6
   outdir: epd
   nodes: False
   edges: True

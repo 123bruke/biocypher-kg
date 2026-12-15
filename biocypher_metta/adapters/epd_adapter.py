@@ -36,6 +36,15 @@ _SOURCE_URLS = {
     10116: 'https://epd.expasy.org/ftp/epdnew/R_norvegicus/',
 }
 
+# Verified default assembly per supported species (issue #373).
+SUPPORTED_ASSEMBLY = {
+    9606: 'GRCh38',
+    7227: 'dm6',
+    6239: 'ce6',
+    10090: 'mm10',
+    10116: 'rn6',
+}
+
 class EPDAdapter(Adapter):
     # Coordinate convention of the source file(s); see README 'Genomic coordinates'.
     # Stored KG position = source position + offset.
@@ -91,10 +100,33 @@ class EPDAdapter(Adapter):
         self.chr = chr
         self.start = start
         self.end = end
-        self.assembly = assembly
         self.source = 'EPD'
         self.version = '006'
         self.source_url = _SOURCE_URLS.get(taxon_id, 'https://epd.expasy.org/')
+
+        # Assembly validation (issue #373): non-human species must use their
+        # verified assembly; human defaults to GRCh38 for backward compatibility.
+        if taxon_id not in SUPPORTED_ASSEMBLY:
+            supported = ', '.join(str(t) for t in sorted(SUPPORTED_ASSEMBLY))
+            raise ValueError(
+                f"Unsupported taxon_id '{taxon_id}' for EPDAdapter. "
+                f"Supported taxon IDs: {supported}."
+            )
+        expected_assembly = SUPPORTED_ASSEMBLY[taxon_id]
+        if assembly is None:
+            if taxon_id == 9606:
+                assembly = expected_assembly
+            else:
+                raise ValueError(
+                    f"Missing assembly for taxon_id {taxon_id}; "
+                    f"expected '{expected_assembly}'."
+                )
+        if assembly != expected_assembly:
+            raise ValueError(
+                f"Assembly mismatch for taxon_id {taxon_id}: "
+                f"received '{assembly}', expected '{expected_assembly}'."
+            )
+        self.assembly = assembly
 
         # --- ID resolver setup ---
         if taxon_id == 9606:
@@ -168,10 +200,7 @@ class EPDAdapter(Adapter):
                 chr = line[EPDAdapter.INDEX['chr']]
                 coord_start = int(line[EPDAdapter.INDEX['coord_start']]) + 1
                 coord_end = int(line[EPDAdapter.INDEX['coord_end']])
-                if self.assembly is not None:
-                    promoter_id = f"EPD:{build_regulatory_region_id(chr, coord_start, coord_end, self.assembly)}"
-                else:
-                    promoter_id = f"EPD:{build_regulatory_region_id(chr, coord_start, coord_end)}"
+                promoter_id = f"EPD:{build_regulatory_region_id(chr, coord_start, coord_end, self.assembly)}"
 
                 if check_genomic_location(self.chr, self.start, self.end, chr, coord_start, coord_end):
                     props = {}
@@ -205,10 +234,7 @@ class EPDAdapter(Adapter):
                 ensembl_gene_id = f"{prefix}:{ensembl_id}"
 
                 if check_genomic_location(self.chr, self.start, self.end, chr, coord_start, coord_end):
-                    if self.assembly is not None:
-                        promoter_id = f"EPD:{build_regulatory_region_id(chr, coord_start, coord_end, self.assembly)}"
-                    else:
-                        promoter_id = f"EPD:{build_regulatory_region_id(chr, coord_start, coord_end)}"
+                    promoter_id = f"EPD:{build_regulatory_region_id(chr, coord_start, coord_end, self.assembly)}"
                     props = {}
                     if self.write_properties and self.add_provenance:
                         props['source'] = self.source
