@@ -85,7 +85,7 @@ See [CONTRIBUTING.md](https://github.com/rejuve-bio/biocypher-kg/blob/main/CONTR
 | **Roadmap Epigenomics** | `hsa/roadmap_state_adapter.RoadmapStateAdapter` | `epigenomic_feature` | — | same |
 | **ENCODE RE2G** | `encode_re2g_adapter.EncodeRe2gAdapter` | — | `regulatory_region_gene` | [encodeproject.org](https://www.encodeproject.org/) |
 | **TADMap** | `tadmap_adapter.TADMapAdapter` | `tad` | `in_tad_region` | [cb.csail.mit.edu](https://cb.csail.mit.edu/cb/tadmap/) |
-| **EPD** | `epd_adapter.EPDAdapter` | `promoter` | `promoter_gene` | [epd.expasy.org](https://epd.expasy.org/) |
+| **EPD** | `epd_adapter.EPDAdapter` | `promoter` | `promoter_gene` | [epd.expasy.org](https://epd.expasy.org/) — see [epd-assemblies.md](../epd-assemblies.md) |
 | **dbSUPER** | `hsa/dbsuper_adapter.DBSuperAdapter` | `regulatory_region` | `super_enhancer_gene` | [asntech.org/dbsuper](http://asntech.org/dbsuper/) |
 | **TFLink** | `tflink_adapter.TFLinkAdapter` | — | `tf_gene` (TF → gene regulatory) | [tflink.net](http://www.tflink.net/) |
 | **TFBS/HOCOMOCO** | `tfbs_adapter.TfbsAdapter` | `tfbs` | `gene_tfbs` | [hgdownload.soe.ucsc.edu](https://hgdownload.soe.ucsc.edu/) |
@@ -182,7 +182,7 @@ All FlyBase adapters source data from [flybase.org](https://flybase.org/).
 | **STRING** | `string_ppi_adapter.StringPPIAdapter` | taxon 7227 |
 | **STRING** | `string_coexpression_adapter.StringCoexpressionAdapter` | taxon 7227 |
 | **TFLink** | `tflink_adapter.TFLinkAdapter` | Drosophila interactions |
-| **EPD** | `epd_adapter.EPDAdapter` | Drosophila promoters |
+| **EPD** | `epd_adapter.EPDAdapter` | Drosophila promoters (taxon `7227`, assembly `dm6`) — see [epd-assemblies.md](../epd-assemblies.md) |
 | **Alliance** | `alliance_gene_disease_adapter`, `alliance_gene_orthology_adapter` | Multi-species |
 
 ### Drosophila-specific ontologies
@@ -206,6 +206,7 @@ These sources are used for both `hsa` and `dmel` (and potentially other species)
 | **Gene Ontology** | GO terms and annotations via GAF files |
 | **STRING** | PPI and coexpression (species-specific protein links files) |
 | **UniProt** | Protein sequences and cross-references |
+| **EPD** | Promoter annotations across `hsa`, `dmel`, `cel`, `mmu`, `rno` — see [epd-assemblies.md](../epd-assemblies.md) |
 
 ---
 
