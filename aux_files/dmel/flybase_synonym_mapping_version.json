@@ -1,0 +1,11 @@
+{
+  "generated_by": "scripts/build_mapping.py",
+  "generated_at": "2026-12-14T18:43:30+00:00",
+  "source_file": "fb_synonym_fb_2026_03.tsv.gz",
+  "source_url": "https://s3ftp.flybase.org/releases/FB2026_03/precomputed_files/synonyms/fb_synonym_fb_2026_03.tsv.gz",
+  "flybase_release": "FB2026_03",
+  "organism": "Dmel",
+  "entries": 106115,
+  "genes": 32192,
+  "ambiguous_synonyms_left_out": 3524
+}
