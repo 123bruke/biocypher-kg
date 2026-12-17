@@ -3,6 +3,7 @@
   "input_dir": "/mnt/hdd_1/biocypher-kg/input/dmel",
   "anchor_genes": [
     "FBgn0000042",
+    "FBgn0000181",
     "FBgn0000557",
     "FBgn0000559",
     "FBgn0000579",
@@ -17,6 +18,7 @@
     "FBgn0005655",
     "FBgn0014861",
     "FBgn0015282",
+    "FBgn0015396",
     "FBgn0029134",
     "FBgn0029856",
     "FBgn0030086",
@@ -26,11 +28,11 @@
     "FBgn0261592",
     "FBgn0266599"
   ],
-  "expanded_gene_count": 180,
-  "size_budget": 180,
+  "expanded_gene_count": 181,
+  "size_budget": 181,
   "sources": {
     "gencode_gtf": {
-      "real_rows": 5909,
+      "real_rows": 5921,
       "synthetic": false
     },
     "uniprot_sprot": {
@@ -106,7 +108,11 @@
       "synthetic": false
     },
     "gene_sequence_ontology": {
-      "real_rows": 376,
+      "real_rows": 378,
+      "synthetic": false
+    },
+    "dmel_gff": {
+      "real_rows": 18,
       "synthetic": false
     },
     "disease_model": {

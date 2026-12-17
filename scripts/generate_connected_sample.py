@@ -793,6 +793,49 @@ def filter_gtf(input_path, output_path, gene_ids):
     return kept
 
 
+def filter_flybase_regulatory_gff(input_path, output_path, gtf_path, per_type=3):
+    """Keep examples of each regulatory feature, with all gene edges in the sample GTF."""
+    from biocypher_metta.adapters.dmel.flybase_regulatory_adapter import (
+        SO_TERM_MAP, _open_gff3, flybase_gene_ids, is_enhancer, parse_regulatory_feature,
+    )
+
+    gene_ids = set()
+    with open_maybe_gzip(gtf_path) as gtf:
+        for line in gtf:
+            if "\tgene\t" in line and (match := GTF_GENE_ID_RE.search(line)):
+                gene_ids.add(match.group(1).split(".")[0])
+
+    # Enhancers share the regulatory_region GFF type but emit a separate node label.
+    remaining = {kind: per_type for kind in (*SO_TERM_MAP, "enhancer")}
+    kept = 0
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    with _open_gff3(input_path) as fin, open_maybe_gzip(output_path, "wt") as fout:
+        for line in fin:
+            if line.startswith("##FASTA"):
+                break
+            if line.startswith(("##gff-version", "##species", "##feature-ontology", "##genome-build")):
+                fout.write(line)
+                continue
+            feature = parse_regulatory_feature(line)
+            if not feature:
+                continue
+            _, _, feat, _, _, attrs = feature
+            kind = "enhancer" if is_enhancer(feat, attrs) else feat
+            if not remaining[kind]:
+                continue
+            if kind in ("enhancer", "TF_binding_site"):
+                key = "associated_genes" if kind == "enhancer" else "bound_moiety"
+                genes = set(flybase_gene_ids(attrs.get(key, "")))
+                if not genes or not genes <= gene_ids:
+                    continue
+            fout.write(line)
+            kept += 1
+            remaining[kind] -= 1
+            if not any(remaining.values()):
+                break
+    return kept
+
+
 def filter_uniprot_dat(input_path, output_path, uniprot_ids):
     kept = 0
     output_path.parent.mkdir(parents=True, exist_ok=True)
@@ -2323,6 +2366,9 @@ def _generate_dmel_extension(species, input_dir, output_dir, id_sets, record, sr
         col=0, id_set=id_sets["gene"], min_cols=4,
     )
     record("gene_sequence_ontology", n)
+
+    n = filter_flybase_regulatory_gff(src("dmel_gff"), dst("dmel_gff"), dst("gtf"))
+    record("dmel_gff", n)
 
     n = filter_by_column_in_set(
         src("disease_model_annotations"), dst("disease_model_annotations"),

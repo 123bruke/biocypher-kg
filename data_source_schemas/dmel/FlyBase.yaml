@@ -2,6 +2,72 @@ name: FlyBase
 website: https://flybase.org
 kg_coordinate_convention: 1-based closed
 nodes:
+  enhancer:
+    url: https://flybase.org/
+    input_label: enhancer
+    properties:
+      chr: str
+      end: int
+      start: int
+      taxon_id: int
+    coordinates:
+      source_convention: 1-based closed
+      source_assembly: dm6
+      start_offset: 0
+      end_offset: 0
+      note: FlyBase whole-genome GFF3 (1-based closed coordinates)
+  dmel enhancer:
+    url: https://flybase.org/
+    input_label: enhancer
+    description: A FlyBase regulatory_region entry whose Name contains the lowercase
+      substring 'enhancer' and carries an associated_genes attribute.
+    properties:
+      chr: str
+      end: int
+      name: str
+      start: int
+      taxon_id: int
+    coordinates:
+      source_convention: 1-based closed
+      source_assembly: dm6
+      start_offset: 0
+      end_offset: 0
+      note: FlyBase whole-genome GFF3 (1-based closed coordinates)
+  regulatory region:
+    url: https://flybase.org/
+    input_label: regulatory_region
+    description: A region of the genome that is involved in gene regulation.
+    properties:
+      chr: str
+      end: int
+      start: int
+      taxon_id: int
+    coordinates:
+      source_convention: 1-based closed
+      source_assembly: dm6
+      start_offset: 0
+      end_offset: 0
+      note: FlyBase whole-genome GFF3 (1-based closed coordinates)
+  dmel regulatory region:
+    url: https://flybase.org/
+    input_label: regulatory_region
+    description: A FlyBase regulatory feature (insulator, protein_binding_site, regulatory_region,
+      TSS) from the dmel whole-genome GFF3.
+    properties:
+      chr: str
+      end: int
+      feature_type: str
+      library: str
+      name: str
+      so_term: str
+      start: int
+      taxon_id: int
+    coordinates:
+      source_convention: 1-based closed
+      source_assembly: dm6
+      start_offset: 0
+      end_offset: 0
+      note: FlyBase whole-genome GFF3 (1-based closed coordinates)
   gene group:
     url: https://flybase.org/
     input_label: gene_group
@@ -109,7 +175,61 @@ nodes:
       name: str
       taxon_id: int
       tissue_info: str[]
+  transcription binding site:
+    url: https://flybase.org/
+    input_label: tfbs
+    description: A region of DNA where a transcription factor binds to regulate gene
+      expression
+    properties:
+      chr: str
+      end: int
+      start: int
+      taxon_id: int
+    coordinates:
+      source_convention: 1-based closed
+      source_assembly: dm6
+      start_offset: 0
+      end_offset: 0
+      note: FlyBase whole-genome GFF3 (1-based closed coordinates)
+  dmel transcription binding site:
+    url: https://flybase.org/
+    input_label: tfbs
+    description: A TF_binding_site from the FlyBase GFF3.  Uses location-based IDs
+      (chr_start_end_assembly) consistent with the existing tfbs_adapter. Inherits
+      from regulatory region per the Sequence Ontology hierarchy.
+    properties:
+      chr: str
+      end: int
+      source_id: str
+      start: int
+      taxon_id: int
+    coordinates:
+      source_convention: 1-based closed
+      source_assembly: dm6
+      start_offset: 0
+      end_offset: 0
+      note: FlyBase whole-genome GFF3 (1-based closed coordinates)
 relationships:
+  dmel regulatory feature to sequence type:
+    url: https://flybase.org/
+    input_label: regulatory_feature_classified_as
+    output_label: classified_as
+    description: Links a FlyBase regulatory feature to its corresponding Sequence
+      Ontology term (SO:0000627, SO:0000410, SO:0005836, SO:0000315).
+    source: [regulatory region, enhancer]
+    target: sequence type
+    properties:
+      taxon_id: int
+  dmel tfbs to sequence type:
+    url: https://flybase.org/
+    input_label: tfbs_classified_as
+    output_label: classified_as
+    description: Links a FlyBase TFBS to its corresponding Sequence Ontology term
+      (SO:0000235).
+    source: tfbs
+    target: sequence type
+    properties:
+      taxon_id: int
   gene to group association:
     url: https://flybase.org/
     input_label: grouped_into
@@ -455,3 +575,41 @@ relationships:
     properties:
       taxon_id: int
       value_and_description: list[tuple]
+  enhancer to gene association:
+    url: https://flybase.org/
+    input_label: enhancer_gene
+    output_label: associated_with
+    description: An association between an enhancer and a gene
+    source: enhancer
+    target: gene
+    properties:
+      taxon_id: int
+  dmel enhancer to gene association:
+    url: https://flybase.org/
+    input_label: enhancer_gene
+    output_label: associated_with
+    description: An association between a FlyBase enhancer and a gene it regulates,
+      derived from the associated_genes attribute in the dmel GFF3.
+    source: enhancer
+    target: gene
+    properties:
+      confirmed: bool
+      taxon_id: int
+  gene to transcription binding site association:
+    url: https://flybase.org/
+    input_label: gene_tfbs
+    output_label: binds_to
+    description: An association between a transcription factor and its binding site
+    source: gene
+    target: tfbs
+  dmel gene to transcription binding site association:
+    url: https://flybase.org/
+    input_label: gene_tfbs
+    output_label: binds_to
+    description: One binding edge per distinct gene in a FlyBase TF_binding_site record's
+      bound_moiety attribute.
+    source: gene
+    target: tfbs
+    properties:
+      tfbs_source_id: str
+      taxon_id: int

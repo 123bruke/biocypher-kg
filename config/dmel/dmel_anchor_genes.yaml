@@ -1,6 +1,6 @@
 # Anchor genes for connected sample KG generation (connected_full_sample_data branch).
 #
-# Curation: housekeeping genes with reciprocal "best score" orthology confirmed
+# The first 23 anchors are housekeeping genes with reciprocal "best score" orthology confirmed
 # simultaneously in hsa/mmu/rno/dmel/cel via Alliance of Genome Resources
 # (ORTHOLOGY-ALLIANCE_COMBINED), covering distinct functional categories
 # (cytoskeleton, glycolysis, translation, ribosome, proteasome, ubiquitin,
@@ -34,3 +34,7 @@ anchor_genes:
   - {symbol: Polr2A, fbgn: FBgn0003277, category: transcription}
   - {symbol: Sf3b1, fbgn: FBgn0031266, category: splicing}
   - {symbol: Sod1, fbgn: FBgn0003462, category: antioxidant}
+
+  # FlyBase regulatory edges need an enhancer target and a bound transcription factor.
+  - {symbol: bic, fbgn: FBgn0000181, category: enhancer_target}
+  - {symbol: jumu, fbgn: FBgn0015396, category: transcription_factor}
