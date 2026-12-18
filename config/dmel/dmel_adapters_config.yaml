@@ -1529,6 +1529,46 @@ enhancer_atlas_enhancer_developmental_stage:
   nodes: False
   edges: True
 
+tfbs_transcription_factor_binding_site:
+  adapter:
+    module: biocypher_metta.adapters.tfbs_adapter
+    cls: TfbsAdapter
+    args:
+      filepath: encode/modern_dmel_tfbs.tsv
+      tf_map_path: encode/modern_tf_fbgn_map.tsv
+      input_format: modern_tsv
+      assembly: dm6
+      gene_prefix: FlyBase
+      score_column: signalValue
+      score_transform: log10
+      label: tfbs
+      taxon_id: 7227
+      source: ENCODE modERN
+      source_url: https://www.encodeproject.org/
+  outdir: tfbs
+  nodes: True
+  edges: False
+
+tfbs_gene_association:
+  adapter:
+    module: biocypher_metta.adapters.tfbs_adapter
+    cls: TfbsAdapter
+    args:
+      filepath: encode/modern_dmel_tfbs.tsv
+      tf_map_path: encode/modern_tf_fbgn_map.tsv
+      input_format: modern_tsv
+      assembly: dm6
+      gene_prefix: FlyBase
+      score_column: signalValue
+      score_transform: log10
+      label: gene_tfbs
+      taxon_id: 7227
+      source: ENCODE modERN
+      source_url: https://www.encodeproject.org/
+  outdir: tfbs
+  nodes: False
+  edges: True
+
 # ---------- FlyBase regulatory annotation ----------
 
 dmel_flybase_enhancer_nodes:

@@ -1,0 +1,8 @@
+tf	fbgn	note
+dm	FBgn0262656	ENCODE target eGFP-dm-dmelanogaster lists FlyBase:FBgn0262656 (Myc); the plain target dm-dmelanogaster does not exist; FlyBase gene report: symbol changed from 'dm' (diminutive) to 'Myc'. FBgn0005007 (dimorphos) also lists dm as a synonym but is not what ENCODE links to.
+CG34406	FBgn0264744	ENCODE targets CG34406-dmelanogaster and eGFP-CG34406-dmelanogaster list only FlyBase:FBgn0264744 (CG44002); FBgn0264745 (CR44003) also lists CG34406 as a synonym but ENCODE does not link to it.
+CG6854	FBgn0266441;FBgn0266452	ENCODE targets CG6854-dmelanogaster and eGFP-CG6854-dmelanogaster list both FlyBase:FBgn0266441 (CG45071) and FlyBase:FBgn0266452 (Ctps). The adapter keeps one edge per gene and binding site.
+Mio	FBgn0032940	ENCODE target record (GeneID translated to FBgn through the FlyBase accession table); the map had no single gene (synonym_ambiguous)
+Side	FBgn0032741	ENCODE target record (GeneID translated to FBgn through the FlyBase accession table); the map had no single gene (synonym_ambiguous)
+h	FBgn0001168	ENCODE target record (GeneID translated to FBgn through the FlyBase accession table); the map had no single gene (synonym_ambiguous). A previous case-insensitive match chose FBgn0001169, a different gene
+pfk	FBgn0035405	ENCODE target record (GeneID translated to FBgn through the FlyBase accession table); the map had no single gene (synonym_ambiguous)

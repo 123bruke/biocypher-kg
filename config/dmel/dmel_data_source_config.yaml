@@ -213,3 +213,15 @@ fca2:  # FlyAtlas 2 -- not download-managed (static snapshot, see review_2026_09
     fca2_fbgn_mir_gene: {pattern: "fca2/fca2_fbgn_mir_gene_output.tsv.gz", stable_name: "fca2/fca2_fbgn_mir_gene_output.tsv.gz"}
     fca2_fbgn_mir_transcript: {pattern: "fca2/fca2_fbgn_mir_transcript_output.tsv.gz", stable_name: "fca2/fca2_fbgn_mir_transcript_output.tsv.gz"}
     fca2_fbgn_transcript_gene: {pattern: "fca2/fca2_fbgn_transcriptGene_output.tsv.gz", stable_name: "fca2/fca2_fbgn_transcriptGene_output.tsv.gz"}
+
+# Provision these files manually using scripts/encode/ and scripts/tfbs/.
+# See section 1 of docs/tfbs_motif_dif_jaspar_REPRODUCIBILITY.md.
+encode_modern_tfbs:
+  name: ENCODE modERN TFBS
+  description: >-
+    Transcription factor binding sites from ENCODE modERN for D. melanogaster.
+    Edges use log10(signalValue). The full peak table uses -1 for every pValue.
+  source_url: https://www.encodeproject.org/
+  local_files:
+    modern_dmel_tfbs: {pattern: "encode/modern_dmel_tfbs.tsv", stable_name: "encode/modern_dmel_tfbs.tsv"}
+    modern_tf_fbgn_map: {pattern: "encode/modern_tf_fbgn_map.tsv", stable_name: "encode/modern_tf_fbgn_map.tsv"}
