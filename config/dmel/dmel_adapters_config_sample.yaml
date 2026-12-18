@@ -1491,7 +1491,6 @@ reactome_positive_role_protein_to_reaction_or_pathway:
   nodes: False
   edges: True
 
-<<<<<<< HEAD
 # EnhancerAtlas 2.0, lifted offline to GRCh38/dm6 by scripts/lift_enhancer_atlas.py into
 # enhancer_atlas/ (the raw download is in enhancer_atlas/non_lifted/).
 enhancer_atlas_enhancer:
@@ -1675,19 +1674,6 @@ dmel_flybase_gene_tfbs_edges:
   outdir: flybase_regulatory
   nodes: False
   edges: True
-=======
-abc_dmel_activity_by_contact:
-  adapter:
-    module: biocypher_metta.adapters.dmel.abc_dmel_adapter
-    cls: ABCDmelAdapter
-    args:
-      filepath: abc/abc_dmel_variants_sample.csv.gz
-      label: activity_by_contact
-      taxon_id: 7227
-  outdir: abc
-  nodes: False
-  edges: True
-
 jaspar_motif:
   adapter:
     module: biocypher_metta.adapters.jaspar_motif_adapter
@@ -1717,5 +1703,3 @@ motif_diff_tf_snp:                  # snp -> motif (TF gene) edges, MotifDiff ou
   outdir: MotifDiff
   nodes: False
   edges: True
-
->>>>>>> 52f6d17 (feat(dmel): add JasparMotifAdapter for D. melanogaster motif nodes (Issue #375))
