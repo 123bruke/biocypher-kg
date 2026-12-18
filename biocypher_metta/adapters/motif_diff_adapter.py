@@ -33,6 +33,20 @@ class MotifDiffAdapter(Adapter):
     e.g. EcR::usp) yields one edge per gene, or is dropped.
     """
 
+    SKIP_STATUSES = frozenset(
+        {
+            'unmapped',
+            'no_gene',
+            'none',
+            'rejected',
+            'failed',
+            'skip',
+            'skipped',
+            'excluded',
+            'ambiguous',
+        }
+    )
+
     def __init__(self, filepath, hgnc_to_ensembl=None, label=None, write_properties=None,
                  add_provenance=None, threshold=1e-3, hgnc_processor=None, taxon_id=9606,
                  motif_map_path=None, heterodimer='all', variant_prefix='DBSNP:',
@@ -62,21 +76,29 @@ class MotifDiffAdapter(Adapter):
                 raise FileNotFoundError(f"Motif map file not found: {motif_map_path}")
 
             self.hgnc_processor = None
-            self.motifs = {}  # exact header -> (matrix_id, [gene ids], n_partners)
+            self.motifs = {}  # exact header -> (matrix_id, [gene ids], n_partners, status)
             with open(motif_map_path, 'r', encoding='utf-8') as f:
                 reader = csv.DictReader(f, delimiter='\t')
-                required_cols = {'motif_name_in_diff_header', 'matrix_id', 'fbgns', 'n_partners'}
+                if reader.fieldnames:
+                    reader.fieldnames = [col.strip() for col in reader.fieldnames]
+                required_cols = {'motif_name_in_diff_header', 'matrix_id', 'fbgns', 'n_partners', 'status'}
                 if not reader.fieldnames or not required_cols.issubset(reader.fieldnames):
                     missing = required_cols - set(reader.fieldnames or [])
                     raise ValueError(f"Malformed motif map file '{motif_map_path}': missing required column(s): {sorted(missing)}")
                 for row in reader:
-                    genes = [g for g in row['fbgns'].split(';') if g]
+                    header_key = (row.get('motif_name_in_diff_header') or '').strip()
+                    if not header_key:
+                        continue
+                    matrix_id = (row.get('matrix_id') or '').strip()
+                    fbgns_raw = (row.get('fbgns') or '').strip()
+                    genes = [g.strip() for g in fbgns_raw.split(';') if g.strip()]
                     try:
-                        n_partners = int(row['n_partners'])
+                        n_partners = int((row.get('n_partners') or '').strip())
                     except (ValueError, TypeError):
                         n_partners = len(genes)
-                    self.motifs[row['motif_name_in_diff_header']] = (
-                        row['matrix_id'], genes, n_partners)
+                    status = (row.get('status') or '').strip().lower()
+                    self.motifs[header_key] = (
+                        matrix_id, genes, n_partners, status)
 
         self.source = 'MotifDiff'
         self.source_url = 'https://github.com/rezwanhosseini/MotifDiff'
@@ -90,7 +112,7 @@ class MotifDiffAdapter(Adapter):
     def _resolve_columns(self, header):
         """column index -> (target keys, rank, motif id). A lower rank is better; keys are HGNC symbols
         (human mode) or gene ids (map mode)."""
-        cols, unknown, no_gene, skipped = {}, set(), set(), set()
+        cols, unknown, skipped_status, no_gene, skipped = {}, set(), set(), set(), set()
         for i, name in enumerate(header[1:], 1):
             if self.motifs is None:
                 tf_id = name
@@ -102,8 +124,10 @@ class MotifDiffAdapter(Adapter):
             if key not in self.motifs:
                 unknown.add(key)
                 continue
-            matrix_id, genes, n_partners = self.motifs[key]
-            if not genes:
+            matrix_id, genes, n_partners, status = self.motifs[key]
+            if status in self.SKIP_STATUSES:
+                skipped_status.add(key)
+            elif not genes:
                 no_gene.add(key)
             elif n_partners > 1 and self.heterodimer == 'skip':
                 skipped.add(key)
@@ -111,6 +135,8 @@ class MotifDiffAdapter(Adapter):
                 cols[i] = (genes, '', matrix_id)
         if unknown:
             logger.warning(f"{len(unknown)} .diff column(s) not in the motif map, ignored: {sorted(unknown)[:5]}")
+        if skipped_status:
+            logger.warning(f"{len(skipped_status)} motif column(s) skipped due to status in SKIP_STATUSES: {sorted(skipped_status)[:5]}")
         if no_gene:
             logger.warning(f"{len(no_gene)} motif column(s) without a gene id, ignored: {sorted(no_gene)[:5]}")
         if skipped:
