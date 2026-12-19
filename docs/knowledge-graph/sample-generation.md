@@ -699,7 +699,7 @@ edge file whose path contains it during the union-find pass, then compare
    - Maps motifs to FlyBase gene IDs (e.g. `FBgn0000210`).
    - Grouping: selects the motif column with the highest absolute MotifDiff score for each TF gene.
    - Heterodimers: controlled by `heterodimer: "all"` (expands to both partner genes) or `"skip"` (omits heterodimer motifs).
-   - Formats variants as bare `RS<digits>` (`variant_prefix: ""`, `uppercase_variant: True`) and genes as bare `FBgn...` (`gene_prefix: ""`).
+   - Formats variants as EVA IDs such as `EVA:rs123` (`variant_prefix: "EVA:"`, `uppercase_variant: false`) and genes as bare `FBgn...` (`gene_prefix: ""`).
    - Taxon ID: configured as `7227` (`taxon_id: 7227`, threshold: `0.001`).
 
 ### Shared Schema Specification
@@ -805,9 +805,9 @@ python scripts/jaspar/validate_jaspar_dataset.py \
 ```
 
 ### Running and Validating
-- Run unit & integration tests:
+- Run the available MotifDiff adapter tests:
   ```bash
-  pytest test/test_jaspar_motif_adapter.py test/test_motif_diff_adapter.py -v
+  pytest test/test_motif_diff_adapter.py -v
   ```
 - Build the Drosophila sample graph (JASPAR + MotifDiff edges only):
   ```bash

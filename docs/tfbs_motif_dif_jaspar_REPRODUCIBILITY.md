@@ -139,7 +139,7 @@ those counts as a baseline for the newer release.
 ---
 
 ## 2. Motif set (JASPAR) -> `dmel_jaspar_v4.meme`, `dmel_motif_map_v4.tsv`, `dmel_motif_status.tsv`
-Adapter: `JasparMotifAdapter` (motif nodes; `adapters/jaspar_motif_adapter.py`). The same map is read by `MotifDiffAdapter` (pipeline 3).
+Adapter: `JasparMotifAdapter` (motif nodes; `biocypher_metta/adapters/jaspar_motif_adapter.py`). The same map is read by `MotifDiffAdapter` (pipeline 3).
 
 Working directory: `/mnt/hdd_1/biocypher-kg/input/dmel/jaspar/`.
 
@@ -185,7 +185,7 @@ The earlier UniProt reference-proteome filter excluded 40 motifs.
 ---
 
 ## 3. MotifDiff (variant effect) -> one merged `.diff`
-Adapter: `MotifDiffAdapter` (edges `tf_snp`; shared `adapters/motif_diff_adapter.py`). Needs pipeline 2 first (`dmel_jaspar_v4.meme`, `dmel_motif_map_v4.tsv`).
+Adapter: `MotifDiffAdapter` (edges `tf_snp`; `biocypher_metta/adapters/motif_diff_adapter.py`). Needs pipeline 2 first (`dmel_jaspar_v4.meme`, `dmel_motif_map_v4.tsv`).
 
 **Inputs and sources**
 | file | source |
@@ -200,9 +200,8 @@ Adapter: `MotifDiffAdapter` (edges `tf_snp`; shared `adapters/motif_diff_adapter
 cd /mnt/hdd_1/biocypher-kg/input/dmel/jaspar
 gunzip -k dmel-all-chromosome-r6.69.fasta.gz
 grep -c '>' dmel-all-chromosome-r6.69.fasta          # expect 1870; names such as 2L, 2R, 3L, 3R, 4, X, mitochondrion_genome and scaffolds, with no "chr" prefix (check with: grep '>' dmel-all-chromosome-r6.69.fasta | cut -d' ' -f1 | head -20)
-python3 $REPO/scripts/motif_diff/prepare_motifdiff_input.py --vcf ../eva/7227_GCA_000001215.4_current_ids.vcf.gz \
-    --fasta dmel-all-chromosome-r6.69.fasta --out dmel_variants.tsv --rejects dmel_rejects.tsv
 ```
+This checkout does not contain `scripts/motif_diff/prepare_motifdiff_input.py`; the recorded input-preparation run used an external/local MotifDiff workflow. After producing `dmel_variants.tsv` and `dmel_rejects.tsv`, the counts and FASTA checks above should be verified.
 Re-run on 14 December 2026 (VCF of release 10, FASTA r6.69): the same numbers, and `dmel_variants.tsv` is **byte-identical** to the October file (`cmp`). Expected (EVA release 9 or 10, which are the same file): 5,633,119 read; **5,327,112 kept**; 306,005 dropped as non-SNV; 2 dropped because the sequence `MT` is `mitochondrion_genome` in the FASTA
 (optional `--rename-seq MT=mitochondrion_genome` recovers the one MT SNV); **0 reference-allele mismatches** on 2L, 2R, 3L, 3R, 4 and X (this confirms
 that EVA and r6.69 share coordinates; any mismatch rate above 1% means the wrong assembly). Indels are excluded by design (`--include-indels` exists, not used).
@@ -229,11 +228,8 @@ head -1000 dmel_variants.tsv > dmel_variants_test.tsv
 time python3 ~/MotifDiff/MotifDiff.py --genome dmel-all-chromosome-r6.69.fasta --motif dmel_jaspar_v4.meme \
     --vcf dmel_variants_test.tsv --nuc mono --method probNorm --mode average --out dmel_test
 #    expected: 8 batches, about 5 s of compute; outputs dmel_test_nucleotide_type.mono_score_type.probNorm_mode_type.average.{diff,alt,ref} and ..probNorm.{refMaxPos,altMaxPos}
-chmod +x $REPO/scripts/motif_diff/run_motifdiff_chunks.sh
-nohup $REPO/scripts/motif_diff/run_motifdiff_chunks.sh dmel_variants.tsv dmel-all-chromosome-r6.69.fasta dmel_jaspar_v4.meme 250000 chunks > chunks.log 2>&1 &
-tail -f chunks.log                                    # Ctrl+C leaves tail; the run continues
 ```
-The runner splits the variants (250,000 per chunk, 22 chunks), runs MotifDiff on each, and writes `chunks/v_NNN.done` only when the `.diff` has exactly one line per variant
+The repository does not contain the chunk runner referenced by the historical run. The recorded external workflow split the variants (250,000 per chunk, 22 chunks), ran MotifDiff on each, and wrote `chunks/v_NNN.done` only when the `.diff` had exactly one line per variant
 plus the header; re-running resumes. Expected: `[all done] 22 chunks`, about 4.8 hours, 91 GiB (the `.diff` files are about 26 GiB; `KEEP_EXTRA=0` deletes `.alt`, `.ref`,
 `.refMaxPos`, `.altMaxPos` per chunk). It runs serially because every run writes `coordinatesUsed.bed` in the current directory.
 
@@ -253,8 +249,8 @@ LC_ALL=C awk -F'\t' '{print NF}' $out | sort | uniq -c   # expect a single line:
 LC_ALL=C grep -c ',' $out                             # expect 0 (a comma would mean a locale problem when the numbers were written)
 ```
 Adapter input: `/mnt/hdd_1/biocypher-kg/input/dmel/motif_diff/_mono_probNorm_average.diff` (empty first header cell; columns named like `MA0010.1 br`; lowercase `rs` ids).
-The `motif_diff_tf_snp` configuration used a threshold of 0.001, `RS...` variant IDs and bare `FBgn...` gene IDs.
-Optional: `python3 $REPO/scripts/motif_diff/diff_stats.py <file>.diff --max-rows 200000` (score distribution and expected number of edges: about 84 million at threshold 1e-3).
+The `motif_diff_tf_snp` configuration uses `variant_prefix: "EVA:"` and `uppercase_variant: false`, so an input `rs123` becomes the graph identifier `EVA:rs123`, matching EVA adapter node IDs. Gene IDs remain bare `FBgn...` identifiers.
+The repository does not contain the historical `scripts/motif_diff/diff_stats.py` helper; use the merged `.diff` validation commands above and `pytest test/test_motif_diff_adapter.py -v` for the available adapter test.
 
 **New data:** a new EVA release repeats 3.1 and 3.4 to 3.5 (the motif set is unchanged, so only the new variants need scoring). A new JASPAR release changes the motifs, so
 pipeline 2 and **all of section 3** must be re-run from scratch.
