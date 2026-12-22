@@ -1,84 +1,74 @@
+#!/usr/bin/env python3
 """
-Verification script for HOCOMOCO v11 Position Weight Matrices (PWM).
+Checks a HOCOMOCO .pwm directory against its annotation file, for every model.
 
-Verifies the mathematical relationship between the log-odds values stored in
-HOCOMOCO .pwm files and nucleotide position probabilities:
-    PWM_ij = ln( P_ij / B_j )
-where B_j = 0.25 (uniform background frequency).
-Inverting this relationship gives:
-    P_ij = B_j * exp(PWM_ij) = 0.25 * exp(PWM_ij)
-For every valid position i, the sum across the 4 nucleotides (A, C, G, T)
-must equal 1.0 (within float rounding tolerance).
+  python3 check_hocomoco_pwm.py --pwm-dir input/hsa/hocomoco/pwm \
+      --annotation input/hsa/hocomoco/HOCOMOCOv11_core_annotation_HUMAN_mono.tsv
+
+Reports: files vs annotation models (matching names), positions per file vs the annotation's
+'Model length', whether every row satisfies sum(0.25*exp(w)) = 1 (natural-log odds against a uniform
+0.25 background), non-finite or malformed rows, the weight range, and how low the implied probabilities go.
 """
-
-import csv
-import math
-import os
-import sys
-from pathlib import Path
-from typing import Tuple
-
-
-def check_pwm_file(filepath: Path) -> Tuple[bool, float, int]:
-    """Check a single HOCOMOCO .pwm file."""
-    with open(filepath, "r", encoding="utf-8") as f:
-        lines = f.readlines()
-
-    if not lines:
-        return False, 0.0, 0
-
-    # First line is header, e.g. >AHR_HUMAN.H11MO.0.B
-    header = lines[0].strip()
-    max_dev = 0.0
-    rows_checked = 0
-
-    for line_idx, line in enumerate(lines[1:], start=2):
-        parts = line.strip().split()
-        if len(parts) != 4:
-            continue
-        pwm_vals = [float(p) for p in parts]
-        # Invert natural log-odds with uniform background 0.25
-        probs = [0.25 * math.exp(v) for v in pwm_vals]
-        prob_sum = sum(probs)
-        dev = abs(prob_sum - 1.0)
-        if dev > max_dev:
-            max_dev = dev
-        rows_checked += 1
-
-    valid = max_dev < 1e-3 and rows_checked > 0
-    return valid, max_dev, rows_checked
+import argparse, csv, glob, math, os, statistics
 
 
 def main():
-    sample_dir = Path("samples/hsa/hocomoco/pwm")
-    if not sample_dir.exists():
-        print(f"Sample directory not found: {sample_dir}")
-        return
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--pwm-dir", required=True)
+    ap.add_argument("--annotation", required=True)
+    a = ap.parse_args()
 
-    pwm_files = sorted(sample_dir.glob("*.pwm"))
-    print(f"Found {len(pwm_files)} HOCOMOCO .pwm files in {sample_dir}")
+    ann = {}
+    with open(a.annotation) as f:
+        rd = csv.reader(f, delimiter="\t")
+        next(rd)
+        for r in rd:
+            ann[r[0].strip()] = (r[1].strip(), int(r[2]))
+    files = {os.path.basename(p)[:-4]: p for p in glob.glob(os.path.join(a.pwm_dir, "*.pwm"))}
+    print(f"annotation models: {len(ann)} | .pwm files: {len(files)} | distinct TF names in annotation: {len({v[0] for v in ann.values()})}")
+    print(f"files without an annotation row: {len(set(files)-set(ann))} {sorted(set(files)-set(ann))[:3]}")
+    print(f"annotation models without a file: {len(set(ann)-set(files))} {sorted(set(ann)-set(files))[:3]}")
 
-    all_valid = True
-    overall_max_dev = 0.0
-    total_positions = 0
-
-    for pwm_path in pwm_files:
-        valid, max_dev, n_pos = check_pwm_file(pwm_path)
-        if max_dev > overall_max_dev:
-            overall_max_dev = max_dev
-        total_positions += n_pos
-        if not valid:
-            print(f"FAILED: {pwm_path.name} (max dev: {max_dev:.6f})")
-            all_valid = False
-
-    print(f"Checked {total_positions} positions across {len(pwm_files)} models.")
-    print(f"Maximum deviation from probability sum 1.0: {overall_max_dev:.6e}")
-    if all_valid:
-        print("SUCCESS: All HOCOMOCO PWM matrices confirm natural log-odds: ln(P / 0.25).")
-    else:
-        sys.exit(1)
+    positions = bad_rows = nonfinite = len_mismatch = 0
+    worst = (0.0, None)
+    wmin, wmax = 1e9, -1e9
+    floors = []                      # smallest implied probability of each motif
+    n_dev = 0
+    for name, path in sorted(files.items()):
+        lines = open(path).read().strip().split("\n")
+        rows = []
+        for ln in lines[1:]:
+            parts = ln.split("\t")
+            try:
+                vals = [float(x) for x in parts]
+            except ValueError:
+                bad_rows += 1; continue
+            if len(vals) != 4:
+                bad_rows += 1; continue
+            rows.append(vals)
+        positions += len(rows)
+        if name in ann and ann[name][1] != len(rows):
+            len_mismatch += 1
+        qmin = 1.0
+        for r in rows:
+            if not all(math.isfinite(x) for x in r):
+                nonfinite += 1; continue
+            q = [0.25 * math.exp(x) for x in r]
+            dev = abs(sum(q) - 1)
+            if dev > 1e-9: n_dev += 1
+            if dev > worst[0]: worst = (dev, name)
+            wmin, wmax = min(wmin, min(r)), max(wmax, max(r))
+            qmin = min(qmin, min(q))
+        floors.append(qmin)
+    print(f"\npositions: {positions} | malformed rows: {bad_rows} | rows with non-finite values: {nonfinite} | files whose length differs from 'Model length': {len_mismatch}")
+    print(f"rows with |sum(0.25*exp(w)) - 1| > 1e-9: {n_dev} | largest deviation: {worst[0]:.2e} ({worst[1]})")
+    print(f"weight range: {wmin:.2f} to {wmax:.2f}")
+    if floors:
+        qs = sorted(floors)
+        pick = lambda p: qs[min(len(qs) - 1, int(p * len(qs)))]
+        print(f"smallest implied probability per motif: min {qs[0]:.5f} | 10% {pick(0.1):.5f} | median {statistics.median(qs):.5f} | 90% {pick(0.9):.5f} | max {qs[-1]:.5f}")
+        print(f"(a weight of ln(q/0.25): q={qs[0]:.5f} -> {math.log(qs[0]/0.25):.2f}; median floor -> {math.log(statistics.median(qs)/0.25):.2f})")
 
 
 if __name__ == "__main__":
-    from typing import Tuple
     main()

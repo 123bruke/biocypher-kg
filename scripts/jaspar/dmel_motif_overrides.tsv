@@ -1,4 +1,3 @@
-matrix_id	override_symbol	override_fbgns	note
-MA0534.1	EcR::usp	FBgn0000546;FBgn0003964	Verified heterodimer
-MA0535.1	Da::twi	FBgn0000413;FBgn0003900	Verified heterodimer
-
+matrix_id	fbgns	note
+MA0239.1	FBgn0003145	Meng et al. 2005 (PMID 16041365): B1H motif of the Drosophila Paired protein (prd); the JASPAR UniProt field P23758 is Poxn (FBgn0003130)
+MA0452.1	FBgn0001325	Noyes et al. 2008 (PMID 18332042): B1H motif of the gap gene Kruppel (Kr) among 35 segmentation factors; no Kr-h2 in the text; the JASPAR UniProt field Q9V447 is Kr-h2 (FBgn0266449)
