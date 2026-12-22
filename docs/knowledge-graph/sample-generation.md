@@ -679,6 +679,8 @@ frozen machine with the networkx version).
 To test whether a specific edge type is connectivity-critical before
 pruning it (see above), add an `exclude_substr` parameter that skips any
 edge file whose path contains it during the union-find pass, then compare
+the closure-membership result with and without that source included.
+
 ## Shared MotifDiff Adapter integration (Human + Drosophila)
 
 ### Overview
