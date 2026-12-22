@@ -1561,6 +1561,59 @@ enhancer_atlas_enhancer_developmental_stage:
   nodes: False
   edges: True
 
+# TADs, one set per cell line, built in house (docs/knowledge-graph/tadmap-dmel.md)
+tadmap_kc167:
+  adapter:
+    module: biocypher_metta.adapters.tadmap_adapter
+    cls: TADMapAdapter
+    args:
+      filepath: tadmap/tad_geneset_dmel_Kc167_GSE89112.csv
+      label: tad
+      taxon_id: 7227
+      biosample_stable_id: FBtc0000001
+  outdir: tadmap/kc167
+  nodes: True
+  edges: False
+
+tadmap_gene_kc167:
+  adapter:
+    module: biocypher_metta.adapters.tadmap_adapter
+    cls: TADMapAdapter
+    args:
+      filepath: tadmap/tad_geneset_dmel_Kc167_GSE89112.csv
+      label: in_tad_region
+      taxon_id: 7227
+      biosample_stable_id: FBtc0000001
+  outdir: tadmap/kc167
+  nodes: False
+  edges: True
+
+tadmap_s2rplus:
+  adapter:
+    module: biocypher_metta.adapters.tadmap_adapter
+    cls: TADMapAdapter
+    args:
+      filepath: tadmap/tad_geneset_dmel_S2Rplus_GSE101317.csv
+      label: tad
+      taxon_id: 7227
+      biosample_stable_id: FBtc0000150
+  outdir: tadmap/s2rplus
+  nodes: True
+  edges: False
+
+tadmap_gene_s2rplus:
+  adapter:
+    module: biocypher_metta.adapters.tadmap_adapter
+    cls: TADMapAdapter
+    args:
+      filepath: tadmap/tad_geneset_dmel_S2Rplus_GSE101317.csv
+      label: in_tad_region
+      taxon_id: 7227
+      biosample_stable_id: FBtc0000150
+  outdir: tadmap/s2rplus
+  nodes: False
+  edges: True
+
 tfbs_transcription_factor_binding_site:
   adapter:
     module: biocypher_metta.adapters.tfbs_adapter

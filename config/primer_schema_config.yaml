@@ -630,6 +630,13 @@ tad:
   - biolink:GenomicEntity
   biolink_category: biolink:GenomicEntity
   inherit_properties: true
+  properties:
+    biosample_stable_id:
+      type: str
+      description: Cell line the TAD was called in (FlyBase FBtc ID for D. melanogaster); unset for consensus sets such as the human TADMap
+    biosample_name:
+      type: str
+      description: Short name of that cell line (e.g. kc167, s2rplus); unset for consensus sets
   kgx_properties:
     category: biolink:GenomicEntity
 
@@ -1563,6 +1570,9 @@ gene in tad region:
       type: int
       biolink: taxon
       range: biolink:OrganismTaxon
+    biosample_name:
+      type: str
+      description: Cell line of the TAD set the edge comes from (e.g. kc167, s2rplus); unset for consensus sets
   kgx_properties:
     subject_category: biolink:Gene
     object_category: biolink:GenomicEntity

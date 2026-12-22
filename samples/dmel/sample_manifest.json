@@ -234,6 +234,14 @@
     "enhancer_atlas_lifted": {
       "real_rows": 3096,
       "synthetic": false
+    },
+    "tadmap_kc167": {
+      "real_rows": 127,
+      "synthetic": false
+    },
+    "tadmap_s2rplus": {
+      "real_rows": 201,
+      "synthetic": false
     }
   }
 }
