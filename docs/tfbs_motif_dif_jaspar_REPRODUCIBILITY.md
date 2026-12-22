@@ -204,7 +204,7 @@ grep -c '>' dmel-all-chromosome-r6.69.fasta          # expect 1870; names such a
 Prepare the variant list with `scripts/motif_diff/prepare_motifdiff_input.py`. The script checks every REF allele against the FASTA before the run (SNVs only by default) and writes the rejects file:
 ```bash
 python3 "$REPO/scripts/motif_diff/prepare_motifdiff_input.py" \
-    --vcf 7227_GCA_000001215.4_current_ids.vcf.gz \
+    --vcf ../eva/7227_GCA_000001215.4_current_ids.vcf.gz \
     --fasta dmel-all-chromosome-r6.69.fasta \
     --out dmel_variants.tsv --rejects dmel_rejects.tsv
 ```
@@ -237,8 +237,9 @@ time python3 ~/MotifDiff/MotifDiff.py --genome dmel-all-chromosome-r6.69.fasta -
 ```
 Run the chunks with `scripts/motif_diff/run_motifdiff_chunks.sh`. The script splits the variants (250,000 per chunk, 22 chunks), runs MotifDiff on each chunk into `chunks/`, and writes `chunks/v_NNN.done` only when the `.diff` has exactly one line per variant plus the header; re-running resumes and skips finished chunks.
 ```bash
-bash "$REPO/scripts/motif_diff/run_motifdiff_chunks.sh" \
-    dmel_variants.tsv dmel-all-chromosome-r6.69.fasta dmel_jaspar_v4.meme 250000 chunks
+nohup bash "$REPO/scripts/motif_diff/run_motifdiff_chunks.sh" \
+    dmel_variants.tsv dmel-all-chromosome-r6.69.fasta dmel_jaspar_v4.meme 250000 chunks > chunks.log 2>&1 &
+tail -f chunks.log
 ```
 The arguments are `VARIANTS.tsv GENOME.fasta MOTIFS.meme [CHUNK_LINES] [OUTDIR]`. The script uses `MOTIFDIFF` (default `~/MotifDiff/MotifDiff.py`) and `KEEP_EXTRA` (default 1). Expected: `[all done] 22 chunks`, about 4.8 hours, 91 GiB (the `.diff` files are about 26 GiB; `KEEP_EXTRA=0` deletes `.alt`, `.ref`,
 `.refMaxPos`, `.altMaxPos` per chunk). It runs serially because every run writes `coordinatesUsed.bed` in the current directory.
