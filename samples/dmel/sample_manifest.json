@@ -244,6 +244,14 @@
       "synthetic": true,
       "synthetic_rows": 3,
       "synthetic_file": "samples/dmel/motif_diff/_mono_probNorm_average.diff"
+    },
+    "tadmap_kc167": {
+      "real_rows": 127,
+      "synthetic": false
+    },
+    "tadmap_s2rplus": {
+      "real_rows": 201,
+      "synthetic": false
     }
   }
 }
