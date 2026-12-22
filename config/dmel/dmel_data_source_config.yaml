@@ -225,9 +225,3 @@ encode_modern_tfbs:
   local_files:
     modern_dmel_tfbs: {pattern: "encode/modern_dmel_tfbs.tsv", stable_name: "encode/modern_dmel_tfbs.tsv"}
     modern_tf_fbgn_map: {pattern: "encode/modern_tf_fbgn_map.tsv", stable_name: "encode/modern_tf_fbgn_map.tsv"}
-
-eva_dmel_variants:
-  name: European Variation Archive (EVA)
-  description: D. melanogaster variant set used in MotifDiff pipeline for variant IDs and positions
-  source: EVA
-  pipeline: MotifDiff
