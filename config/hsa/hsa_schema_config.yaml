@@ -410,6 +410,10 @@ activity by contact:
     biological_context:
       type: str
       biolink: has_biological_sequence
+    taxon_id:
+      type: int
+      biolink: taxon
+      range: biolink:OrganismTaxon
 
 enhancer activity by contact:
   description: >-
