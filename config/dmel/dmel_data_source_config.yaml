@@ -214,6 +214,12 @@ fca2:  # FlyAtlas 2 -- not download-managed (static snapshot, see review_2026_09
     fca2_fbgn_mir_transcript: {pattern: "fca2/fca2_fbgn_mir_transcript_output.tsv.gz", stable_name: "fca2/fca2_fbgn_mir_transcript_output.tsv.gz"}
     fca2_fbgn_transcript_gene: {pattern: "fca2/fca2_fbgn_transcriptGene_output.tsv.gz", stable_name: "fca2/fca2_fbgn_transcriptGene_output.tsv.gz"}
 
+tadmap:  # TAD gene sets built in house from GEO TAD calls -- not download-managed, see docs/knowledge-graph/tadmap-dmel.md
+  name: TAD gene sets (GEO GSE89112, GSE101317)
+  local_files:
+    tadmap_kc167: {pattern: "tadmap/tad_geneset_dmel_Kc167_GSE89112.csv", stable_name: "tadmap/tad_geneset_dmel_Kc167_GSE89112.csv"}
+    tadmap_s2rplus: {pattern: "tadmap/tad_geneset_dmel_S2Rplus_GSE101317.csv", stable_name: "tadmap/tad_geneset_dmel_S2Rplus_GSE101317.csv"}
+
 # Provision these files manually using scripts/encode/ and scripts/tfbs/.
 # See section 1 of docs/tfbs_motif_dif_jaspar_REPRODUCIBILITY.md.
 encode_modern_tfbs:

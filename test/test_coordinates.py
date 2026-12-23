@@ -176,7 +176,7 @@ def test_tadmap_start_is_one_based(tmp_path):
     [(node_id, _, props)] = list(adapter.get_nodes())
     assert (props["start"], props["end"]) == (800001, 1350000)
     [(_, edge_tad, _, _)] = list(adapter.get_edges())
-    assert edge_tad == node_id == "SO:chr1_800001_1350000_GRCh38"
+    assert edge_tad == node_id == "SO:chr1_800001_1350000_GRCh38_9606"
 
 
 def test_peregrine_offsets_by_sub_source(tmp_path):

@@ -10,12 +10,15 @@ nodes:
       end: int
       start: int
       taxon_id: int
+      biosample_name: str
+      biosample_stable_id: str
     coordinates:
       source_convention: 0-based half-open
       source_assembly: GRCh38
       start_offset: 1
       end_offset: 0
-      note: TADMap scaffold BED coordinates embedded in the geneset CSV
+      note: 'TAD BED coordinates embedded in the gene-set CSV: the TADMap scaffold
+        (human); for dmel, the GEO TAD calls lifted dm3 -> dm6 in house (docs/knowledge-graph/tadmap-dmel.md).'
 relationships:
   gene in tad region:
     url: https://cb.csail.mit.edu/cb/tadmap/
@@ -25,3 +28,4 @@ relationships:
     target: tad
     properties:
       taxon_id: int
+      biosample_name: str

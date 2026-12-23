@@ -60,6 +60,8 @@ Welcome to the BioCypher-KG documentation. This index maps every document to its
 | [graph-construction.md](knowledge-graph/graph-construction.md) | BioCypher integration, schema merging, ID conventions |
 | [enhancer-atlas.md](knowledge-graph/enhancer-atlas.md) | EnhancerAtlas 2.0: offline lift to GRCh38/dm6, model, results, decisions and open questions |
 | [enhancer-atlas-liftover.md](knowledge-graph/enhancer-atlas-liftover.md) | Step by step: offline liftover of EnhancerAtlas to GRCh38/dm6, expected counts, validation |
+| [tadmap-dmel.md](knowledge-graph/tadmap-dmel.md) | TADs for D. melanogaster: building the per-cell-line gene sets (GEO, dm3 → dm6), QC, IDs and config in the KG |
+| [dmel-gene-ids.md](knowledge-graph/dmel-gene-ids.md) | D. melanogaster gene ids: FlyBase release vs the KG's Ensembl GTF, and the map from current FlyBase ids to GTF ids |
 | [genomic-coordinates.md](knowledge-graph/genomic-coordinates.md) | The `COORDINATES` constant each adapter declares, and empirical verification of undocumented source conventions (PEREGRINE) |
 | [epd-assemblies.md](epd-assemblies.md) | EPD releases, supported species, taxon IDs, and genome assemblies (`GRCh38`, `dm6`, `ce6`, `mm10`, `rn6`) |
 | [writers.md](knowledge-graph/writers.md) | All 7 output formats — Neo4j CSV, MeTTa, Prolog, Parquet, KGX, NetworkX |

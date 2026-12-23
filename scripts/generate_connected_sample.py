@@ -1399,9 +1399,12 @@ def filter_reactome_go_terms(input_path, output_path, retained_ids):
 # ---------------------------------------------------------------------------
 
 def filter_tadmap(input_path, output_path, taxon_id, gene_ids):
-    """TADMap_geneset_hs.csv: col0 = "chr|start|end", col1 = ";"-separated
-    "SYMBOL|Ensembl:ENSGxxx|HGNC:SYMBOL" entries — same parsing TADMapAdapter
-    itself does. Keeps a TAD row if any of its genes is in our closure.
+    """TADMap gene-set CSV (human TADMap_geneset_hs.csv, dmel tad_geneset_dmel_*.csv):
+    optional leading '#' provenance lines, the header 'tad,genelist', then
+    col0 = "n|chr|start|end", col1 = ";"-separated "SYMBOL|Ensembl:<gene id>|<xref>"
+    entries — same parsing TADMapAdapter itself does. Keeps the '#' lines and the
+    header, and a TAD row if any of its genes is in our closure, with its gene list
+    cut to those genes (so every gene -> TAD edge of the sample has both ends).
     """
     from biocypher_metta.adapters import Adapter
 
@@ -1409,24 +1412,26 @@ def filter_tadmap(input_path, output_path, taxon_id, gene_ids):
     kept = 0
     output_path.parent.mkdir(parents=True, exist_ok=True)
     with open_maybe_gzip(input_path) as fin, open_maybe_gzip(output_path, "wt") as fout:
-        header = next(fin, None)
-        if header is not None:
-            fout.write(header)
+        for line in fin:
+            fout.write(line)
+            if not line.startswith("#"):
+                break  # the header 'tad,genelist'
         for line in fin:
             parts = line.rstrip("\n").split(",")
             if len(parts) < 2:
                 continue
-            keep = False
+            in_set = []
             for gene_entry in parts[1].split(";"):
                 fields = gene_entry.split("|")
                 if len(fields) < 2:
                     continue
-                ensembl_id = fields[1].split(":")[-1].upper()
-                if f"{prefix}:{ensembl_id}" in gene_ids or ensembl_id in gene_ids:
-                    keep = True
-                    break
-            if keep:
-                fout.write(line)
+                raw_id = fields[1].split(":")[-1]
+                ensembl_id = raw_id.upper()
+                # the closure keeps ids as the GTF writes them (FBgn...), the adapter uppercases them
+                if any(x in gene_ids for x in (raw_id, ensembl_id, f"{prefix}:{raw_id}", f"{prefix}:{ensembl_id}")):
+                    in_set.append(gene_entry)
+            if in_set:
+                fout.write(f"{parts[0]},{';'.join(in_set)}\n")
                 kept += 1
     return kept
 
@@ -2441,6 +2446,11 @@ def _generate_dmel_extension(species, input_dir, output_dir, id_sets, record, sr
 
     n = filter_eva_snps(src("eva_vcf"), dst("eva_vcf"), dst("gtf"))
     record("eva_snp", n, empty_ok_reason="no EVA variant rows overlap the closure's gene bodies")
+
+    # TAD gene sets built in house, one per cell line (docs/knowledge-graph/tadmap-dmel.md)
+    for name in ("tadmap_kc167", "tadmap_s2rplus"):
+        n = filter_tadmap(src(name), dst(name), 7227, id_sets["gene"])
+        record(name, n, empty_ok_reason="no TADs holding genes in set")
 
 
 def _generate_phase2_shared(species, input_dir, output_dir, cfg, id_sets, record, src, dst):
