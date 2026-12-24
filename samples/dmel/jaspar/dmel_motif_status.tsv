@@ -1,7 +1,6 @@
-matrix_id	motif_name	status	detail
-MA0010.1	br	mapped	FlyBase:FBgn0000210
-MA0010.2	br	mapped	FlyBase:FBgn0000210
-MA0534.1	EcR::usp	mapped	FlyBase:FBgn0000546;FlyBase:FBgn0003964
-MA0535.1	Da::twi	mapped	FlyBase:FBgn0000413;FlyBase:FBgn0003900
-MA9999.1	no_gene	unmapped	No FlyBase gene cross-reference
-
+matrix_id	symbol	uniprot_ids	status	accepted	fbgns	detail
+MA0010.1	br	Q01295	agree	yes	FBgn0283451	Q01295:A=FBgn0283451|B=FBgn0283451; br=FBgn0283451
+MA0011.1	br	Q01295	agree	yes	FBgn0283451	Q01295:A=FBgn0283451|B=FBgn0283451; br=FBgn0283451
+MA0534.1	EcR::usp	P20153;P34021	agree	yes	FBgn0000546;FBgn0003964	P20153:A=FBgn0003964|B=FBgn0003964; P34021:A=FBgn0000546|B=FBgn0000546; EcR=FBgn0000546; usp=FBgn0003964
+MA0535.1	Mad	P42003	agree	yes	FBgn0011648	P42003:A=FBgn0011648|B=FBgn0011648; Mad=FBgn0011648
+MA0010.2	br	Q01295	agree	yes	FBgn0283451	Q01295:A=FBgn0283451|B=FBgn0283451; br=FBgn0283451
