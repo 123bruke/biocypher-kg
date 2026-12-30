@@ -260,11 +260,12 @@ LC_ALL=C awk -F'\t' '{print NF}' $out | sort | uniq -c   # expect a single line:
 LC_ALL=C grep -c ',' $out                             # expect 0 (a comma would mean a locale problem when the numbers were written)
 ```
 Adapter input: `/mnt/hdd_1/biocypher-kg/input/dmel/motif_diff/_mono_probNorm_average.diff` (empty first header cell; columns named like `MA0010.1 br`; lowercase `rs` ids).
-The `motif_diff_tf_snp` configuration uses `variant_prefix: "EVA:"` and `uppercase_variant: false`, so an input `rs123` becomes the graph identifier `EVA:rs123`, matching EVA adapter node IDs. Gene IDs remain bare `FBgn...` identifiers.
+The `motif_diff_tf_snp` configuration uses `threshold: 0.001`, `variant_prefix: "EVA:"` and `uppercase_variant: false`, so an input `rs123` becomes the graph identifier `EVA:rs123`, matching EVA adapter node IDs. Gene IDs remain bare `FBgn...` identifiers.
 Summarise the merged `.diff` with `scripts/motif_diff/diff_stats.py` (reads the first 200,000 rows by default; `--max-rows 0` reads the whole file, and `--total-rows N` sets the row count used to scale the estimated edge count):
 ```bash
 python3 "$REPO/scripts/motif_diff/diff_stats.py" $out --max-rows 200000
 ```
+Expected output: approximately 84 million edges at threshold `1e-3`.
 Run `pytest test/test_motif_diff_adapter.py -v` for the adapter test.
 
 **New data:** a new EVA release repeats 3.1 and 3.4 to 3.5 (the motif set is unchanged, so only the new variants need scoring). A new JASPAR release changes the motifs, so
